@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1043,6 +1043,16 @@
    "scheduled": "2026-11-28 12:00 IST IG reel + trial + story 13:00 + YT Short (own auto-poster)",
    "queue_id": "penny15-weekly-2026-11-28",
    "files": "autopost/media/15-penny-stocks-this-week-india-23-27-nov-2026*"
+  },
+  {
+   "date": "2026-11-28",
+   "slug": "homeloan",
+   "topic": "₹50 L home loan, 20 y at 8%: 4 ways to cut interest, reduce tenure not EMI",
+   "voice": "af_heart",
+   "style": "PCJ paper collage",
+   "length_s": 61.4,
+   "queue_id": "homeloan-2026-11-28",
+   "scheduled": "2026-11-28 18:19 IST IG reel + trial + story + YT Short"
   }
  ],
  "next_ideas": [
