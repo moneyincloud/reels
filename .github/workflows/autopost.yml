@@ -12,6 +12,10 @@ on:
         description: "Dry run (print only)"
         type: boolean
         default: false
+      probe:
+        description: "Queue id to probe (makes an Instagram container, never publishes)"
+        type: string
+        default: ""
 permissions:
   contents: write            # to commit autopost/posted.json
 concurrency:
@@ -38,7 +42,15 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: python autopost/post.py --check-ig
+      - name: Probe Instagram video URL (never publishes)
+        if: inputs.probe != ''
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          RAW_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/autopost
+        run: python autopost/post.py --probe-ig "${{ inputs.probe }}"
       - name: Post due reels
+        if: inputs.probe == ''
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}

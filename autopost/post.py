@@ -13,7 +13,12 @@ Environment (GitHub secrets):
   IG_USER_ID, IG_ACCESS_TOKEN                     Instagram professional account + long-lived token
   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN  OAuth client + refresh token (get_youtube_token.py)
   RAW_BASE   public base URL of this folder, e.g. https://raw.githubusercontent.com/moneyincloud/reels/main/autopost
-Flags: --dry-run (print what would happen), --only instagram|youtube
+Flags: --dry-run (print what would happen), --only instagram|youtube, --probe-ig <queue id>
+
+Big videos can live as GitHub Release assets instead of git files (keeps the repo small):
+an entry with `media_release: <tag>` reads `video` / `yt_video` from
+https://github.com/<repo>/releases/download/<tag>/<file>. Covers and story images stay in media/.
+Upload with: autopost/upload_media.sh <tag> <files...>
 """
 import argparse, datetime as dt, json, os, sys, time
 from zoneinfo import ZoneInfo
@@ -43,6 +48,29 @@ def save_state(st):
     json.dump(st, open(os.path.join(HERE, "posted.json"), "w"), indent=1, ensure_ascii=False)
 
 
+REPO = os.environ.get("GITHUB_REPOSITORY", "moneyincloud/reels")
+
+
+def media_url(entry, name, base):
+    """Public URL for a media file: a Release asset if the entry says so and it isn't in git, else the raw git URL."""
+    if entry.get("media_release") and not os.path.exists(os.path.join(HERE, "media", name)):
+        return f"https://github.com/{REPO}/releases/download/{entry['media_release']}/{name}"
+    return f"{base}/media/{name}"
+
+
+def local_media(entry, name):
+    """Local path for a media file, downloading it from the Release first if needed (YouTube upload reads a file)."""
+    p = os.path.join(HERE, "media", name)
+    if not os.path.exists(p) and entry.get("media_release"):
+        url = f"https://github.com/{REPO}/releases/download/{entry['media_release']}/{name}"
+        log("downloading", url)
+        with requests.get(url, stream=True, timeout=120) as r:
+            r.raise_for_status()
+            with open(p, "wb") as f:
+                for ch in r.iter_content(1 << 20): f.write(ch)
+    return p
+
+
 def when(entry):
     return dt.datetime.strptime(entry["publish_at"], "%Y-%m-%d %H:%M").replace(tzinfo=IST)
 
@@ -53,7 +81,7 @@ def ig_post(entry, dry, trial=False):
     uid, tok, base = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"], os.environ["RAW_BASE"].rstrip("/")
     if entry.get("images"):
         return ig_carousel(entry, dry, GRAPH, base)
-    params = {"media_type": "REELS", "video_url": f"{base}/media/{entry['video']}", "caption": entry["ig_caption"].strip(),
+    params = {"media_type": "REELS", "video_url": media_url(entry, entry['video'], base), "caption": entry["ig_caption"].strip(),
               "share_to_feed": "true", "access_token": tok}
     if trial:  # Instagram trial reel: shown to non-followers only; graduate it yourself in the app (MANUAL)
         params.pop("share_to_feed"); params["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
@@ -163,7 +191,7 @@ def yt_post(entry, dry):
     from googleapiclient.http import MediaFileUpload
     yt = yt_service()
     req = yt.videos().insert(part="snippet,status", body=body,
-                             media_body=MediaFileUpload(os.path.join(HERE, "media", entry.get("yt_video") or entry["video"]), chunksize=8 * 1024 * 1024, resumable=True))
+                             media_body=MediaFileUpload(local_media(entry, entry.get("yt_video") or entry["video"]), chunksize=8 * 1024 * 1024, resumable=True))
     resp = None
     while resp is None:
         _, resp = req.next_chunk()
@@ -182,7 +210,21 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--only", choices=["instagram", "youtube"])
     ap.add_argument("--wait-minutes", type=int, default=0, help="sleep until an Instagram slot due within N minutes, then post on time")
     ap.add_argument("--check-ig", action="store_true", help="read-only: confirm the Instagram token + user ID work (posts nothing)")
+    ap.add_argument("--probe-ig", metavar="QUEUE_ID", help="make an Instagram reel container for this entry and wait until it is processed, but NEVER publish it (tests the video URL)")
     a = ap.parse_args()
+    if a.probe_ig:
+        e = next(x for x in (yaml.safe_load(open(os.path.join(HERE, "queue.yaml"))) or []) if x["id"] == a.probe_ig)
+        GRAPH = graph(); uid, tok, base = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"], os.environ["RAW_BASE"].rstrip("/")
+        url = media_url(e, e["video"], base); log("probe video_url", url)
+        r = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "REELS", "video_url": url, "share_to_feed": "false",
+                          "access_token": tok}, timeout=60)
+        if not r.ok: log("PROBE FAILED at container:", r.text[:300]); sys.exit(1)
+        cid = r.json()["id"]
+        try:
+            ig_wait(GRAPH, cid, tok); log("PROBE OK: Instagram fetched and processed the video (container", cid, "not published; it expires in 24 h)")
+        except Exception as ex:
+            log("PROBE FAILED:", str(ex)[:300]); sys.exit(1)
+        return
     if a.check_ig:
         st = load_state()
         if not os.environ.get("IG_ACCESS_TOKEN") or not os.environ.get("IG_USER_ID"):

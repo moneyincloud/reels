@@ -1,0 +1,35 @@
+name: media-inbox
+# Moves big videos out of git: push an orphan branch "media-inbox/<anything>" whose tree holds
+# inbox/<tag>/<files>. This job uploads each file as an asset of GitHub Release <tag>, then deletes
+# the branch, so the videos never enter main's history.
+on:
+  push:
+    branches: ["media-inbox/**"]
+permissions:
+  contents: write
+concurrency:
+  group: media-inbox
+  cancel-in-progress: false
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 1
+      - name: Upload to Releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          for dir in inbox/*/; do
+            tag=$(basename "$dir")
+            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "Reel media $tag" --notes "Video files for autopost (not source code)." --latest=false
+            gh release upload "$tag" "$dir"* --clobber
+            for f in "$dir"*; do echo "uploaded https://github.com/${{ github.repository }}/releases/download/$tag/$(basename "$f")"; done
+          done
+      - name: Delete the inbox branch
+        if: success()
+        run: git push origin --delete "${{ github.ref_name }}"
