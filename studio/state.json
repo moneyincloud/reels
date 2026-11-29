@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1053,6 +1053,26 @@
    "length_s": 61.4,
    "queue_id": "homeloan-2026-11-28",
    "scheduled": "2026-11-28 18:19 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "groww",
+   "tag": "business-explainer",
+   "topic": "How Groww makes money: Q2 FY27 (Jul-Sep 2026) total income ₹1,541 cr (+44%), PAT ₹725 cr (+54%); mix equity F&O 44.8% (56.9% yr ago), stocks 17.4%, MTF 10.1% (book ₹4,351 cr +161%), float 8.4%, commodities 6.2%, PL+LAS 5.9%, other 7.3%; NSE active clients Oct 2026 1.38 cr (29.43%); IPO ₹100 (12 Nov 2025) → ₹222.41 (27 Nov 2026), mcap ≈ ₹1.40 lakh cr; risk F&O −14.3% QoQ after SEBI closing-auction rule",
+   "angle": "myth-busting (not a mutual fund app)",
+   "style": "HyperFrames business template (motion/groww, Mint Ledger restyle of FirstCry Soft Nursery) + camera moves, no subtitles",
+   "voice": "am_michael",
+   "length_s": 85.4,
+   "hook": "Groww made seven hundred twenty five crore rupees profit in three months. You won't guess where half its money comes from.",
+   "hook_score": 73.0,
+   "thumb_theme": "emerald",
+   "follow_overlay": true,
+   "data": "Q2 FY27 results 14 Oct 2026 via Business Today/Inc42/Finology/Multibagg; NSE active clients Oct 2026 via Analytics Insight/KnowYourBrokerage; IPO Business Standard 12 Nov 2025; INDmoney details + 1week OHLC 29 Nov 2026",
+   "approval": "owner chat 19 Nov 2026 21:25 IST 'ok for above all'; moved from Sat 28 Nov 18:00",
+   "status": "queued",
+   "scheduled": "2026-11-29 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "groww-business-explainer-2026-11-29",
+   "files": "autopost/media/how-groww-makes-money-revenue-mix-fno-mtf-q2-fy27*"
   }
  ],
  "next_ideas": [
