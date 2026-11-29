@@ -1106,6 +1106,26 @@
    "length_s": 72.7,
    "queue_id": "tennum-2026-11-30",
    "scheduled": "2026-11-30 08:00 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "salsplit",
+   "topic": "₹1 lakh salary split: pay yourself first, every rupee, ₹20k SIP -> ₹1.84 Cr",
+   "voice": "af_heart",
+   "style": "PCJ paper collage",
+   "length_s": 57.9,
+   "queue_id": "salsplit-2026-12-01",
+   "scheduled": "2026-12-01 19:30 IST IG reel + trial + story + YT Short (video in Release media-2026-12)"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "qual15",
+   "topic": "15 quality small caps (NSE Smallcap250 Quality 50): business, P/E, ROCE",
+   "voice": "am_michael",
+   "style": "PCJ paper collage",
+   "length_s": 91.1,
+   "queue_id": "qual15-2026-12-02",
+   "scheduled": "2026-12-02 19:30 IST IG reel + trial + story + YT Short (video in Release media-2026-12)"
   }
  ],
  "next_ideas": [
