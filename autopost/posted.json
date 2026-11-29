@@ -1563,6 +1563,16 @@
   "youtube_thumb": {
    "ok": true,
    "at": "2026-11-29T15:04:12.838254+05:30"
+  },
+  "instagram": {
+   "media_id": "17930622822194040",
+   "permalink": "https://www.instagram.com/reel/DgVT5NxO-Bm/",
+   "at": "2026-11-29T22:28:04.396598+05:30"
+  },
+  "instagram_trial": {
+   "media_id": "17935563750422405",
+   "permalink": "https://www.instagram.com/reel/DgVUAiZhm9k/",
+   "at": "2026-11-29T22:29:06.883329+05:30"
   }
  }
 }
