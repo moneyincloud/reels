@@ -30,6 +30,12 @@ jobs:
             gh release upload "$tag" "$dir"* --clobber
             for f in "$dir"*; do echo "uploaded https://github.com/${{ github.repository }}/releases/download/$tag/$(basename "$f")"; done
           done
-      - name: Delete the inbox branch
+      - name: Delete the inbox branch (and stale inbox branches older than 2 h)
         if: success()
-        run: git push origin --delete "${{ github.ref_name }}"
+        run: |
+          git push origin --delete "${{ github.ref_name }}"
+          cutoff=$(TZ=Asia/Kolkata date -d '2 hours ago' +%Y%m%d%H%M%S)
+          for b in $(git ls-remote --heads origin 'media-inbox/*' | awk '{print $2}' | sed 's#refs/heads/##'); do
+            stamp=${b#media-inbox/}; stamp=${stamp%%-*}
+            if [ "$stamp" -lt "$cutoff" ]; then git push origin --delete "$b" || true; fi
+          done
