@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1126,6 +1126,30 @@
    "length_s": 91.1,
    "queue_id": "qual15-2026-12-02",
    "scheduled": "2026-12-02 19:30 IST IG reel + trial + story + YT Short (video in Release media-2026-12)"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "ipo1130",
+   "tag": "ipo-upcoming",
+   "ipos": [
+    "Swara Baby Products",
+    "Monomark Engineering (India)",
+    "Matangi Rubber"
+   ],
+   "topic": "IPOs this week 1-4 Dec 2026: Swara Baby Products (diapers/pads, 4 MP plants; ₹799.88 cr = ₹499.88 cr fresh + ₹300 cr OFS by Brainbees/Anadya; band ₹105-111; lot 135; 2-4 Dec; lists 9 Dec; Brainbees 22.64% of FY26 rev), Monomark Engineering (plant O&M, fabrication, projects; ₹175.5 cr all fresh; band ₹60-65; lot 225; 2-4 Dec; lists 9 Dec; Rajasthan 75%, UAE 1.3%, HZL 35.35% FY26), Matangi Rubber (tyre flaps/tubes/2-3W tyres, 5 plants Dehradun/Bhind/Chennai; ₹125.16 cr = ₹99.10 cr fresh + ₹26.06 cr OFS; band ₹163-172; lot 87; 1-3 Dec; lists 8 Dec; JK Tyre 88.67% of Apr-Jun 2026 rev). Integris Medtech (opens 4 Dec) skipped: covered in ipo1123.",
+   "angle": "quiz / withheld answer (which one needs one customer?)",
+   "hook": "Three IPOs open this week. You won't guess which one needs one customer.",
+   "hook_score": 81.6,
+   "voice": "af_heart",
+   "length_s": 86.4,
+   "style": "PCJ paper collage (ipo1130.py), regional map + drawn product icons, no subtitles",
+   "thumb_theme": "purple",
+   "data": "Chittorgarh IPO pages w/ RHP data (27-29 Nov 2026), Groww (25 Nov 2026), Multibagg RHP notes (23 Nov 2026), ipoji (27 Nov 2026)",
+   "status": "queued",
+   "scheduled": "2026-11-30 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "ipo-upcoming-2026-11-30",
+   "files": "autopost/media/ipos-this-week-swara-baby-monomark-matangi-rubber-price-band-30-nov-2026*",
+   "carousel": "none (3 carousels already posted in Nov)"
   }
  ],
  "next_ideas": [
