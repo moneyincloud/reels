@@ -183,7 +183,8 @@ def yt_post(entry, dry):
     desc = entry.get("yt_description", "").strip()
     if not entry.get("yt_long") and "Subscribe" not in desc:
         desc += "\n\n" + YT_FOOTER
-    body = {"snippet": {"title": entry["yt_title"][:100], "description": desc,
+    desc = desc.replace("<", "less than ").replace(">", "more than ")  # YouTube rejects angle brackets
+    body = {"snippet": {"title": entry["yt_title"].replace("<", "").replace(">", "")[:100], "description": desc,
                         "tags": entry.get("yt_tags", []), "categoryId": "27"},  # 27 = Education
             "status": status}
     if dry:
