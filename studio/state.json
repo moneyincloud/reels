@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1161,6 +1161,23 @@
    "data": "Nasdaq 23/5 Trading hub (nasdaq.com/23-5-trading, checked 30 Nov 2026)",
    "queue_id": "us23h-2026-11-30",
    "scheduled": "2026-11-30 09:30 IST IG reel + trial + story + YT Short (video in Release media-2026-12)"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "kt4",
+   "tag": "kings-treasury",
+   "episode": 4,
+   "topic": "King's Treasury Ep 4 'The Royal Granary': emergency fund before investing; Nifty 50 fell 1,135.20 pts (−12.98%) to 7,610.25 on 23 Mar 2020 (Business Standard/PTI, worst one-day fall) → 25,607.20 close 27 Nov 2026 (NSE via INDmoney)",
+   "hook": "Never invest a single rupee before you build this. Veeran learned it in one drought.",
+   "hook_score": 73.6,
+   "voice": "af_heart",
+   "length_s": 76.1,
+   "style": "PCJ paper collage finish on the seeds/kt3 storybook engine (collage cards, stamps, receipts, slam text, counters, whip transitions, pcj2 sound bed), no subtitles",
+   "thumb_theme": "chai",
+   "follow_overlay": true,
+   "status": "queued",
+   "scheduled": "2026-11-30 18:00 IST (autopost kt4-2026-11-30)",
+   "files": "autopost/media/kings-treasury-ep4-royal-granary-emergency-fund-before-investing-nifty-2020-crash*"
   }
  ],
  "next_ideas": [
