@@ -1178,6 +1178,17 @@
    "status": "queued",
    "scheduled": "2026-11-30 18:00 IST (autopost kt4-2026-11-30)",
    "files": "autopost/media/kings-treasury-ep4-royal-granary-emergency-fund-before-investing-nifty-2020-crash*"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "divlakh",
+   "topic": "How much to invest in dividend stocks for ₹1 lakh/month: yield maths, Nifty 50 top payers, catches, tax",
+   "voice": "af_heart",
+   "style": "PCJ paper collage, coin/ka-ching SFX, no subtitles",
+   "length_s": 79.0,
+   "data": "Trendlyne Nifty 50 top-dividend screener (27 Nov 2026); NSE Nifty 50 yield 1.45% (4 Nov 2026); prices INDmoney 30 Nov 2026",
+   "queue_id": "divlakh-2026-11-30",
+   "scheduled": "2026-11-30 16:00 IST all platforms"
   }
  ],
  "next_ideas": [
