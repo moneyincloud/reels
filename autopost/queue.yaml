@@ -68,3 +68,19 @@
   platforms: [instagram]
   images: ["gold-today-2026-11-30-slide1.jpg", "gold-today-2026-11-30-slide2.jpg", "gold-today-2026-11-30-slide3.jpg", "gold-today-2026-11-30-slide4.jpg", "gold-today-2026-11-30-slide5.jpg", "gold-today-2026-11-30-slide6.jpg"]
   ig_caption: "Gold today (30 Nov): 22K ₹11,461/g · 8 g ₹91,689 (formula estimate, before GST)\n\nThe 3 inputs:\n🇺🇸 Comex gold (Dec futures): $3,639.6/oz, settle Fri 27 Nov, +3.24% vs 26 Nov (goldsilver.ai)\n💱 USD/INR: ₹92.98, close 27 Nov 2026 (PTI)\n📊 MCX Gold Dec futures: ₹1,25,350/10 g, last price 27 Nov (INDmoney)\n\nThe formula: Comex × USD/INR ÷ 3.11035 × 1.15 (15% duty) = ₹1,25,121 per 10 g 24K → ÷ 10 × 0.916 = 22K ₹11,461/g → × 8 = ₹91,689. With 3% GST, 8 g ≈ ₹94,440; jewellers add making charges.\n\nYesterday's check (27 Nov): formula ₹11,282/g vs ₹11,386/g at MCX open, 0.9% apart.\n\n⚠️ Comex can move before 9 AM, and duty/GST changes shift the price overnight.\nEstimate, not a forecast. Not a buy/sell call. Education only.\n\n#goldrate #goldpricetoday #mcx #comex #moneyincloud"
+
+- id: us23h-2026-11-30
+  approved: true   # owner chat 30 Nov 2026 09:14 IST: "post it now"
+  publish_at: 2026-11-30 09:30
+  platforms: [youtube, instagram, instagram_trial, instagram_story]
+  media_release: media-2026-12
+  video: us-stocks-23-hours-a-day-nasdaq-night-session-ist-7-dec-2026.mp4
+  yt_video: us-stocks-23-hours-a-day-nasdaq-night-session-ist-7-dec-2026-yt.mp4
+  cover: us-stocks-23-hours-a-day-nasdaq-night-session-ist-7-dec-2026-cover.jpg
+  story: us-stocks-23-hours-a-day-nasdaq-night-session-ist-7-dec-2026-story.jpg
+  story_delay_min: 60
+  ig_caption: "US stocks will trade 23 hours a day from 7 December 🇺🇸⏰ Here's the new time table in India time (IST).\n\n🔵 Night session (NEW): 7:30 AM to 2:25 PM\n🟢 Pre-market: 2:30 PM to 8:00 PM\n🟢 Main session: 8:00 PM to 2:30 AM\n🟠 After-hours: 2:30 AM to 6:30 AM\n🔴 Closed: 6:30 AM to 7:30 AM\n\n📅 Day one: Nasdaq's first night session starts Sunday 6 Dec, 9 PM New York = Monday 7 Dec, 7:30 AM IST.\n\n⚠️ The catch: fewer traders at night, so prices can jump more and the buy-sell gap can be wider. Your app may not offer night orders on day one, so check first. The launch still depends on final SEC filing and market data-feed readiness.\n\n🕐 IST = New York + 10h30m until US clocks change on 14 Mar 2027; then every time moves 1 hour earlier.\n\n📌 Save this time table. 📤 Send it to a friend who buys US stocks.\n\nSource: Nasdaq 23/5 Trading hub (Nov 2026).\nNot a buy/sell call. Education only.\n\n#usstocks #nasdaq #stockmarket #investing #moneyincloud"
+  first_comment: "Will you trade US stocks at 10 AM IST from your office desk? 👇"
+  yt_title: "US Stocks Will Trade 23 Hours a Day! India Time Table (from 7 Dec) #shorts"
+  yt_description: "From Sunday 6 Dec 2026, 9 PM New York (Monday 7 Dec, 7:30 AM IST), Nasdaq adds a night session and US stocks trade about 23 hours a day, 5 days a week.\nIn IST: night session 7:30 AM to 2:25 PM, pre-market 2:30 PM to 8 PM, main session 8 PM to 2:30 AM, after-hours 2:30 AM to 6:30 AM, closed 6:30 to 7:30 AM.\nCatch: thinner night trading, bigger price moves, wider buy-sell gaps; check whether your app supports night orders. Launch depends on final SEC filing and data-feed readiness.\nIST times move 1 hour earlier after US clocks change on 14 Mar 2027.\nSource: Nasdaq 23/5 Trading hub. Not a buy/sell call. Education only."
+  yt_tags: ["us stocks 23 hours", "nasdaq 23/5 trading", "nasdaq night session", "us market timing in india", "us stocks india", "moneyincloud"]
