@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1200,6 +1200,17 @@
    "data": "BankBazaar GST on credit card EMI (May 2026); HDFC Bank EasyEMI fee ₹199+GST; illustration 15% p.a.",
    "queue_id": "noemi-2026-11-30",
    "scheduled": "2026-11-30 21:00 IST all platforms"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "tmpvvote",
+   "topic": "Tata Motors PV postal ballot (SLTI Scheme 2026) explained: PSUs at ₹2, 50 lakh cap, 0.13% dilution, new shares, no lock-in, vesting, how to vote",
+   "voice": "af_heart",
+   "style": "PCJ paper collage, no subtitles",
+   "length_s": 113.6,
+   "data": "TMPVL Notice of Postal Ballot (user-supplied PDF); NSE price ₹260.85 30 Nov 2026",
+   "queue_id": "tmpvvote-2026-12-01",
+   "scheduled": "2026-12-01 07:45 IST all platforms"
   }
  ],
  "next_ideas": [
