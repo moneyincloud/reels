@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1211,6 +1211,15 @@
    "data": "TMPVL Notice of Postal Ballot (user-supplied PDF); NSE price ₹260.85 30 Nov 2026",
    "queue_id": "tmpvvote-2026-12-01",
    "scheduled": "2026-12-01 07:45 IST all platforms"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "split40",
+   "topic": "₹1 lakh salary split, 40-second re-cut (number-first hook, send + comment SPLIT DM)",
+   "voice": "am_michael",
+   "style": "PCJ collage, no subtitles, no cover intro",
+   "length_s": 40.7,
+   "queue_id": "salsplit-2026-12-01 (Instagram video replaced)"
   }
  ],
  "next_ideas": [

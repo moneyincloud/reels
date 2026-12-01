@@ -13,3 +13,14 @@ rules:
       Start read-only, approve every send, and never share passwords or bank details with any agent.
       — @moneyincloud
     public_reply: "Sent you the guide in DMs 📩"
+
+  - id: salary-split-sheet
+    enabled: true
+    keywords: ["SPLIT"]
+    reels: [salsplit-2026-12-01]   # 40-second salary split reel, 1 Dec 2026
+    dm: |
+      Hi! 👋 Here's the ₹1 lakh salary split sheet (all 9 buckets + the SIP maths):
+      https://github.com/moneyincloud/reels/blob/main/guides/salary-split.md
+      Adjust it for your city and family. Pay yourself first on salary day.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"
