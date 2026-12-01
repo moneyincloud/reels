@@ -17,7 +17,7 @@
 
 - id: salsplit-2026-12-01
   approved: true   # owner chat 30 Nov 2026 00:22 IST: "create all the reels and schedule ... each day till Dec end", 7:30 pm slot
-  publish_at: 2026-12-01 19:30
+  publish_at: 2026-12-05 12:30   # Instagram missed 1 Dec 19:30 (GitHub timer stopped); moved to Sat (no gold post) to keep max 2/day
   platforms: [youtube, instagram, instagram_story]
   media_release: media-2026-12
   video: 1-lakh-salary-split-40s.mp4   # 40-second re-cut, 1 Dec 2026 (YouTube keeps the scheduled long cut)

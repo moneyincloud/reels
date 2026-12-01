@@ -13,6 +13,10 @@ on:
         description: "Dry run (print only)"
         type: boolean
         default: false
+      wait_minutes:
+        description: "Wake early and wait up to N minutes for the next Instagram slot"
+        type: string
+        default: "0"
       probe:
         description: "Queue id to probe (makes an Instagram container, never publishes)"
         type: string
@@ -59,7 +63,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           RAW_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/autopost
-        run: python autopost/post.py ${{ inputs.dry_run && '--dry-run' || '' }} ${{ (github.event.schedule == '0 13 * * *' || github.event.schedule == '30 1 * * *') && '--wait-minutes 90' || '' }}
+        run: python autopost/post.py ${{ inputs.dry_run && '--dry-run' || '' }} ${{ (github.event.schedule == '0 13 * * *' || github.event.schedule == '30 1 * * *') && '--wait-minutes 90' || '' }} ${{ inputs.wait_minutes && inputs.wait_minutes != '0' && format('--wait-minutes {0}', inputs.wait_minutes) || '' }}
       - name: Save what was posted
         if: always()
         run: |
