@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1228,6 +1228,15 @@
    "voice": "af_heart",
    "length_s": 45.4,
    "queue_id": "qual15-2026-12-02 (Instagram video replaced)"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "gta6",
+   "topic": "GTA 6 money lesson: ₹1 crore without a heist (₹10k SIP 21 yrs at 12% illustration) + protect your crew; original visuals, no game art",
+   "voice": "am_michael",
+   "length_s": 46.1,
+   "data": "GTA 6 launch 19 Nov 2026 (Fragster, Dot Esports); SIP maths own calculation",
+   "queue_id": "not queued yet"
   }
  ],
  "next_ideas": [
