@@ -256,6 +256,8 @@ def main():
             t = when(e)
             if plat == "instagram_story":  # goes out story_delay_min (default 60) after the reel
                 t = t + dt.timedelta(minutes=e.get("story_delay_min", 60))
+            if plat == "instagram_trial":
+                continue  # trial copies switched off 1 Dec 2026 (they got 0-1 views and look like duplicates)
             if plat in ("instagram", "instagram_trial", "instagram_story"):
                 if now < t: continue
                 if now - t > LATE_LIMIT:
