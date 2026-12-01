@@ -569,6 +569,14 @@
    "error": null,
    "api": "https://graph.facebook.com/v23.0",
    "at": "2026-11-30T20:59:27.643708+05:30"
+  },
+  "2026-12-01T07:39:26.629792+05:30": {
+   "ok": true,
+   "username": "moneyincloud",
+   "media_count": 150,
+   "error": null,
+   "api": "https://graph.facebook.com/v23.0",
+   "at": "2026-12-01T07:39:26.629792+05:30"
   }
  },
  "tax-gst-carousel-2026-11-13": {
@@ -1784,6 +1792,10 @@
   "instagram_story": {
    "media_id": "17897508042436478",
    "at": "2026-11-30T21:02:31.542095+05:30"
+  },
+  "youtube_thumb": {
+   "ok": true,
+   "at": "2026-12-01T07:39:29.745107+05:30"
   }
  },
  "divlakh-2026-11-30": {
@@ -1806,6 +1818,10 @@
   "instagram_story": {
    "media_id": "18117386219145958",
    "at": "2026-11-30T21:02:50.618376+05:30"
+  },
+  "youtube_thumb": {
+   "ok": true,
+   "at": "2026-12-01T07:39:32.374295+05:30"
   }
  },
  "noemi-2026-11-30": {
@@ -1824,6 +1840,11 @@
    "media_id": "18134559991754705",
    "permalink": "https://www.instagram.com/reel/DgXwOmRK4KL/",
    "at": "2026-11-30T21:14:28.349166+05:30"
+  },
+  "youtube_thumb": {
+   "ok": true,
+   "at": "2026-12-01T07:39:34.662759+05:30"
   }
- }
+ },
+ "gold-today-2026-12-01": {}
 }
