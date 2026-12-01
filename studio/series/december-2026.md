@@ -4,14 +4,24 @@ Owner's standing order (chat, 30 Nov 2026 00:22 IST): "create all the reels and 
 Chosen: daily auto-build with fresh data, 7:30 pm slot, videos stored as GitHub Release assets (tag media-2026-12).
 
 Built and queued already:
-- 1 Dec: salsplit-2026-12-01 (₹1 lakh salary split, female)
-- 2 Dec: qual15-2026-12-02 (15 quality small caps, male)
+- 1 Dec: salsplit-2026-12-01 (₹1 lakh salary split; Instagram re-cut to 40 s, male)
+- 2 Dec: qual15-2026-12-02 (15 quality small caps; Instagram re-cut to 45 s, female)
 
-Daily builder rules (every day below):
-- House style: PCJ paper collage, NO subtitles. Copy the newest engine as a template: studio/vox/salsplit.py or tennum.py
-  (head/tail from bigbull.py pattern), audio from *_audio.py, thumbnail from thumb_*.py, render with render_mod.py.
+Daily builder rules (every day below). UPDATED 1 Dec 2026 after the 28-day Instagram stats review
+(owner said "do it all"): viewers average 6-16 s on our reels, 99% of reach is non-followers, trial copies got 0-1 views.
+- LENGTH: 30-45 s, hard max 45 s. ONE idea per reel; if a topic needs more, cut it down to the one number that matters.
+  Templates for the short format: studio/vox/split40.py (stacked build) and studio/vox/q15short.py (list boards).
+- HOOK: the big number/answer is on screen in the FIRST frame and in the first spoken words (e.g. "₹1.84 crore. That's what...").
+  No label-then-build intro, and NO 0.5 s cover clip at the start: assemble video + audio only; the cover jpg is set separately.
+- ENDING: one "Send this to the friend who..." stamp (shares are the strongest reach signal) + a clean screenshot card.
+  When there is a useful sheet/checklist, add "Comment KEYWORD and I'll DM you the sheet": write guides/<slug>.md and add a
+  rule in autopost/comment_rules.yaml (copy salary-split-sheet).
+- PLATFORMS: [youtube, instagram, instagram_story]. NO instagram_trial (switched off in post.py too).
+- VOLUME: max 2 Instagram posts a day = the Gold Today carousel + this one 7:30 pm reel. Don't add extra reels on the same day.
+- TOPICS: practical money maths with a ₹ figure (best performers: home loan, dividends, 10 money numbers, salary split,
+  gold bill vs board rate, penny-stock weekly). Avoid off-niche topics (AI agents, car sales).
+- House style: PCJ paper collage, NO subtitles. Audio from *_audio.py, thumbnail from thumb_*.py, render with render_mod.py.
 - Voice: alternate with studio/state.json last_voice (female af_heart / male am_michael), Kokoro: kokoro/vo.py <slug> <voice> 1.1.
-- 45–75 s. Hook in the first 2 s with a number. End with a screenshot/cheat-sheet card + Save + Send + Follow.
 - Real, sourced data only (WebSearch/WebFetch; prices from INDmoney). Label rules of thumb as "rule of thumb"
   and projections as "illustration, not guaranteed". Never use portfolio/holdings/networth tools.
 - Captions: "Not financial advice. Education only." and when stocks are named "Not a buy/sell call. I may hold some of the stocks named."

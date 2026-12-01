@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1220,6 +1220,14 @@
    "style": "PCJ collage, no subtitles, no cover intro",
    "length_s": 40.7,
    "queue_id": "salsplit-2026-12-01 (Instagram video replaced)"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "q15short",
+   "topic": "15 quality small caps, 45-second re-cut (3 boards of 5)",
+   "voice": "af_heart",
+   "length_s": 45.4,
+   "queue_id": "qual15-2026-12-02 (Instagram video replaced)"
   }
  ],
  "next_ideas": [
