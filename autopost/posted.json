@@ -681,6 +681,14 @@
    "error": null,
    "api": "https://graph.facebook.com/v23.0",
    "at": "2026-12-02T14:23:52.914322+05:30"
+  },
+  "2026-12-02T15:31:52.183752+05:30": {
+   "ok": true,
+   "username": "moneyincloud",
+   "media_count": 154,
+   "error": null,
+   "api": "https://graph.facebook.com/v23.0",
+   "at": "2026-12-02T15:31:52.183752+05:30"
   }
  },
  "tax-gst-carousel-2026-11-13": {
@@ -2002,6 +2010,13 @@
   "instagram_story": {
    "media_id": "17952723672357150",
    "at": "2026-12-02T14:21:41.283273+05:30"
+  }
+ },
+ "gold-today-2026-12-02": {
+  "instagram": {
+   "media_id": "18357760600283321",
+   "permalink": "https://www.instagram.com/p/DgcS6zMDl0M/",
+   "at": "2026-12-02T15:33:40.427782+05:30"
   }
  }
 }
