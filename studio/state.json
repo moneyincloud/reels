@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1237,6 +1237,31 @@
    "length_s": 46.1,
    "data": "GTA 6 launch 19 Nov 2026 (Fragster, Dot Esports); SIP maths own calculation",
    "queue_id": "not queued yet"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "ipo1202",
+   "tag": "ipo-listing",
+   "ipos": [
+    "Crystal Crop Protection",
+    "Mahanadi Coalfields",
+    "Foodlink F&B Holdings (India)"
+   ],
+   "topic": "IPO listing report: Crystal Crop 17.68x (QIB 15.81x, NII 39.16x, retail 9.71x), issue ₹272 → NSE open ₹278 (+2.2%) → day-1 close ₹277.85 (+2.2%) → ₹251.74 on 1 Dec (-7.4%); Mahanadi Coalfields 1.52x (QIB 4.95x, NII 0.66x, retail 0.48x), issue ₹136 → open ₹134 (-1.5%) → day-1 close ₹132.50 (-2.6%) → ₹133.81 on 1 Dec (-1.6%); next: Foodlink F&B closed 30 Nov at 3.10x, lists 3 Dec. Crystal/Mahanadi were covered in ipo1125 as closed-not-listed; this run adds their listing results (only mainboard listings 18 Nov-2 Dec).",
+   "angle": "result-first / contrast (hot IPO fell more)",
+   "hook": "Never trust seventeen times subscription. This IPO is down seven point four percent in a week. Why?",
+   "hook_score": 94.8,
+   "voice": "af_heart",
+   "length_s": 81.4,
+   "style": "PCJ paper collage (ipo1202.py), scoreboards + real NSE closes % chart, myth vs fact, no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "Chittorgarh subscription + listing-day pages (20/23/30 Nov 2026), Trendlyne mainboard dashboard (2 Dec 2026), NSE daily OHLC via INDmoney (26 Nov-1 Dec 2026)",
+   "status": "queued",
+   "scheduled": "2026-12-02 10:00 IST IG reel + story 11:00 + YT Short (own auto-poster; trial copies off since 1 Dec)",
+   "queue_id": "ipo-listing-2026-12-02",
+   "files": "autopost/media/ipo-listing-report-crystal-crop-mahanadi-coalfields-2-dec-2026*",
+   "carousel": "none (gold-today carousel already queued in Dec)"
   }
  ],
  "next_ideas": [
