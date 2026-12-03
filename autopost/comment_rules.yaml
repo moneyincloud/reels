@@ -14,6 +14,16 @@ rules:
       — @moneyincloud
     public_reply: "Sent you the guide in DMs 📩"
 
+  - id: family-money-folder
+    enabled: true
+    keywords: ["FOLDER"]
+    reels: [diefolder-2026-12-03]   # "If you die tomorrow" family money folder reel, 3 Dec 2026
+    dm: |
+      Hi! 👋 Here's the family money folder checklist (8 items + where to claim unclaimed money):
+      https://github.com/moneyincloud/reels/blob/main/guides/family-money-folder.md
+      Spend one Sunday on it, and tell one person where the folder is.
+      — @moneyincloud
+    public_reply: "Sent you the checklist in DMs 📩"
   - id: salary-split-sheet
     enabled: true
     keywords: ["SPLIT"]

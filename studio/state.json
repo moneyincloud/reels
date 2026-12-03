@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1262,6 +1262,20 @@
    "queue_id": "ipo-listing-2026-12-02",
    "files": "autopost/media/ipo-listing-report-crystal-crop-mahanadi-coalfields-2-dec-2026*",
    "carousel": "none (gold-today carousel already queued in Dec)"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "diefolder",
+   "topic": "If you die tomorrow: family money folder checklist (8 items, nominees); hook ₹1.84 lakh crore unclaimed",
+   "voice": "am_michael",
+   "length_s": 40.0,
+   "data": "FM Sitharaman 4 Oct 2025 'Your Money, Your Right' launch, DFS estimate ₹1.84 lakh crore (Business Today); Banking Laws (Amendment) Act 2025, up to 4 bank nominees from 1 Nov 2025 (Business Today, Tribune); PIB 26 Dec 2025 (UDGAM, Bima Bharosa, MITRA, IEPFA)",
+   "style": "PCJ paper collage (diefolder.py, from split40), no subtitles",
+   "comment_keyword": "FOLDER",
+   "guide": "guides/family-money-folder.md",
+   "status": "queued",
+   "scheduled": "2026-12-03 19:30 IST",
+   "queue_id": "diefolder-2026-12-03"
   }
  ],
  "next_ideas": [
