@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1306,6 +1306,28 @@
    "status": "queued",
    "scheduled": "2026-12-04 19:30 IST",
    "queue_id": "endowment-2026-12-04"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "kaadu3",
+   "tag": "animal-friday",
+   "topic": "Kaadu Bank Ep 3: Ponni's Hidden Nuts - emergency fund of 6 months (NSO HCES 2023-24 avg MPCE: city ₹6,996, village ₹4,122 /person/month; city family of 4 x 6 months ≈ ₹1.68 L, our maths)",
+   "series": "Kaadu Bank",
+   "episode": 3,
+   "angle": "story",
+   "style": "paper Vox v2 light + camera moves, Kaadu Bank cast (vox/kaadu_cast.py), storm/rain/tree-hole props",
+   "voice": "am_michael",
+   "length_s": 86.2,
+   "hook": "Never invest money you might need next month. One storm proved it.",
+   "hook_score": 80.0,
+   "thumb_theme": "teal",
+   "follow_overlay": true,
+   "callback": "Ep2: Mani jumped on Kili's free tip; now his nuts are stuck in that falling tip stock",
+   "next": "Ep 4: Aandhai Reads the Label",
+   "status": "queued",
+   "scheduled": "2026-12-04 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
+   "queue_id": "kaadu-bank-ep3-2026-12-04",
+   "files": "autopost/media/kaadu-bank-ep3-ponni-hidden-nuts-*"
   }
  ],
  "next_ideas": [
