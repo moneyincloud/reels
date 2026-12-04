@@ -206,3 +206,37 @@
   platforms: [instagram]
   images: ["gold-today-2026-12-04-slide1.jpg", "gold-today-2026-12-04-slide2.jpg", "gold-today-2026-12-04-slide3.jpg", "gold-today-2026-12-04-slide4.jpg", "gold-today-2026-12-04-slide5.jpg", "gold-today-2026-12-04-slide6.jpg"]
   ig_caption: "Gold today (4 Dec): 22K ₹11,818/g · 8 g ₹94,546 (formula estimate, before GST)\n\nThe 3 inputs:\n🇺🇸 Comex gold (Feb futures): $3,753.4/oz at 7:27 am IST Fri 4 Dec, −0.46% vs 3 Dec settle $3,770.9 (Investing.com; CME)\n💱 USD/INR: ₹92.97, close 3 Dec 2026 (PTI via ThePrint)\n📊 MCX Gold Dec futures: ₹1,28,040/10 g, last price 3 Dec (INDmoney)\n\nThe formula: Comex × USD/INR ÷ 3.11035 × 1.15 (15% duty) = ₹1,29,020 per 10 g 24K → ÷ 10 × 0.916 = 22K ₹11,818/g → × 8 = ₹94,546. With 3% GST, 8 g ≈ ₹97,382; jewellers add making charges.\n\nYesterday's check (3 Dec): formula ₹11,499/g vs ₹11,516/g at MCX open, 0.2% apart.\n\n⚠️ Comex can move before 9 AM, and duty/GST changes shift the price overnight.\nEstimate, not a forecast. Not a buy/sell call. Education only.\n\n#goldrate #goldpricetoday #mcx #comex #moneyincloud"
+- id: weekly-recap-2026-12-04
+  approved: true   # standing order: Friday weekly recap task
+  publish_at: 2026-12-04 16:00
+  platforms: [youtube]
+  yt_long: true
+  video: this-week-in-indian-market-weekly-recap-28-nov-4-dec-2026.mp4
+  cover: this-week-in-indian-market-weekly-recap-28-nov-4-dec-2026-thumbnail.jpg
+  yt_title: "This Week in the Indian Market (28 Nov - 4 Dec 2026): IPO Subscribed 17x, Now Down 7% & more"
+  yt_description: |
+    Six stories from this week's @moneyincloud Shorts in one video: an IPO that was subscribed 17.68 times but trades 7.4% below its issue price, US stocks trading 23 hours a day, how Groww makes money, the hidden cost of no-cost EMI, dividend income maths and 15 quality small caps.
+    Every number comes from the source and date shown below and on screen in each part.
+
+    Chapters:
+    0:00 Intro
+    0:24 IPO subscribed 17 times, now down 7%
+    1:45 US stocks 23 hours a day
+    3:06 How Groww makes its money
+    4:31 The hidden cost of no-cost EMI
+    5:59 1 lakh a month from dividends?
+    7:18 15 quality small caps explained
+    8:50 Wrap-up
+
+    Key numbers and sources:
+    - Crystal Crop Protection: issue Rs 272, subscribed 17.68x; 1 Dec 2026 close Rs 251.74 (-7.4% vs issue). Mahanadi Coalfields: issue Rs 136, subscribed 1.52x; 1 Dec close Rs 133.81 (-1.6%). Sources: Chittorgarh (20-30 Nov 2026), Trendlyne (2 Dec 2026), NSE closes via INDmoney (26 Nov-1 Dec 2026).
+    - Nasdaq 23/5: night session from 7 Dec 2026, 7:30 AM IST. Source: Nasdaq 23/5 Trading hub (checked 30 Nov 2026).
+    - Groww Q2 FY27 (Jul-Sep 2026): total income Rs 1,541 Cr (+44%), profit Rs 725 Cr (+54%), F&O 44.8% of revenue. Source: Q2 FY27 results, 14 Oct 2026 (via Business Today/Inc42).
+    - No-cost EMI: 18% GST on card EMI interest and fees (BankBazaar, May 2026); HDFC Bank EasyEMI fee Rs 199 + GST; Rs 80,000 phone at 15% a year is an illustration.
+    - Dividends: Nifty 50 yield 1.45% (NSE, 4 Nov 2026); ONGC and Coal India 6.8% trailing yield (Trendlyne, 27 Nov 2026).
+    - Small caps: Nifty Smallcap250 Quality 50 (NSE Indices factsheet, 30 Oct 2026); P/E and ROCE from Screener.in (26 Nov 2026).
+
+    Education only, not investment advice. Not a buy/sell call or a recommendation to apply for any IPO. Past prices do not predict future returns. I may hold some of the stocks named.
+
+    #StockMarketIndia #PersonalFinance #WeeklyRecap
+  yt_tags: ["indian stock market", "weekly market recap", "stock market this week", "ipo listing", "crystal crop protection ipo", "mahanadi coalfields ipo", "nasdaq 23 hours trading", "groww business model", "no cost emi", "dividend income", "quality small caps", "personal finance india", "moneyincloud"]

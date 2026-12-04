@@ -1,10 +1,14 @@
-{"title": "THIS WEEK IN THE INDIAN MARKET", "dates": "21 – 27 NOV 2026", "voice": "am_michael",
- "out": "../out/weekly_2026-11-27.mp4",
- "chapters": [
-  {"file": "/home/claude/reels/autopost/media/paytm-multibagger-or-trap-ipo-2150-low-310-today-1769.mp4", "title": "Paytm: multibagger or trap?"},
-  {"file": "/home/claude/reels/autopost/media/10-auto-stocks-record-car-sales-why-car-stocks-down.mp4", "title": "Record car sales, car stocks down"},
-  {"file": "/home/claude/reels/autopost/media/ireda-multibagger-or-trap-32-to-310-to-132.mp4", "title": "IREDA: 32 to 310 to 132"},
-  {"file": "/home/claude/reels/autopost/media/multibagger-penny-stocks-list-2026-checked-10-out-of-10-fell.mp4", "title": "Penny multibagger list: 10 of 10 fell"},
-  {"file": "/home/claude/reels/autopost/media/ipos-this-week-foodlink-integris-medtech-business-price-band-23-nov-2026.mp4", "title": "IPOs this week: Foodlink, Integris"},
-  {"file": "/home/claude/reels/autopost/media/ipo-listing-report-mahanadi-coalfields-crystal-crop-eaaa-25-nov-2026.mp4", "title": "IPO report: Mahanadi, Crystal Crop"}
- ]}
+{
+  "title": "THIS WEEK IN THE INDIAN MARKET",
+  "dates": "28 NOV - 4 DEC 2026",
+  "voice": "af_heart",
+  "out": "../out/weekly_2026-12-04.mp4",
+  "chapters": [
+    {"file": "/home/claude/reels/autopost/media/ipo-listing-report-crystal-crop-mahanadi-coalfields-2-dec-2026.mp4", "title": "IPO subscribed 17 times, now down 7%"},
+    {"file": "/home/claude/reels/studio/src/weekly_in/us-stocks-23-hours-a-day-nasdaq-night-session-ist-7-dec-2026.mp4", "title": "US stocks 23 hours a day"},
+    {"file": "/home/claude/reels/autopost/media/how-groww-makes-money-revenue-mix-fno-mtf-q2-fy27.mp4", "title": "How Groww makes its money"},
+    {"file": "/home/claude/reels/studio/src/weekly_in/no-cost-emi-hidden-charges-gst-processing-fee-send-to-a-friend.mp4", "title": "The hidden cost of no-cost EMI"},
+    {"file": "/home/claude/reels/studio/src/weekly_in/how-much-to-invest-for-1-lakh-monthly-dividend-income-nifty-50-top-payers.mp4", "title": "1 lakh a month from dividends?"},
+    {"file": "/home/claude/reels/studio/src/weekly_in/15-quality-small-caps-nse-quality-test-what-each-does.mp4", "title": "15 quality small caps explained"}
+  ]
+}
