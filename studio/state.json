@@ -1,1368 +1,1368 @@
 {
-  "last_voice": "female",
-  "history": [
-    {
-      "date": "2026-10-23",
-      "slug": "jio",
-      "topic": "Jio IPO lottery explained"
-    },
-    {
-      "date": "2026-10-23",
-      "slug": "tmpv",
-      "topic": "Tata Motors Passenger Vehicles business"
-    },
-    {
-      "date": "2026-10-24",
-      "slug": "king",
-      "topic": "King's Test kids investing story ep1"
-    },
-    {
-      "date": "2026-10-24",
-      "slug": "crash",
-      "topic": "Indian market crashes in 30 years"
-    },
-    {
-      "date": "2026-10-25",
-      "slug": "jio2",
-      "topic": "Jio IPO allotment check, 22x subscribed"
-    },
-    {
-      "date": "2026-10-26",
-      "slug": "lows",
-      "topic": "Big companies at 52-week lows (HUL, Maruti, DMart, Swiggy, NTPC)"
-    },
-    {
-      "date": "2026-10-28",
-      "slug": "quiz3",
-      "topic": "Money quiz: rule of 72, inflation halving, loss recovery (-50% needs +100%, Nifty -14% needs +16%)",
-      "angle": "quiz",
-      "scheduled": "2026-10-28 10:00 IST IG REEL + YT Short"
-    },
-    {
-      "date": "2026-10-29",
-      "slot": "10:00",
-      "slug": "recharge",
-      "voice": "af_heart",
-      "engine": "hyperframes-dataviz",
-      "metricool_id": 409245918
-    },
-    {
-      "date": "2026-10-30",
-      "slug": "suzlon",
-      "topic": "Suzlon multibagger or trap, Q2 FY27",
-      "voice": "af_heart",
-      "posted": "manual"
-    },
-    {
-      "date": "2026-10-30",
-      "slug": "friends",
-      "topic": "3 friends FD vs gold vs Nifty 2006-2026",
-      "voice": "am_michael",
-      "posted": "manual"
-    },
-    {
-      "date": "2026-10-30",
-      "slug": "iepf",
-      "topic": "Forgotten shares IEPF ₹89,000 Cr",
-      "voice": "af_heart",
-      "posted": "manual"
-    },
-    {
-      "date": "2026-10-30",
-      "slug": "ipo",
-      "topic": "IPO regret club, 9 IPOs",
-      "voice": "am_michael",
-      "posted": "manual"
-    },
-    {
-      "date": "2026-10-30",
-      "slug": "cupid",
-      "topic": "Cupid deep dive",
-      "voice": "am_michael",
-      "posted": "manual",
-      "hook": "Nobody tells you a condom company plans to grow revenue one hundred and twenty three percent in one year."
-    },
-    {
-      "date": "2026-10-30",
-      "slug": "itstocks",
-      "topic": "40 IT stocks, 7 passed",
-      "voice": "am_michael",
-      "posted": "manual"
-    },
-    {
-      "date": "2026-10-30",
-      "slug": "sjvn",
-      "topic": "SJVN multibagger or trap, Q2 FY27",
-      "voice": "af_heart",
-      "posted": "manual"
-    },
-    {
-      "date": "2026-10-30",
-      "slug": "pcj2",
-      "topic": "PC Jeweller part 2",
-      "voice": "am_michael",
-      "posted": "manual"
-    },
-    {
-      "slug": "invest4",
-      "date": "2026-10-30",
-      "style": "listx",
-      "voice": "af_heart",
-      "status": "scheduled",
-      "metricool_id": 417830504,
-      "scheduled": "2026-11-10 10:00 IST IG REEL + YT Short"
-    },
-    {
-      "date": "2026-10-30",
-      "slug": "weekly_2026-10-30",
-      "tag": "weekly-recap",
-      "topic": "Weekly recap 24-30 Oct: 52-week lows, recharge hike, crashes, Jio allotment, quiz, King's test",
-      "voice": "am_michael",
-      "parts": 6,
-      "length_s": 524,
-      "scheduled": "2026-10-31 16:00 IST YouTube video (run fired late, 21:42 IST Fri)",
-      "metricool_id": 411430268
-    },
-    {
-      "date": "2026-10-30",
-      "slug": "tortoise",
-      "tag": "animal-friday",
-      "topic": "Animal Friday: Tortoise vs Hare - time beats amount (₹5k from 25 vs ₹10k from 35, 10% illustration; Nifty 1,000 -> 23,053)",
-      "angle": "story",
-      "voice": "af_heart",
-      "length_s": 75.6,
-      "scheduled": "2026-10-31 18:00 IST IG REEL + YT Short (run fired late, 22:17 IST Fri, after the Fri 18:00 slot)",
-      "metricool_id": 411468262,
-      "files": "2026-10-31/tortoise_*"
-    },
-    {
-      "slug": "usstock",
-      "date": "2026-10-30",
-      "style": "listx",
-      "voice": "am_michael",
-      "status": "scheduled",
-      "metricool_id": 417830175,
-      "scheduled": "2026-11-11 10:00 IST IG REEL + YT Short"
-    },
-    {
-      "slug": "race10",
-      "date": "2026-10-31",
-      "style": "race-bars",
-      "voice": "af_heart",
-      "status": "scheduled",
-      "metricool_id": 417830246,
-      "scheduled": "2026-11-12 10:00 IST IG REEL + YT Short"
-    },
-    {
-      "slug": "onepoint",
-      "date": "2026-10-31",
-      "style": "listx+avatar",
-      "voice": "am_michael",
-      "status": "posted via Metricool (see Metricool history)"
-    },
-    {
-      "slug": "midcap6",
-      "date": "2026-11-01",
-      "style": "html-css-canvas+avatar",
-      "voice": "af_heart",
-      "status": "scheduled",
-      "metricool_id": 417829349,
-      "scheduled": "2026-11-09 10:00 IST IG REEL + YT Short"
-    },
-    {
-      "date": "2026-11-02",
-      "slug": "twomoves",
-      "topic": "Q2 results: sales grew but Intellect Design -16% vs Laurus Labs +7% record (30 Oct 2026); stocks move on surprise",
-      "angle": "result-first contrast + myth vs fact",
-      "voice": "am_michael",
-      "length_s": 81.6,
-      "scheduled": "2026-11-02 10:00 IST IG REEL + YT Short",
-      "metricool_id": 413452586,
-      "files": "2026-11-02/twomoves_*"
-    },
-    {
-      "date": "2026-11-02",
-      "slug": "results5_carousel",
-      "topic": "Carousel: read quarterly results in 5 checks (Laurus, Trent, Intellect), 8 slides",
-      "angle": "carousel cheat sheet",
-      "scheduled": "2026-11-02 16:00 IST IG POST (carousel)",
-      "metricool_id": 413452635,
-      "files": "2026-11-02/results5_*.jpg"
-    },
-    {
-      "slug": "reliance",
-      "date": "2026-11-02",
-      "style": "listx+avatar",
-      "voice": "am_michael",
-      "status": "skipped: news went stale before posting"
-    },
-    {
-      "slug": "muhurat",
-      "date": "2026-11-02",
-      "style": "html-css-canvas diwali + avatar + festive sound",
-      "voice": "af_heart",
-      "status": "posted via Metricool (see Metricool history)"
-    },
-    {
-      "slug": "lossmath",
-      "date": "2026-11-03",
-      "style": "light-theme two-character office whiteboard lesson (CSS+canvas) + emotion avatar host + Priya",
-      "voice": "am_michael (host) + af_heart (Priya)",
-      "status": "scheduled",
-      "follow_overlay": true,
-      "metricool_id": 417828890,
-      "scheduled": "2026-11-07 10:00 IST IG REEL + YT Short"
-    },
-    {
-      "date": "2026-11-04",
-      "slug": "bestdays",
-      "topic": "Past maths: missing the 5 best Nifty days in the last year (4 Nov 2025-3 Nov 2026): Rs1L -> Rs93,020 stayed vs Rs82,781 missed 5 best; best days came near worst days",
-      "angle": "past maths + quiz countdown",
-      "voice": "af_heart",
-      "length_s": 76.6,
-      "scheduled": "2026-11-04 10:00 IST IG REEL + YT Short",
-      "metricool_id": 416000650,
-      "files": "2026-11-04/bestdays_*"
-    },
-    {
-      "slug": "under20",
-      "date": "2026-11-04",
-      "style": "light-theme office whiteboard, 22-stock list + top-6 business/fundamental cards + surveillance reveal",
-      "voice": "af_heart (Priya lead) + am_michael (host)",
-      "status": "scheduled",
-      "metricool_id": 417828985,
-      "scheduled": "2026-11-08 10:00 IST IG REEL + YT Short"
-    },
-    {
-      "slug": "tasmac",
-      "date": "2026-11-04",
-      "style": "English infographic news explainer, NO branding",
-      "voice": "am_michael",
-      "status": "delivered, for another account"
-    },
-    {
-      "slug": "paragmilk",
-      "date": "2026-11-04",
-      "style": "light infographic, results-day viral (profit down, stock up), moneyincloud branding",
-      "voice": "af_heart",
-      "status": "skipped: news went stale before posting",
-      "thumb_theme": "sky"
-    },
-    {
-      "slug": "aioffice",
-      "date": "2026-11-04",
-      "style": "AI office explainer (not channel)",
-      "voice": "am_michael",
-      "status": "delivered"
-    },
-    {
-      "slug": "oilcrash",
-      "date": "2026-11-05",
-      "style": "light infographic market-move news, moneyincloud branding",
-      "voice": "am_michael",
-      "status": "scheduled",
-      "thumb_theme": "oil",
-      "follow_overlay": true,
-      "metricool_id": 417827483,
-      "scheduled": "2026-11-05 20:50 IST IG REEL + YT Short"
-    },
-    {
-      "date": "2026-11-05",
-      "slug": "cummins",
-      "topic": "Cummins India -14% on Q2 FY27: sales +4%, profit -27%, EBITDA margin 21.9%->15.4%, ~Rs18,480 cr value lost",
-      "style": "comic art (pixel version rejected by user)",
-      "voice": "af_heart",
-      "length_s": 89.2,
-      "thumb_theme": "red",
-      "follow_overlay": true,
-      "status": "scheduled",
-      "files": "out/cummins_*",
-      "metricool_id": 417828026,
-      "scheduled": "2026-11-06 10:00 IST IG REEL + YT Short"
-    },
-    {
-      "date": "2026-11-05",
-      "slug": "turkey",
-      "tag": "animal-friday",
-      "topic": "Animal Friday: Turkey Problem with Yes Bank (₹404 Aug 2018 -> ₹5.55 Mar 2020 -> ₹16.24 today), 3 warning signs",
-      "style": "normal light template (chalkboard rejected)",
-      "voice": "am_michael",
-      "length_s": 98.3,
-      "thumb_theme": "blue",
-      "follow_overlay": true,
-      "status": "scheduled",
-      "files": "out/turkey_*",
-      "metricool_id": 417828220,
-      "scheduled": "2026-11-06 18:00 IST IG REEL + YT Short"
-    },
-    {
-      "date": "2026-11-05",
-      "slug": "kalyan",
-      "topic": "Kalyan Jewellers Part 1: 546 showrooms, sales 3.7x, profit to ₹1,350 Cr, ₹87 IPO to ₹560, ownership, catch (P/E 40, gold loans)",
-      "style": "PCJ paper collage",
-      "voice": "af_heart",
-      "length_s": 92.3,
-      "thumb_theme": "gold",
-      "follow_overlay": true,
-      "posted": "manual",
-      "status": "ready, manual post Fri 6 Nov 1:00 PM IST (Dhanteras)",
-      "files": "out/kalyan_*"
-    },
-    {
-      "date": "2026-11-06",
-      "slug": "weekly_2026-11-06",
-      "tag": "weekly-recap",
-      "topic": "Weekly recap 31 Oct-6 Nov: oil crash 11%, Cummins -14%, Laurus vs Intellect, One Point One, missing best Nifty days, Muhurat timings, tortoise vs hare",
-      "voice": "am_michael",
-      "parts": 7,
-      "length_s": 597.6,
-      "size_mb": 91.0,
-      "scheduled": "2026-11-06 16:00 IST YouTube video",
-      "metricool_id": 418568931,
-      "files": "2026-11-06/weekly_2026-11-06*"
-    },
-    {
-      "date": "2026-11-06",
-      "slug": "seeds",
-      "topic": "King's Treasury Ep 2 'The Golden Seeds': reinvest dividends = compounding; Nifty 50 20-yr price 11.09% vs TR 12.44% (NSE Indices)",
-      "style": "flat vector",
-      "voice": "am_michael",
-      "length_s": 79.6,
-      "thumb_theme": "green",
-      "follow_overlay": true,
-      "posted": "manual",
-      "status": "ready, manual post Mon 9 Nov 6:00 PM IST",
-      "files": "out/seeds_*"
-    },
-    {
-      "date": "2026-11-06",
-      "slug": "kasitip",
-      "topic": "Cloud Family Ep1: never trust this uncle's sure-shot tip (SEBI FY25 F&O 91% lost)",
-      "scheduled": "2026-11-10 19:00 IST (manual)",
-      "voice": "multi (narrator af_heart)",
-      "theme": "red"
-    },
-    {
-      "date": "2026-11-06",
-      "slug": "rbidomino",
-      "topic": "Domino: RBI repo 5.25->5.50 hits your EMI (+768/month on 50L)",
-      "scheduled": "2026-11-12 19:00 IST (manual)",
-      "voice": "am_michael",
-      "theme": "orange",
-      "style": "domino reveal"
-    },
-    {
-      "date": "2026-11-06",
-      "slug": "isobank",
-      "topic": "Isometric: bank pays 2.5% savings, lends at 7.5%+",
-      "scheduled": "2026-11-14 19:00 IST (manual)",
-      "voice": "af_heart",
-      "theme": "emerald",
-      "style": "isometric"
-    },
-    {
-      "date": "2026-11-07",
-      "slug": "storyreel",
-      "topic": "Money Story Ep1: The Raise That Disappeared (lifestyle creep)",
-      "scheduled": "2026-11-16 19:00 IST (manual)",
-      "voice": "am_michael",
-      "theme": "gold",
-      "style": "storybook animation (money-story-reel)"
-    },
-    {
-      "date": "2026-11-10",
-      "slug": "bonusexp_en",
-      "topic": "Bonus Express: where is your Diwali bonus going (4 stops)",
-      "scheduled": "2026-11-11 19:00 IST (manual)",
-      "voice": "af_heart",
-      "theme": "sky",
-      "style": "retro ticket (own mascot Cloudy)"
-    },
-    {
-      "date": "2026-11-10",
-      "slug": "watch27",
-      "topic": "2027 watchlist: 5 sectors HSBC named; Citi Nifty 28,000 end-2027",
-      "scheduled": "2026-11-13 19:00 IST (manual)",
-      "voice": "am_michael",
-      "theme": "oil",
-      "style": "glow atom"
-    },
-    {
-      "date": "2026-11-10",
-      "slug": "itc",
-      "topic": "ITC: you use it every day but 74% of profit is cigarettes (Q2 FY27)",
-      "scheduled": "2026-11-15 19:00 IST (manual)",
-      "voice": "af_heart",
-      "theme": "sky",
-      "style": "photo collage"
-    },
-    {
-      "slug": "ccard",
-      "date": "2026-11-10",
-      "topic": "Credit card basics: free period, minimum due trap, missed payment, EMI, card types, 3 rules",
-      "style": "Cloud Family realistic cast + data cards",
-      "voice": "am_michael + cast",
-      "colour": "purple",
-      "hook": "Never pay only the minimum due on your credit card. Here's why.",
-      "hook_score": 85.6,
-      "post": "2026-11-17 19:00 IST"
-    },
-    {
-      "slug": "jobagent",
-      "date": "2026-11-10",
-      "topic": "How an AI job agent works: 5 steps, you approve, 3 safety rules",
-      "style": "User cartoon stickers (host/poses) + drawn app screens",
-      "voice": "af_heart",
-      "colour": "teal",
-      "hook": "Never apply to two hundred jobs with one resume. An AI job agent fixes it.",
-      "hook_score": 80.4,
-      "post": "2026-11-18 19:00 IST"
-    },
-    {
-      "slug": "pharma10",
-      "date": "2026-11-10",
-      "topic": "10 mid cap pharma stocks and the medicines they make",
-      "style": "Medicine shelf + user cartoon host",
-      "voice": "am_michael",
-      "colour": "blue",
-      "hook": "Nobody tells you which company makes the medicine in your home. Here are ten.",
-      "hook_score": 80.4,
-      "post": "2026-11-19 19:00 IST"
-    },
-    {
-      "slug": "cupid",
-      "date": "2026-11-10",
-      "topic": "Cupid Ltd: products, tenders, growth guidance, operations, valuation check",
-      "style": "User cartoon host + drawn products and data cards",
-      "voice": "af_heart",
-      "colour": "pink",
-      "hook": "Nobody tells you a condom company plans to grow revenue one hundred and twenty three percent in one year.",
-      "hook_score": 80.4,
-      "post": "2026-11-20 19:00 IST"
-    },
-    {
-      "slug": "mana",
-      "date": "2026-11-10",
-      "topic": "Manappuram Finance: branches, profit per branch per day, gold loan model, growth, risks",
-      "style": "Gold-loan counter + user cartoon host",
-      "voice": "am_michael",
-      "colour": "gold",
-      "hook": "Never underestimate a gold loan shop. Every Manappuram branch earns about twelve thousand rupees profit a day.",
-      "hook_score": 81.8,
-      "post": "2026-11-21 19:00 IST"
-    },
-    {
-      "slug": "cipla",
-      "date": "2026-11-10",
-      "topic": "Cipla: geography revenue split, therapy areas, HIV story, Q2 FY27 profit drop",
-      "style": "Revenue donut + user cartoon host",
-      "voice": "af_heart",
-      "colour": "green",
-      "hook": "Nobody tells you where Cipla makes its money. Eighty six countries, here is the split.",
-      "hook_score": 77.5,
-      "post": "2026-11-22 19:00 IST"
-    },
-    {
-      "slug": "stylestory",
-      "date": "2026-11-11",
-      "topic": "Two friends, same 1 lakh bonus, 10 years: hype vs index fund (fictional), one chapter per animation style",
-      "style": "9 styles in one reel: comic, synthwave, domino, isometric, glow atom, maths diagram, 3D chart, paper-cut, flat vector",
-      "voice": "am_michael",
-      "colour": "orange",
-      "hook": "Never waste a one lakh rupee bonus. Two friends, same money, ten years later.",
-      "hook_score": 86.8,
-      "post": "2026-11-23 19:00 IST"
-    },
-    {
-      "slug": "eqmf",
-      "date": "2026-11-11",
-      "topic": "Stocks vs mutual funds: ownership vs basket, who picks/how many, ₹10,000 example, costs, tax, who should pick what",
-      "style": "Vox paper collage + paper-cut",
-      "voice": "af_heart",
-      "colour": "teal",
-      "hook": "Never confuse stocks and mutual funds again. Same ten thousand rupees, two very different rides.",
-      "hook_score": 80.4,
-      "post": "2026-11-24 19:00 IST"
-    },
-    {
-      "slug": "roadair",
-      "date": "2026-11-11",
-      "topic": "Highway & airport concession stocks: IRB projects + end years, GMR airport terms, risks",
-      "style": "Pro-edit dark (reel-director rules)",
-      "voice": "am_michael",
-      "colour": "orange",
-      "hook": "Never buy a toll road stock without checking this date. Mumbai Pune Expressway, 2030.",
-      "hook_score": 81.1,
-      "post": "2026-11-25 19:00 IST"
-    },
-    {
-      "slug": "jio",
-      "date": "2026-11-12",
-      "voice": "af_heart",
-      "hook": "Never chase a hot listing like Jio. Here's the math, two weeks later.",
-      "score": 80.4,
-      "style": "pro edit dark, no cover frame, 43s",
-      "post": "2026-11-12 19:00 IST",
-      "test": "new format: trending stock + debate + take + comment keyword"
-    },
-    {
-      "slug": "cupidq2",
-      "date": "2026-11-12",
-      "voice": "am_michael",
-      "hook": "Never buy Cupid's seven percent jump without reading this.",
-      "score": 94.8,
-      "style": "light motion, no cover frame, 47s",
-      "post": "2026-11-12 12:30 IST",
-      "test": "new format, light theme vs Jio dark"
-    },
-    {
-      "slug": "ram14",
-      "date": "2026-11-12",
-      "voice": "af_heart",
-      "hook": "Nobody tells you what Rama's fourteen years teach investors. One lakh became twenty six lakh.",
-      "score": 73.0,
-      "style": "light gold motion, no cover frame, 45s",
-      "post": "2026-11-13 19:00 IST"
-    },
-    {
-      "slug": "divi6",
-      "date": "2026-11-13",
-      "voice": "am_michael",
-      "hook": "Nobody tells you these six stocks pay you every year.",
-      "score": 81.4,
-      "style": "light mint cheat-sheet, no cover frame, 37s",
-      "post": "2026-11-14 19:00 IST"
-    },
-    {
-      "date": "2026-11-13",
-      "slug": "weekly_2026-11-13",
-      "tag": "weekly-recap",
-      "topic": "YouTube weekly recap 7–13 Nov 2026: race10, turkey, lossmath, under20, midcap6, usstock, invest4 (10:07, 7 parts)",
-      "voice": "am_michael",
-      "metricool_id": 426578967,
-      "publish": "2026-11-13 16:00 IST",
-      "platform": "youtube video"
-    },
-    {
-      "slug": "divi6ta",
-      "date": "2026-11-13",
-      "voice": "vidIQ Sarah (Tamil)",
-      "style": "Tamil audio + English on-screen text; light mint; 46s",
-      "note": "alternative to divi6, post only one"
-    },
-    {
-      "date": "2026-11-13",
-      "slug": "monkey",
-      "tag": "animal-friday",
-      "topic": "Animal Friday: Monkey vs Elephant - overtrading; SEBI FY26 F&O study (87.7% lost, ₹91,685 Cr loss, avg loser -₹1.47 L, ~₹24,800 Cr costs, options 92% of losses)",
-      "angle": "story",
-      "style": "paper Vox v2 light, original monkey + elephant characters",
-      "voice": "af_heart",
-      "length_s": 78.0,
-      "hook": "Never trade like the monkey. Eighty eight percent of F and O traders lost money doing it.",
-      "hook_score": 81.1,
-      "thumb_theme": "red",
-      "follow_overlay": true,
-      "status": "scheduled",
-      "files": "2026-11-13/monkey_*",
-      "metricool_id": 426675044,
-      "scheduled": "2026-11-13 18:00 IST IG REEL + YT Short",
-      "metricool_month_count": "19/20"
-    },
-    {
-      "slug": "penny15",
-      "date": "2026-11-13",
-      "voice": "am_michael",
-      "hook": "Nobody tells you this twelve rupee stock is worth one point four lakh crore.",
-      "score": 78.7,
-      "style": "doodle paper (HyperFrames), 44s",
-      "post": "2026-11-15 19:00 IST"
-    },
-    {
-      "slug": "earntax",
-      "title": "Earn → tax, spend → tax again (income tax + GST)",
-      "voice": "female af_heart",
-      "style": "doodle paper + owner's doodle stickers",
-      "date": "2026-11-13",
-      "scheduled": "2026-11-14 07:00 YT+IG"
-    },
-    {
-      "slug": "weekmov-2026-11-13",
-      "voices": "gain=male(am_michael), loss=female(af_heart)"
-    },
-    {
-      "date": "2026-11-16",
-      "slug": "tradetypes",
-      "topic": "Intraday vs swing vs F&O with real trades (Kalyan 11-13 Nov, Nifty fut 16 Nov 9:52)",
-      "voice": "am_michael",
-      "style": "paper Vox HyperFrames, camera moves (whip pans, tracking, push-ins)",
-      "length_s": 85.9,
-      "status": "draft, awaiting owner review"
-    },
-    {
-      "date": "2026-11-16",
-      "slug": "nhit-1-lakh",
-      "topic": "₹1 lakh in NHIT InvIT: payouts (Jun ₹3.187, Sep ₹2.529/unit) + catch: 25,000-unit lot ≈ ₹42 lakh; public InvITs (RIIT) 1 unit",
-      "voice": "af_heart",
-      "style": "colourful paper Vox, camera moves",
-      "length_s": 74.2,
-      "status": "draft, awaiting owner review"
-    },
-    {
-      "date": "2026-11-17",
-      "slug": "teasip",
-      "topic": "Tea/coffee not our tradition → ₹25 daily SIP: ₹1.22L in 20 yrs, ≈₹4.9L at Nifty 50 TRI past 12.44%",
-      "voice": "am_michael",
-      "style": "colourful paper Vox, camera moves",
-      "length_s": 65.5,
-      "status": "draft, awaiting owner review"
-    },
-    {
-      "date": "2026-11-17",
-      "slug": "under50-carousel",
-      "topic": "Carousel: 15 Nifty stocks under ₹50 by market cap (1 large, 3 mid, 11 small) + 7-step filter",
-      "format": "carousel 9 slides",
-      "status": "draft, awaiting owner review"
-    },
-    {
-      "date": "2026-11-18",
-      "slug": "ipo1118",
-      "tag": "ipo-listing",
-      "ipos": [
-        "BLS Polymers",
-        "SFC Environmental Technologies",
-        "M.K. Sons Fine Jewels",
-        "Bombay Coated & Special Steels"
-      ],
-      "topic": "IPO listing report: subscription vs listing day vs 17 Nov close (BLS 241x +79.2%/+83.7%; SFC 9.5x +29.1%/+31.1%; MK Sons 5.1x +0.1%/+15.8%; Bombay Coated 63.9x +15.6%/+1.7%)",
-      "angle": "myth-busting",
-      "hook": "Never trust the subscription number. This IPO lost almost all its listing gain.",
-      "hook_score": 83.0,
-      "voice": "af_heart",
-      "length_s": 79.7,
-      "style": "paper Vox HyperFrames, camera moves, bar race + real NSE charts",
-      "thumb_theme": "purple",
-      "follow_overlay": true,
-      "status": "queued",
-      "scheduled": "2026-11-18 10:00 IST IG reel + trial + story 11:00 + YT Short",
-      "files": "autopost/media/ipo-listing-report-bls-polymers-sfc-mk-sons-bombay-coated-18-nov-2026*"
-    },
-    {
-      "date": "2026-11-18",
-      "slug": "firstcry-brainbees-business-model-baby-products-profit-explained",
-      "voice": "male"
-    },
-    {
-      "date": "2026-11-18",
-      "slug": "kalyan-jewellers-business-showrooms-world-map-q2-profit-explained",
-      "voice": "female"
-    },
-    {
-      "date": "2026-11-19",
-      "slug": "irfc-multibagger-or-trap-railway-finance-26-to-229-to-81",
-      "voice": "male"
-    },
-    {
-      "date": "2026-11-19",
-      "slug": "manappuram-finance-gold-loan-multibagger-or-trap-q2-profit-223",
-      "voice": "female"
-    },
-    {
-      "date": "2026-11-19",
-      "slug": "anthropic-ipo-ant-nasdaq-opportunity-or-bubble-19-nov",
-      "voice": "male"
-    },
-    {
-      "date": "2026-11-20",
-      "slug": "weekly_2026-11-20",
-      "tag": "weekly-recap",
-      "topic": "YouTube weekly recap 14–20 Nov 2026: anthropic-ipo, irfc, ipo1118, manappuram, kalyan, nhit-1-lakh, earntax (10:03, 7 parts)",
-      "voice": "af_heart",
-      "publish": "2026-11-20 16:00 IST",
-      "platform": "youtube video (own auto-poster)",
-      "youtube": "https://www.youtube.com/watch?v=Spf2wQeVNeE"
-    },
-    {
-      "date": "2026-11-20",
-      "slug": "kaadu1",
-      "tag": "animal-friday",
-      "topic": "Kaadu Bank Ep 1: Ammu's Weekly Grain - small SIP, big pile (AMFI Oct 2026: SIP inflow ₹32,160 Cr, 9.99 Cr accounts paid, ~₹3,216/account, SIP AUM ₹17.68 L Cr)",
-      "series": "Kaadu Bank",
-      "episode": 1,
-      "angle": "story",
-      "style": "paper Vox v2 light + camera moves, Kaadu Bank cast (vox/kaadu_cast.py)",
-      "voice": "am_michael",
-      "length_s": 78.1,
-      "hook": "Never laugh at your small SIP. Almost ten crore accounts paid one last month.",
-      "hook_score": 82.3,
-      "thumb_theme": "green",
-      "follow_overlay": true,
-      "callback": "Ep1 opens with pilot: Mani paid a fee on every jump",
-      "next": "Ep 2: Kili's Hot Tip",
-      "status": "queued",
-      "scheduled": "2026-11-20 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
-      "queue_id": "kaadu-bank-ep1-2026-11-20",
-      "files": "2026-11-20/kaadu1_*"
-    },
-    {
-      "date": "2026-11-20",
-      "slug": "can-you-predict-gold-rate-india-comex-rupee-formula",
-      "topic": "Can you predict India's gold rate? Comex x rupee / 3.11 x 1.15 duty; 18 Nov check Rs 1,31,178 vs MCX open 1,31,624",
-      "voice": "female"
-    },
-    {
-      "date": "2026-11-20",
-      "slug": "gold-price-india-1990-2026-why-it-fell-why-it-rose",
-      "topic": "Gold in India 1990-2026: every fall and jump and why (RBI Table 35)",
-      "voice": "male"
-    },
-    {
-      "date": "2026-11-21",
-      "slug": "penny15_1121",
-      "tag": "penny-weekly",
-      "topic": "15 Penny Stocks of the Week 16–20 Nov 2026 (Nifty 500 under ₹50): only 4 rose, all banks; top Central Bank +6.67%, worst Vedanta Iron & Steel −9.34%; all 15 below 1-yr high (Reliance Power −57.7%)",
-      "series": "15 Penny Stocks of the Week",
-      "angle": "numbered",
-      "style": "doodle HyperFrames (motion/penny15) + camera moves, no subtitles",
-      "voice": "af_heart",
-      "length_s": 67.1,
-      "hook": "You won't guess what the only four rising penny stocks this week have in common.",
-      "hook_score": 70.0,
-      "thumb_theme": "blue",
-      "data": "own fallback: INDmoney 1week candles (movers run for 20 Nov missing; period.json still 13 Nov)",
-      "status": "queued",
-      "scheduled": "2026-11-21 12:00 IST IG reel + trial + story 13:00 + YT Short (own auto-poster)",
-      "queue_id": "penny15-weekly-2026-11-21",
-      "files": "autopost/media/15-penny-stocks-this-week-india-16-20-nov-2026*"
-    },
-    {
-      "date": "2026-11-21",
-      "slug": "antday1",
-      "tag": "anthropic-ipo-followup",
-      "topic": "Anthropic (ANT) listed on Nasdaq: IPO $83 (band $70-78), 980M shares, $81.3B raised; day 1 open $111.50 / high $115.10 / low $92.72 / close $97.17 (+17.1%), ~$1.76T; day 2 close $88.91 (-8.5%, +7.1% vs IPO), low $83.05; opening buyers ~-20.3%",
-      "angle": "result-first / POV (who's up)",
-      "style": "paper-collage (antipo engine) with real daily candles, no subtitles",
-      "voice": "am_michael",
-      "length_s": 86.7,
-      "hook": "Nobody tells you this about Anthropic's IPO. Opening buyers are down. Who's up?",
-      "hook_score": 81.6,
-      "thumb_theme": "navy",
-      "data": "INDmoney get_us_stocks_ohlc/details (19-20 Nov 2026); IPO price/size SEC filing via TechCrunch/AP/Forbes; value at close CNN; S-1 for revenue/loss/votes",
-      "disclosure": "Made with Claude, an Anthropic AI (conflict of interest) on screen + caption + YT description",
-      "status": "queued",
-      "scheduled": "2026-11-21 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
-      "queue_id": "antday1-2026-11-21",
-      "files": "autopost/media/anthropic-ipo-ant-day-1-2-what-happened-nasdaq-20-nov-2026*",
-      "approval": "owner chat 19 Nov 2026 21:25 IST 'ok for above all'"
-    },
-    {
-      "date": "2026-11-21",
-      "slug": "weekmov-2026-11-20",
-      "tag": "movers-weekly",
-      "topic": "Top 10 weekly gainers/losers 16–20 Nov 2026 (Nifty 100/Midcap 150/Smallcap 250): top gainer Max Healthcare +14.1%, top loser Kaynes Technology −15.2%; Nifty 50 +2.6%",
-      "voices": "gain=male(am_michael), loss=female(af_heart)",
-      "length_s": {
-        "gain": 42.0,
-        "loss": 37.3
-      },
-      "data": "INDmoney 1week candles, 500/500 constituents; extremes spot-checked vs 1day candles",
-      "status": "queued",
-      "scheduled": "2026-11-22 07:00 gainers, 09:00 losers IST (YT+IG+trial+story); owner approved rerun 21 Nov 18:39 IST",
-      "queue_id": [
-        "top-gainers-this-week-nifty-large-mid-smallcap-2026-11-20",
-        "top-losers-this-week-nifty-large-mid-smallcap-2026-11-20"
-      ],
-      "files": "autopost/media/top-{gainers,losers}-this-week-nifty-large-mid-smallcap-2026-11-20*"
-    },
-    {
-      "date": "2026-11-22",
-      "slot": "11:00",
-      "slug": "teasip",
-      "topic": "Tea/coffee money → ₹25 daily SIP (20-yr Nifty 50 TRI illustration)",
-      "voice": "af_heart",
-      "engine": "hyperframes",
-      "status": "posted",
-      "posted": "autopost queue teasip-2026-11-22"
-    },
-    {
-      "date": "2026-11-22",
-      "slug": "semiconductor-penny-stocks-india-multibagger-or-trap",
-      "topic": "Semiconductor penny stocks: multibagger or trap? SPEL (shut factory), MIC, Artificial Electronics, RIR, MosChip; cinematic HyperFrames",
-      "voice": "male"
-    },
-    {
-      "date": "2026-11-22",
-      "slug": "1-lakh-in-2021-which-stock-made-crores-2026",
-      "topic": "Rs 1 lakh in 2021 story (Ravi): 10 real stocks, Cupid 1.49 cr, Nurture Well 1.28 cr, Paytm IPO loss; cinematic HyperFrames",
-      "voice": "female"
-    },
-    {
-      "date": "2026-11-23",
-      "slug": "ipo1123",
-      "tag": "ipo-upcoming",
-      "ipos": [
-        "Foodlink F&B Holdings (India)",
-        "Integris Medtech"
-      ],
-      "topic": "IPOs this week: Foodlink F&B (opens 26 Nov; China Bistro/India Bistro/Art of Dum + wedding catering; 28 outlets, 13 UAE; FY26 rev ₹567.5 cr, PAT ₹29.1 cr, Apr–Sep 26 loss ₹16.2 cr; ₹192 cr fresh + OFS 88.35 lakh sh) and Integris Medtech (opens 27 Nov; stents, balloons, lab diagnostics; plants India/Germany/Netherlands; 65+ markets, ~65% revenue abroad; FY25 rev ₹1,902 cr, PAT ₹70.7 cr; ₹600 cr fresh + OFS 1.08 cr sh); price bands not out as of 23 Nov 7 am",
-      "angle": "numbered / business-first (price band not out)",
-      "hook": "Two IPOs open this week. Your mistake? Not knowing what they sell.",
-      "hook_score": 93.8,
-      "voice": "am_michael",
-      "length_s": 85.3,
-      "style": "paper Vox HyperFrames, camera moves, world maps + profit bars + donut, no subtitles",
-      "thumb_theme": "purple",
-      "follow_overlay": true,
-      "data": "chittorgarh.com (updated 20 Nov 2026), multibagg.ai RHP note (20 Nov), newboard.in DRHP study (15 Nov), goodreturns.in (22 Nov)",
-      "status": "queued",
-      "scheduled": "2026-11-23 10:00 IST (autopost ipo-upcoming-2026-11-23)",
-      "youtube": "https://youtube.com/shorts/DNfnljh6jSo",
-      "files": "autopost/media/ipos-this-week-foodlink-integris-medtech-business-price-band-23-nov-2026*"
-    },
-    {
-      "date": "2026-11-23",
-      "slug": "kt3",
-      "tag": "kings-treasury",
-      "episode": 3,
-      "topic": "King's Treasury Ep 3 'One Ship, All the Gold': diversification; Yes Bank ₹404 (Aug 2018 high, stockpricearchive.com) → ₹5.55 (6 Mar 2020 intraday low, Business Standard) −98.6% vs Nifty 50 above 11,700 (28 Aug 2018) → 10,989 (6 Mar 2020) ≈ −6%; today Yes Bank ₹17.91, Nifty 25,800.6 (NSE close 20 Nov 2026, INDmoney)",
-      "hook": "General Veeran put all his gold on one ship. One storm, and ninety nine percent was gone.",
-      "voice": "af_heart",
-      "length_s": 79.4,
-      "style": "paper storybook (seeds engine), flat vector cast, no subtitles",
-      "thumb_theme": "navy",
-      "follow_overlay": true,
-      "status": "queued",
-      "scheduled": "2026-11-23 18:00 IST (autopost kt3-2026-11-23)",
-      "files": "autopost/media/kings-treasury-ep3-one-ship-all-the-gold-diversification-yes-bank-nifty*"
-    },
-    {
-      "slug": "gold-jewellery-bill-chennai-making-charges-va-gst-hallmark",
-      "date": "2026-11-23",
-      "voice": "male",
-      "tag": "chennai-toon",
-      "topic": "Gold board rate vs jewellery bill (VA, GST, hallmark) - first Chennai Toon reel"
-    },
-    {
-      "date": "2026-11-24",
-      "slug": "ireda-multibagger-or-trap-32-to-310-to-132",
-      "tag": "multibagger-or-trap",
-      "topic": "IREDA multibagger or trap: IPO ₹32 (Nov 2023, 5paisa) → record high ₹310 intraday (15 Jul 2024, Business Standard) → ₹132.20 (NSE close 23 Nov 2026, INDmoney), -57% from top; Q2 FY27 (19 Oct 2026): income +14%, disbursements +31%, net NPA 1.97%→1.08%, PAT ₹554 cr (+1%), finance cost +13%, provisions ₹187 vs ₹70 cr; ₹673 cr Gensol-linked fraud exposure; govt stake 75%→71.76% after Jun 2025 QIP; ~2.6x book",
-      "angle": "contrarian / result-first",
-      "hook": "Nobody tells you why IREDA fell 57% while its new loans jumped 31%.",
-      "hook_score": 81.6,
-      "voice": "af_heart",
-      "length_s": 88.5,
-      "style": "PCJ paper collage (ireda.py), no subtitles",
-      "thumb_theme": "emerald",
-      "status": "queued",
-      "scheduled": "2026-11-24 19:00 IST (autopost ireda-multibagger-or-trap-2026-11-24)",
-      "files": "autopost/media/ireda-multibagger-or-trap-32-to-310-to-132*"
-    },
-    {
-      "date": "2026-11-25",
-      "slug": "ipo1125",
-      "tag": "ipo-listing",
-      "ipos": [
-        "Mahanadi Coalfields",
-        "Crystal Crop Protection",
-        "EAAA India Alternatives"
-      ],
-      "topic": "IPO listing report (no new mainboard listing 11-24 Nov, so closed IPOs + latest uncovered listing): Mahanadi Coalfields ₹8,981 cr 100% OFS, band ₹129-136, 1.52x (QIB 4.95x, NII 0.66x, retail 0.48x), lists 27 Nov; Crystal Crop Protection ₹455 cr, band ₹259-272, 17.68x (NII 39.16x, QIB 15.81x, retail 9.71x), lists 26 Nov; EAAA India Alternatives 5.3x, issue ₹1,665 → NSE open ₹1,675.50 (+0.6%) → day-1 close ₹1,727.80 (+3.8%) → ₹1,822.20 on 23 Nov (+9.4%)",
-      "angle": "myth-busting / contrast (big demand ≠ big listing)",
-      "hook": "Never trust IPO hype: a ₹8,981 crore IPO got retail bids for just 48%.",
-      "hook_score": 77.5,
-      "voice": "am_michael",
-      "length_s": 85.0,
-      "style": "PCJ paper collage (ipo1125.py), scoreboard + real NSE daily closes, myth vs fact, no subtitles",
-      "thumb_theme": "purple",
-      "follow_overlay": true,
-      "data": "Chittorgarh + Trendlyne subscription (20/23 Nov 2026); Business Standard (19 Nov 2026); NSE daily closes via INDmoney (2-23 Nov 2026); 5paisa/Groww listing (2 Nov 2026)",
-      "status": "queued",
-      "scheduled": "2026-11-25 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
-      "queue_id": "ipo-listing-2026-11-25",
-      "files": "autopost/media/ipo-listing-report-mahanadi-coalfields-crystal-crop-eaaa-25-nov-2026*"
-    },
-    {
-      "date": "2026-11-25",
-      "slug": "bigbull",
-      "topic": "Big Bull lesson: Jhunjhunwala ₹5,000 → ₹46,000 Cr, Titan, most gains after 55",
-      "voice": "af_heart",
-      "style": "PCJ paper collage",
-      "length_s": 57.6,
-      "queue_id": "bigbull-2026-11-25",
-      "scheduled": "2026-11-25 12:01 IST IG reel + trial + story + YT Short"
-    },
-    {
-      "date": "2026-11-25",
-      "slug": "swteam",
-      "topic": "AI software company: 8 agents (PM, architect, devs, tester, security, release) + 1 human approver",
-      "voice": "af_heart",
-      "style": "PCJ paper collage",
-      "length_s": 59.4,
-      "queue_id": "swteam-2026-11-25",
-      "scheduled": "2026-11-25 13:13 IST IG reel + trial + story + YT Short"
-    },
-    {
-      "date": "2026-11-25",
-      "slug": "offagent",
-      "topic": "AI office agent: chatbot vs agent, 4 steps, 3 safety rules, comment AGENT for DM guide",
-      "voice": "am_michael",
-      "style": "PCJ paper collage",
-      "length_s": 50.0,
-      "queue_id": "offagent-2026-11-25",
-      "scheduled": "2026-11-25 22:23 IST IG reel + trial + story + YT Short"
-    },
-    {
-      "date": "2026-11-25",
-      "slug": "ipochain",
-      "topic": "How an IPO works, full chain with Lenskart: bid, allotment, fresh vs OFS, listing, 1-year lock-ins, sell costs, tax",
-      "voice": "am_michael",
-      "style": "PCJ paper collage",
-      "length_s": 105.0,
-      "queue_id": "ipochain-2026-11-25",
-      "scheduled": "2026-11-25 22:23 IST IG reel + trial + story + YT Short"
-    },
-    {
-      "date": "2026-11-25",
-      "slug": "twofriends",
-      "topic": "Two friends: SIP at 25 (₹5.51 Cr) vs at 45 (₹47.6 L), 12% illustration, inflation note",
-      "voice": "af_heart",
-      "style": "PCJ paper collage",
-      "length_s": 65.1,
-      "queue_id": "twofriends-2026-11-25",
-      "scheduled": "2026-11-25 22:51 IST IG reel + trial + story + YT Short"
-    },
-    {
-      "date": "2026-11-26",
-      "slug": "hypecheck",
-      "topic": "Penny stock hype vs reality: 'best multibagger under ₹20 for 2026' list, 10/10 below list price, ₹1 L -> ₹63,810",
-      "voice": "am_michael",
-      "style": "PCJ paper collage",
-      "length_s": 71.5,
-      "queue_id": "hypecheck-2026-11-26",
-      "scheduled": "2026-11-26 15:13 IST IG reel + trial + story + YT Short"
-    },
-    {
-      "date": "2026-11-26",
-      "slug": "paytm-multibagger-or-trap-ipo-2150-low-310-today-1769",
-      "tag": "multibagger-or-trap",
-      "topic": "Paytm multibagger or trap: IPO ₹2,150 (Nov 2021) → day-1 close ₹1,564 (-27%, BSE) → record low ₹310 (9 May 2024, after RBI Jan 2024 action on Paytm Payments Bank) → ₹1,768.90 (26 Nov 2026, NSE via INDmoney): -18% vs IPO, 5.7x from low; Q2 FY27 (26 Oct 2026): revenue ₹2,648 cr +28%, PAT ₹225 cr vs ₹21 cr, EBITDA ₹270 cr +90%, GMV ₹7.1 lakh cr +26%, fin services ₹912 cr +49%; 19 Nov -8.68% on UPI MDR delay report; RBI cancelled PPBL licence 24 Apr 2026",
-      "angle": "two endings / result-first",
-      "hook": "Never judge Paytm by its IPO. It crashed 86%, then rose 5.7 times. Multibagger, or trap?",
-      "hook_score": 71.8,
-      "voice": "af_heart",
-      "length_s": 88.5,
-      "style": "PCJ paper collage (paytm.py), no subtitles",
-      "thumb_theme": "blue",
-      "status": "queued",
-      "scheduled": "2026-11-26 19:00 IST IG reel + trial + story 20:00 + YT Short (own auto-poster)",
-      "queue_id": "paytm-multibagger-or-trap-2026-11-26",
-      "files": "autopost/media/paytm-multibagger-or-trap-ipo-2150-low-310-today-1769*"
-    },
-    {
-      "date": "2026-11-27",
-      "slug": "autoten",
-      "topic": "10 auto stocks: Oct 2026 sales, top seller, export markets, 1y move (cars down, bikes/trucks up)",
-      "voice": "af_heart",
-      "style": "PCJ paper collage",
-      "length_s": 106.1,
-      "queue_id": "autoten-2026-11-27",
-      "scheduled": "2026-11-27 11:02 IST IG reel + trial + story + YT Short"
-    },
-    {
-      "date": "2026-11-27",
-      "slug": "weekly_2026-11-27",
-      "tag": "weekly-recap",
-      "topic": "YouTube weekly recap 21–27 Nov 2026: paytm, autoten, ireda, hypecheck, ipo1123, ipo1125 (9:20, 6 parts)",
-      "voice": "am_michael",
-      "parts": 6,
-      "length_s": 559.8,
-      "size_mb": 95.6,
-      "publish": "2026-11-27 16:00 IST",
-      "platform": "youtube video (own auto-poster)",
-      "queue_id": "weekly-recap-2026-11-27",
-      "youtube": "https://www.youtube.com/watch?v=fLfJhua_MEQ",
-      "files": "autopost/media/this-week-in-indian-market-weekly-recap-21-27-nov-2026*"
-    },
-    {
-      "date": "2026-11-27",
-      "slug": "kaadu2",
-      "tag": "animal-friday",
-      "topic": "Kaadu Bank Ep 2: Kili's Hot Tip - free tips and pump-and-dump (SEBI final order 26 Apr 2023: Telegram tip channel ~50,000 subscribers, unlawful gains ~₹2.84 Cr, penalties ~₹5.8 Cr, bans 1-3 years)",
-      "series": "Kaadu Bank",
-      "episode": 2,
-      "angle": "story",
-      "style": "paper Vox v2 light + camera moves, Kaadu Bank cast (vox/kaadu_cast.py)",
-      "voice": "af_heart",
-      "length_s": 80.5,
-      "hook": "Never trust a free stock tip. Fifty thousand people learned why.",
-      "hook_score": 92.6,
-      "thumb_theme": "red",
-      "follow_overlay": true,
-      "callback": "Ep1: Kili laughed at Ammu's one small grain ('Nothing!')",
-      "next": "Ep 3: Ponni's Hidden Nuts",
-      "status": "queued",
-      "scheduled": "2026-11-27 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
-      "queue_id": "kaadu-bank-ep2-2026-11-27",
-      "files": "autopost/media/kaadu-bank-ep2-kili-hot-tip-*"
-    },
-    {
-      "date": "2026-11-27",
-      "slug": "weekmov-2026-11-27",
-      "tag": "movers-weekly",
-      "topic": "Top 10 weekly gainers/losers 23–27 Nov 2026 (Nifty 100/Midcap 150/Smallcap 250): top gainer Jupiter Wagons +17.6%, top loser APL Apollo Tubes −28.9%; Nifty 50 −0.8%",
-      "voices": "gain=male(am_michael), loss=female(af_heart)",
-      "length_s": {
-        "gain": 41.7,
-        "loss": 40.5
-      },
-      "data": "INDmoney 1week candles, 500/500 constituents, 4 sessions (24 Nov holiday); extremes spot-checked vs 1day candles",
-      "status": "queued",
-      "scheduled": "2026-11-28 07:00 gainers, 09:00 losers IST (YT+IG+trial+story); standing order owner chat 16 Nov 2026 09:46 IST",
-      "queue_id": [
-        "top-gainers-this-week-nifty-large-mid-smallcap-2026-11-27",
-        "top-losers-this-week-nifty-large-mid-smallcap-2026-11-27"
-      ],
-      "files": "autopost/media/top-{gainers,losers}-this-week-nifty-large-mid-smallcap-2026-11-27*"
-    },
-    {
-      "date": "2026-11-28",
-      "slug": "penny15_1128",
-      "tag": "penny-weekly",
-      "topic": "15 Penny Stocks of the Week 23–27 Nov 2026 (Nifty 500 under ₹50): same 15 names as last week; 4 rose again but none were banks (last week's 4 bank winners all fell); top Bharat Coking Coal +2.17%, Vedanta Iron & Steel +1.72% (last week's worst), worst Tata Teleservices −6.14%; all 15 below 1-yr high (Reliance Power −58.1%)",
-      "series": "15 Penny Stocks of the Week",
-      "angle": "result-first (reversal of last week)",
-      "style": "doodle HyperFrames (motion/penny15) + camera moves, no subtitles",
-      "voice": "am_michael",
-      "length_s": 74.6,
-      "hook": "You won't guess what happened to last week's four winning penny stocks.",
-      "hook_score": 76.4,
-      "thumb_theme": "blue",
-      "data": "studio/weekmov CSVs (movers run 27 Nov, INDmoney 1week candles, 4 sessions, 24 Nov holiday); 52w high + mcap from get_indian_stocks_details; BHARATCOAL/TTML spot-checked vs 1day candles",
-      "status": "queued",
-      "scheduled": "2026-11-28 12:00 IST IG reel + trial + story 13:00 + YT Short (own auto-poster)",
-      "queue_id": "penny15-weekly-2026-11-28",
-      "files": "autopost/media/15-penny-stocks-this-week-india-23-27-nov-2026*"
-    },
-    {
-      "date": "2026-11-28",
-      "slug": "homeloan",
-      "topic": "₹50 L home loan, 20 y at 8%: 4 ways to cut interest, reduce tenure not EMI",
-      "voice": "af_heart",
-      "style": "PCJ paper collage",
-      "length_s": 61.4,
-      "queue_id": "homeloan-2026-11-28",
-      "scheduled": "2026-11-28 18:19 IST IG reel + trial + story + YT Short"
-    },
-    {
-      "date": "2026-11-29",
-      "slug": "groww",
-      "tag": "business-explainer",
-      "topic": "How Groww makes money: Q2 FY27 (Jul-Sep 2026) total income ₹1,541 cr (+44%), PAT ₹725 cr (+54%); mix equity F&O 44.8% (56.9% yr ago), stocks 17.4%, MTF 10.1% (book ₹4,351 cr +161%), float 8.4%, commodities 6.2%, PL+LAS 5.9%, other 7.3%; NSE active clients Oct 2026 1.38 cr (29.43%); IPO ₹100 (12 Nov 2025) → ₹222.41 (27 Nov 2026), mcap ≈ ₹1.40 lakh cr; risk F&O −14.3% QoQ after SEBI closing-auction rule",
-      "angle": "myth-busting (not a mutual fund app)",
-      "style": "HyperFrames business template (motion/groww, Mint Ledger restyle of FirstCry Soft Nursery) + camera moves, no subtitles",
-      "voice": "am_michael",
-      "length_s": 85.4,
-      "hook": "Groww made seven hundred twenty five crore rupees profit in three months. You won't guess where half its money comes from.",
-      "hook_score": 73.0,
-      "thumb_theme": "emerald",
-      "follow_overlay": true,
-      "data": "Q2 FY27 results 14 Oct 2026 via Business Today/Inc42/Finology/Multibagg; NSE active clients Oct 2026 via Analytics Insight/KnowYourBrokerage; IPO Business Standard 12 Nov 2025; INDmoney details + 1week OHLC 29 Nov 2026",
-      "approval": "owner chat 19 Nov 2026 21:25 IST 'ok for above all'; moved from Sat 28 Nov 18:00",
-      "status": "queued",
-      "scheduled": "2026-11-29 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
-      "queue_id": "groww-business-explainer-2026-11-29",
-      "files": "autopost/media/how-groww-makes-money-revenue-mix-fno-mtf-q2-fy27*"
-    },
-    {
-      "date": "2026-11-29",
-      "slug": "divwk_1129",
-      "tag": "dividend-weekly",
-      "topic": "Dividend Week Ahead 30 Nov–4 Dec 2026: no NSE mainboard stock >₹1,000 Cr goes ex-dividend (INDmoney/Rupeezy/Kotak Neo/Anand Rathi, 28–29 Nov; only Altius InvIT ex 30 Nov) → fallback 'Dividend payers to know': INDmoney TTM yield REC 5.72% (₹17.10), NMDC 5.15% (₹3.50), HPCL 4.99% (₹19.25), Oil India 3.51% (₹15.00), Canara Bank 3.20% (₹4.20), Bank of Baroda 3.10% (₹8.50), 25–27 Nov 2026; ex-date rule + tax/not-guaranteed catch",
-      "stocks": [
-        "REC",
-        "NMDC",
-        "HPCL",
-        "Oil India",
-        "Canara Bank",
-        "Bank of Baroda"
-      ],
-      "angle": "result-first",
-      "hook": "Not one big stock goes ex-dividend this week. These six paid you over the last year.",
-      "hook_score": 82.3,
-      "style": "HyperFrames divi6ta template (motion/divwk_1129) + camera moves, no subtitles",
-      "voice": "af_heart",
-      "length_s": 54.7,
-      "thumb_theme": "green",
-      "queue_id": "dividend-week-ahead-2026-11-29",
-      "scheduled": "2026-11-29 18:00 IST IG reel + trial + story + YT Short"
-    },
-    {
-      "date": "2026-11-29",
-      "slug": "tennum",
-      "topic": "10 money numbers every Indian should know (tax, DICGC, emergency fund, term cover, EMI, credit card, rule of 72, 1930)",
-      "voice": "am_michael",
-      "style": "PCJ paper collage",
-      "length_s": 72.7,
-      "queue_id": "tennum-2026-11-30",
-      "scheduled": "2026-11-30 08:00 IST IG reel + trial + story + YT Short"
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "salsplit",
-      "topic": "₹1 lakh salary split: pay yourself first, every rupee, ₹20k SIP -> ₹1.84 Cr",
-      "voice": "af_heart",
-      "style": "PCJ paper collage",
-      "length_s": 57.9,
-      "queue_id": "salsplit-2026-12-01",
-      "scheduled": "2026-12-01 19:30 IST IG reel + trial + story + YT Short (video in Release media-2026-12)"
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "qual15",
-      "topic": "15 quality small caps (NSE Smallcap250 Quality 50): business, P/E, ROCE",
-      "voice": "am_michael",
-      "style": "PCJ paper collage",
-      "length_s": 91.1,
-      "queue_id": "qual15-2026-12-02",
-      "scheduled": "2026-12-02 19:30 IST IG reel + trial + story + YT Short (video in Release media-2026-12)"
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "ipo1130",
-      "tag": "ipo-upcoming",
-      "ipos": [
-        "Swara Baby Products",
-        "Monomark Engineering (India)",
-        "Matangi Rubber"
-      ],
-      "topic": "IPOs this week 1-4 Dec 2026: Swara Baby Products (diapers/pads, 4 MP plants; ₹799.88 cr = ₹499.88 cr fresh + ₹300 cr OFS by Brainbees/Anadya; band ₹105-111; lot 135; 2-4 Dec; lists 9 Dec; Brainbees 22.64% of FY26 rev), Monomark Engineering (plant O&M, fabrication, projects; ₹175.5 cr all fresh; band ₹60-65; lot 225; 2-4 Dec; lists 9 Dec; Rajasthan 75%, UAE 1.3%, HZL 35.35% FY26), Matangi Rubber (tyre flaps/tubes/2-3W tyres, 5 plants Dehradun/Bhind/Chennai; ₹125.16 cr = ₹99.10 cr fresh + ₹26.06 cr OFS; band ₹163-172; lot 87; 1-3 Dec; lists 8 Dec; JK Tyre 88.67% of Apr-Jun 2026 rev). Integris Medtech (opens 4 Dec) skipped: covered in ipo1123.",
-      "angle": "quiz / withheld answer (which one needs one customer?)",
-      "hook": "Three IPOs open this week. You won't guess which one needs one customer.",
-      "hook_score": 81.6,
-      "voice": "af_heart",
-      "length_s": 86.4,
-      "style": "PCJ paper collage (ipo1130.py), regional map + drawn product icons, no subtitles",
-      "thumb_theme": "purple",
-      "data": "Chittorgarh IPO pages w/ RHP data (27-29 Nov 2026), Groww (25 Nov 2026), Multibagg RHP notes (23 Nov 2026), ipoji (27 Nov 2026)",
-      "status": "queued",
-      "scheduled": "2026-11-30 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
-      "queue_id": "ipo-upcoming-2026-11-30",
-      "files": "autopost/media/ipos-this-week-swara-baby-monomark-matangi-rubber-price-band-30-nov-2026*",
-      "carousel": "none (3 carousels already posted in Nov)"
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "us23h",
-      "topic": "US stocks 23 hours a day from 7 Dec 2026 (Nasdaq 23/5): sessions in IST, daily pause, day one, catches",
-      "voice": "am_michael",
-      "style": "PCJ paper collage, 24h IST dial, catchy clock/alarm/kaching SFX, no subtitles",
-      "length_s": 81.1,
-      "data": "Nasdaq 23/5 Trading hub (nasdaq.com/23-5-trading, checked 30 Nov 2026)",
-      "queue_id": "us23h-2026-11-30",
-      "scheduled": "2026-11-30 09:30 IST IG reel + trial + story + YT Short (video in Release media-2026-12)"
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "kt4",
-      "tag": "kings-treasury",
-      "episode": 4,
-      "topic": "King's Treasury Ep 4 'The Royal Granary': emergency fund before investing; Nifty 50 fell 1,135.20 pts (−12.98%) to 7,610.25 on 23 Mar 2020 (Business Standard/PTI, worst one-day fall) → 25,607.20 close 27 Nov 2026 (NSE via INDmoney)",
-      "hook": "Never invest a single rupee before you build this. Veeran learned it in one drought.",
-      "hook_score": 73.6,
-      "voice": "af_heart",
-      "length_s": 76.1,
-      "style": "PCJ paper collage finish on the seeds/kt3 storybook engine (collage cards, stamps, receipts, slam text, counters, whip transitions, pcj2 sound bed), no subtitles",
-      "thumb_theme": "chai",
-      "follow_overlay": true,
-      "status": "queued",
-      "scheduled": "2026-11-30 18:00 IST (autopost kt4-2026-11-30)",
-      "files": "autopost/media/kings-treasury-ep4-royal-granary-emergency-fund-before-investing-nifty-2020-crash*"
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "divlakh",
-      "topic": "How much to invest in dividend stocks for ₹1 lakh/month: yield maths, Nifty 50 top payers, catches, tax",
-      "voice": "af_heart",
-      "style": "PCJ paper collage, coin/ka-ching SFX, no subtitles",
-      "length_s": 79.0,
-      "data": "Trendlyne Nifty 50 top-dividend screener (27 Nov 2026); NSE Nifty 50 yield 1.45% (4 Nov 2026); prices INDmoney 30 Nov 2026",
-      "queue_id": "divlakh-2026-11-30",
-      "scheduled": "2026-11-30 16:00 IST all platforms"
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "noemi",
-      "topic": "No-cost EMI hidden cost (send-to-a-friend share reel): GST on interest, processing fee, lost pay-in-full discount",
-      "voice": "am_michael",
-      "style": "PCJ paper collage, beep/ka-ching/alarm SFX, no subtitles",
-      "length_s": 88.6,
-      "data": "BankBazaar GST on credit card EMI (May 2026); HDFC Bank EasyEMI fee ₹199+GST; illustration 15% p.a.",
-      "queue_id": "noemi-2026-11-30",
-      "scheduled": "2026-11-30 21:00 IST all platforms"
-    },
-    {
-      "date": "2026-12-01",
-      "slug": "tmpvvote",
-      "topic": "Tata Motors PV postal ballot (SLTI Scheme 2026) explained: PSUs at ₹2, 50 lakh cap, 0.13% dilution, new shares, no lock-in, vesting, how to vote",
-      "voice": "af_heart",
-      "style": "PCJ paper collage, no subtitles",
-      "length_s": 113.6,
-      "data": "TMPVL Notice of Postal Ballot (user-supplied PDF); NSE price ₹260.85 30 Nov 2026",
-      "queue_id": "tmpvvote-2026-12-01",
-      "scheduled": "2026-12-01 07:45 IST all platforms"
-    },
-    {
-      "date": "2026-12-01",
-      "slug": "split40",
-      "topic": "₹1 lakh salary split, 40-second re-cut (number-first hook, send + comment SPLIT DM)",
-      "voice": "am_michael",
-      "style": "PCJ collage, no subtitles, no cover intro",
-      "length_s": 40.7,
-      "queue_id": "salsplit-2026-12-01 (Instagram video replaced)"
-    },
-    {
-      "date": "2026-12-01",
-      "slug": "q15short",
-      "topic": "15 quality small caps, 45-second re-cut (3 boards of 5)",
-      "voice": "af_heart",
-      "length_s": 45.4,
-      "queue_id": "qual15-2026-12-02 (Instagram video replaced)"
-    },
-    {
-      "date": "2026-12-02",
-      "slug": "gta6",
-      "topic": "GTA 6 money lesson: ₹1 crore without a heist (₹10k SIP 21 yrs at 12% illustration) + protect your crew; original visuals, no game art",
-      "voice": "am_michael",
-      "length_s": 46.1,
-      "data": "GTA 6 launch 19 Nov 2026 (Fragster, Dot Esports); SIP maths own calculation",
-      "queue_id": "not queued yet"
-    },
-    {
-      "date": "2026-12-02",
-      "slug": "ipo1202",
-      "tag": "ipo-listing",
-      "ipos": [
-        "Crystal Crop Protection",
-        "Mahanadi Coalfields",
-        "Foodlink F&B Holdings (India)"
-      ],
-      "topic": "IPO listing report: Crystal Crop 17.68x (QIB 15.81x, NII 39.16x, retail 9.71x), issue ₹272 → NSE open ₹278 (+2.2%) → day-1 close ₹277.85 (+2.2%) → ₹251.74 on 1 Dec (-7.4%); Mahanadi Coalfields 1.52x (QIB 4.95x, NII 0.66x, retail 0.48x), issue ₹136 → open ₹134 (-1.5%) → day-1 close ₹132.50 (-2.6%) → ₹133.81 on 1 Dec (-1.6%); next: Foodlink F&B closed 30 Nov at 3.10x, lists 3 Dec. Crystal/Mahanadi were covered in ipo1125 as closed-not-listed; this run adds their listing results (only mainboard listings 18 Nov-2 Dec).",
-      "angle": "result-first / contrast (hot IPO fell more)",
-      "hook": "Never trust seventeen times subscription. This IPO is down seven point four percent in a week. Why?",
-      "hook_score": 94.8,
-      "voice": "af_heart",
-      "length_s": 81.4,
-      "style": "PCJ paper collage (ipo1202.py), scoreboards + real NSE closes % chart, myth vs fact, no subtitles",
-      "thumb_theme": "purple",
-      "follow_overlay": true,
-      "data": "Chittorgarh subscription + listing-day pages (20/23/30 Nov 2026), Trendlyne mainboard dashboard (2 Dec 2026), NSE daily OHLC via INDmoney (26 Nov-1 Dec 2026)",
-      "status": "queued",
-      "scheduled": "2026-12-02 10:00 IST IG reel + story 11:00 + YT Short (own auto-poster; trial copies off since 1 Dec)",
-      "queue_id": "ipo-listing-2026-12-02",
-      "files": "autopost/media/ipo-listing-report-crystal-crop-mahanadi-coalfields-2-dec-2026*",
-      "carousel": "none (gold-today carousel already queued in Dec)"
-    },
-    {
-      "date": "2026-12-03",
-      "slug": "diefolder",
-      "topic": "If you die tomorrow: family money folder checklist (8 items, nominees); hook ₹1.84 lakh crore unclaimed",
-      "voice": "am_michael",
-      "length_s": 40.0,
-      "data": "FM Sitharaman 4 Oct 2025 'Your Money, Your Right' launch, DFS estimate ₹1.84 lakh crore (Business Today); Banking Laws (Amendment) Act 2025, up to 4 bank nominees from 1 Nov 2025 (Business Today, Tribune); PIB 26 Dec 2025 (UDGAM, Bima Bharosa, MITRA, IEPFA)",
-      "style": "PCJ paper collage (diefolder.py, from split40), no subtitles",
-      "comment_keyword": "FOLDER",
-      "guide": "guides/family-money-folder.md",
-      "status": "queued",
-      "scheduled": "2026-12-03 19:30 IST",
-      "queue_id": "diefolder-2026-12-03"
-    },
-    {
-      "date": "2026-12-04",
-      "slug": "weekly_2026-12-04",
-      "tag": "weekly-recap",
-      "topic": "YouTube weekly recap 28 Nov–4 Dec 2026: ipo1202, us23h, groww, noemi, divlakh, qual15 (8:59, 6 parts)",
-      "voice": "af_heart",
-      "parts": 6,
-      "length_s": 538.9,
-      "size_mb": 95.2,
-      "publish": "2026-12-04 16:00 IST",
-      "platform": "youtube video (own auto-poster)",
-      "queue_id": "weekly-recap-2026-12-04",
-      "youtube": "https://www.youtube.com/watch?v=MGN5UpCbeus",
-      "files": "autopost/media/this-week-in-indian-market-weekly-recap-28-nov-4-dec-2026*"
-    }
-  ],
-  "next_ideas": [
-    "Inflation 6.09% vs your FD: reports say CPI inflation is at 6.09% (HDFC Sky). Explain 'real return' = interest minus inflation with a simple Rs 1 lakh example and why money that 'grows' can still lose buying power. Explainer format, education only, no product or return predictions",
-    "How crude at ~$96-97 reaches your wallet: crude has been trading around $96-97 (Moneylife/HDFC Sky). Trace the chain: crude -> import bill -> rupee -> petrol/diesel -> transport costs -> inflation. Step-timeline format, education only, no buy/sell calls",
-    "Sensex up, your stocks down? Market breadth explained: Moneylife reported Sensex/Nifty rising while midcaps and smallcaps saw selling; same session movers ranged from Jupiter Life Line +12.87% to SML Mahindra -12.12% (INDmoney). What an index really measures, advance/decline and why the headline number is not your portfolio. No buy/sell calls"
-  ],
-  "rules": {
-    "no_avatar": "31 Oct 2026: old caricature removed; use emotion pose avatar host/poses (40 poses) via listx.draw_pose"
+ "last_voice": "female",
+ "history": [
+  {
+   "date": "2026-10-23",
+   "slug": "jio",
+   "topic": "Jio IPO lottery explained"
   },
-  "style_queue": [
-    "isometric",
-    "paper-cut",
-    "3d data chart",
-    "synthwave",
-    "3d explainer",
-    "maths diagram",
-    "cartoon explainer (cloud family)",
-    "domino reveal",
-    "glow atom",
-    "glow sketch",
-    "ps2 low-poly",
-    "comic art",
-    "flat vector",
-    "minimal bw sketch",
-    "cgi motion",
-    "toy-brick",
-    "3d macro explainer"
-  ],
-  "style_next": 0,
-  "style_notes": "User rejected pixel art and chalkboard (5 Nov 2026). Default back to the normal light template; ask before trying another style.",
-  "style_guide": {
-    "isometric": "3D-ish isometric city/blocks: sectors as buildings, money flow between companies (e.g. how a bank makes money)",
-    "paper-cut": "layered paper cut-outs with depth shadows (our PCJ collage look, more layers): stories, company histories",
-    "3d data chart": "perspective 3D bars/lines rising with camera move: results, returns, compare stocks",
-    "synthwave": "neon grid, purple-pink sunset, glowing lines: crypto, hype, F&O, bubbles",
-    "3d explainer": "3D objects (coin stacks, vault, piggy bank) with lighting and camera orbit: how SIP/FD/NPS works",
-    "maths diagram": "clean graph paper, equations writing themselves, curves: compounding, CAGR, rule of 72, EMI maths",
-    "cartoon explainer (cloud family)": "realistic Cloud Family cast with multi-voice dialogue (kasitip engine)",
-    "domino reveal": "tiles/dominoes falling in a chain, each revealing a step: cause-and-effect (rate hike -> EMI -> spending -> stocks)",
-    "glow atom": "dark navy space, glowing orbits and labels like an atom diagram: portfolio = nucleus + orbiting assets, diversification",
-    "vox paper collage": "Vox-style explainer: grainy paper, Playfair serif titles, torn taped notes, yellow highlighter swipes, red marker circles, layered paper-cut hills, user cartoon as cut-out sticker (eqmf.py)",
-    "pro edit dark": "reel-director rules in PIL: mask-reveal words, one ease-out curve, overlapping wipe transitions, grain + vignette, @handle top-left, kick/hat groove + swish per reveal (roadair.py)",
-    "light motion": "light pink base, drifting blurred colour blobs, moving diagonal stripes, scrolling ticker band, white cards, dark text; no cover frame",
-    "doodle paper": "HyperFrames + hand-drawn kit: grid notebook paper, Caveat handwriting, hw-boil wobble, draw-on circles/arrows/cards, highlighter, red stamps, checkboxes (motion/penny15/build/gen.py)"
+  {
+   "date": "2026-10-23",
+   "slug": "tmpv",
+   "topic": "Tata Motors Passenger Vehicles business"
   },
-  "hook_rules": [
-    "Never open a hook with 'Stop' (user instruction, 10 Nov 2026). Rotate openers: 'Never…', 'Nobody tells you…', a number, a direct claim.",
-    "Hook must still score >= 70 on hookscore.py"
-  ],
-  "tamil_voices": {
-    "engine": "vidIQ voiceover (ElevenLabs multilingual), 28 credits per 1000 chars",
-    "male": {
-      "name": "Liam - Energetic, Social Media Creator",
-      "voiceId": "TX3LPaxmHKxFdv7VOQHJ"
-    },
-    "female": {
-      "name": "Sarah - Mature, Reassuring, Confident",
-      "voiceId": "EXAVITQu4vr4xnSDxMaL"
-    },
-    "samples": {
-      "male": "https://assets.vidiq.com/voiceovers/4aaf05f1-aa3d-48b5-b072-07e6ce9eb800/282f16dd-12d9-42e0-a789-51fd4f97d9be.mp3",
-      "female": "https://assets.vidiq.com/voiceovers/4aaf05f1-aa3d-48b5-b072-07e6ce9eb800/347bf536-7e17-4b7c-a93f-8a09c7f3f845.mp3"
-    },
-    "notes": "Offline Tamil TTS blocked (no PyTorch; edge-tts/HF blocked). assets.vidiq.com not reachable from the workspace, so for a reel the user downloads the MP3 and attaches it. Write numbers as Tamil words.",
-    "owner": {
-      "ref": "myvoice/ta_ref/owner_ta_ref.wav",
-      "clean": "myvoice/ta_ref/owner_ta_clean.wav",
-      "len_s": 35.4,
-      "chain": "highpass 80 + afftdn nf=-30 + compressor 3:1 + loudnorm -16 LUFS",
-      "note": "Owner's own Tamil voice (WhatsApp voice note, 13 Nov 2026). Preferred for Tamil reels: owner records each script line as a voice note; clean with the chain above. Whisper-small Tamil ASR is unreliable for timing, so use the script text plus silence detection."
-    },
-    "format_pref": "Tamil audio with ENGLISH on-screen text/captions (owner, 13 Nov 2026). Timing uses TASCRIPT, captions use English SCRIPT (see vox/divi6ta.py)."
+  {
+   "date": "2026-10-24",
+   "slug": "king",
+   "topic": "King's Test kids investing story ep1"
+  },
+  {
+   "date": "2026-10-24",
+   "slug": "crash",
+   "topic": "Indian market crashes in 30 years"
+  },
+  {
+   "date": "2026-10-25",
+   "slug": "jio2",
+   "topic": "Jio IPO allotment check, 22x subscribed"
+  },
+  {
+   "date": "2026-10-26",
+   "slug": "lows",
+   "topic": "Big companies at 52-week lows (HUL, Maruti, DMart, Swiggy, NTPC)"
+  },
+  {
+   "date": "2026-10-28",
+   "slug": "quiz3",
+   "topic": "Money quiz: rule of 72, inflation halving, loss recovery (-50% needs +100%, Nifty -14% needs +16%)",
+   "angle": "quiz",
+   "scheduled": "2026-10-28 10:00 IST IG REEL + YT Short"
+  },
+  {
+   "date": "2026-10-29",
+   "slot": "10:00",
+   "slug": "recharge",
+   "voice": "af_heart",
+   "engine": "hyperframes-dataviz",
+   "metricool_id": 409245918
+  },
+  {
+   "date": "2026-10-30",
+   "slug": "suzlon",
+   "topic": "Suzlon multibagger or trap, Q2 FY27",
+   "voice": "af_heart",
+   "posted": "manual"
+  },
+  {
+   "date": "2026-10-30",
+   "slug": "friends",
+   "topic": "3 friends FD vs gold vs Nifty 2006-2026",
+   "voice": "am_michael",
+   "posted": "manual"
+  },
+  {
+   "date": "2026-10-30",
+   "slug": "iepf",
+   "topic": "Forgotten shares IEPF ₹89,000 Cr",
+   "voice": "af_heart",
+   "posted": "manual"
+  },
+  {
+   "date": "2026-10-30",
+   "slug": "ipo",
+   "topic": "IPO regret club, 9 IPOs",
+   "voice": "am_michael",
+   "posted": "manual"
+  },
+  {
+   "date": "2026-10-30",
+   "slug": "cupid",
+   "topic": "Cupid deep dive",
+   "voice": "am_michael",
+   "posted": "manual",
+   "hook": "Nobody tells you a condom company plans to grow revenue one hundred and twenty three percent in one year."
+  },
+  {
+   "date": "2026-10-30",
+   "slug": "itstocks",
+   "topic": "40 IT stocks, 7 passed",
+   "voice": "am_michael",
+   "posted": "manual"
+  },
+  {
+   "date": "2026-10-30",
+   "slug": "sjvn",
+   "topic": "SJVN multibagger or trap, Q2 FY27",
+   "voice": "af_heart",
+   "posted": "manual"
+  },
+  {
+   "date": "2026-10-30",
+   "slug": "pcj2",
+   "topic": "PC Jeweller part 2",
+   "voice": "am_michael",
+   "posted": "manual"
+  },
+  {
+   "slug": "invest4",
+   "date": "2026-10-30",
+   "style": "listx",
+   "voice": "af_heart",
+   "status": "scheduled",
+   "metricool_id": 417830504,
+   "scheduled": "2026-11-10 10:00 IST IG REEL + YT Short"
+  },
+  {
+   "date": "2026-10-30",
+   "slug": "weekly_2026-10-30",
+   "tag": "weekly-recap",
+   "topic": "Weekly recap 24-30 Oct: 52-week lows, recharge hike, crashes, Jio allotment, quiz, King's test",
+   "voice": "am_michael",
+   "parts": 6,
+   "length_s": 524,
+   "scheduled": "2026-10-31 16:00 IST YouTube video (run fired late, 21:42 IST Fri)",
+   "metricool_id": 411430268
+  },
+  {
+   "date": "2026-10-30",
+   "slug": "tortoise",
+   "tag": "animal-friday",
+   "topic": "Animal Friday: Tortoise vs Hare - time beats amount (₹5k from 25 vs ₹10k from 35, 10% illustration; Nifty 1,000 -> 23,053)",
+   "angle": "story",
+   "voice": "af_heart",
+   "length_s": 75.6,
+   "scheduled": "2026-10-31 18:00 IST IG REEL + YT Short (run fired late, 22:17 IST Fri, after the Fri 18:00 slot)",
+   "metricool_id": 411468262,
+   "files": "2026-10-31/tortoise_*"
+  },
+  {
+   "slug": "usstock",
+   "date": "2026-10-30",
+   "style": "listx",
+   "voice": "am_michael",
+   "status": "scheduled",
+   "metricool_id": 417830175,
+   "scheduled": "2026-11-11 10:00 IST IG REEL + YT Short"
+  },
+  {
+   "slug": "race10",
+   "date": "2026-10-31",
+   "style": "race-bars",
+   "voice": "af_heart",
+   "status": "scheduled",
+   "metricool_id": 417830246,
+   "scheduled": "2026-11-12 10:00 IST IG REEL + YT Short"
+  },
+  {
+   "slug": "onepoint",
+   "date": "2026-10-31",
+   "style": "listx+avatar",
+   "voice": "am_michael",
+   "status": "posted via Metricool (see Metricool history)"
+  },
+  {
+   "slug": "midcap6",
+   "date": "2026-11-01",
+   "style": "html-css-canvas+avatar",
+   "voice": "af_heart",
+   "status": "scheduled",
+   "metricool_id": 417829349,
+   "scheduled": "2026-11-09 10:00 IST IG REEL + YT Short"
+  },
+  {
+   "date": "2026-11-02",
+   "slug": "twomoves",
+   "topic": "Q2 results: sales grew but Intellect Design -16% vs Laurus Labs +7% record (30 Oct 2026); stocks move on surprise",
+   "angle": "result-first contrast + myth vs fact",
+   "voice": "am_michael",
+   "length_s": 81.6,
+   "scheduled": "2026-11-02 10:00 IST IG REEL + YT Short",
+   "metricool_id": 413452586,
+   "files": "2026-11-02/twomoves_*"
+  },
+  {
+   "date": "2026-11-02",
+   "slug": "results5_carousel",
+   "topic": "Carousel: read quarterly results in 5 checks (Laurus, Trent, Intellect), 8 slides",
+   "angle": "carousel cheat sheet",
+   "scheduled": "2026-11-02 16:00 IST IG POST (carousel)",
+   "metricool_id": 413452635,
+   "files": "2026-11-02/results5_*.jpg"
+  },
+  {
+   "slug": "reliance",
+   "date": "2026-11-02",
+   "style": "listx+avatar",
+   "voice": "am_michael",
+   "status": "skipped: news went stale before posting"
+  },
+  {
+   "slug": "muhurat",
+   "date": "2026-11-02",
+   "style": "html-css-canvas diwali + avatar + festive sound",
+   "voice": "af_heart",
+   "status": "posted via Metricool (see Metricool history)"
+  },
+  {
+   "slug": "lossmath",
+   "date": "2026-11-03",
+   "style": "light-theme two-character office whiteboard lesson (CSS+canvas) + emotion avatar host + Priya",
+   "voice": "am_michael (host) + af_heart (Priya)",
+   "status": "scheduled",
+   "follow_overlay": true,
+   "metricool_id": 417828890,
+   "scheduled": "2026-11-07 10:00 IST IG REEL + YT Short"
+  },
+  {
+   "date": "2026-11-04",
+   "slug": "bestdays",
+   "topic": "Past maths: missing the 5 best Nifty days in the last year (4 Nov 2025-3 Nov 2026): Rs1L -> Rs93,020 stayed vs Rs82,781 missed 5 best; best days came near worst days",
+   "angle": "past maths + quiz countdown",
+   "voice": "af_heart",
+   "length_s": 76.6,
+   "scheduled": "2026-11-04 10:00 IST IG REEL + YT Short",
+   "metricool_id": 416000650,
+   "files": "2026-11-04/bestdays_*"
+  },
+  {
+   "slug": "under20",
+   "date": "2026-11-04",
+   "style": "light-theme office whiteboard, 22-stock list + top-6 business/fundamental cards + surveillance reveal",
+   "voice": "af_heart (Priya lead) + am_michael (host)",
+   "status": "scheduled",
+   "metricool_id": 417828985,
+   "scheduled": "2026-11-08 10:00 IST IG REEL + YT Short"
+  },
+  {
+   "slug": "tasmac",
+   "date": "2026-11-04",
+   "style": "English infographic news explainer, NO branding",
+   "voice": "am_michael",
+   "status": "delivered, for another account"
+  },
+  {
+   "slug": "paragmilk",
+   "date": "2026-11-04",
+   "style": "light infographic, results-day viral (profit down, stock up), moneyincloud branding",
+   "voice": "af_heart",
+   "status": "skipped: news went stale before posting",
+   "thumb_theme": "sky"
+  },
+  {
+   "slug": "aioffice",
+   "date": "2026-11-04",
+   "style": "AI office explainer (not channel)",
+   "voice": "am_michael",
+   "status": "delivered"
+  },
+  {
+   "slug": "oilcrash",
+   "date": "2026-11-05",
+   "style": "light infographic market-move news, moneyincloud branding",
+   "voice": "am_michael",
+   "status": "scheduled",
+   "thumb_theme": "oil",
+   "follow_overlay": true,
+   "metricool_id": 417827483,
+   "scheduled": "2026-11-05 20:50 IST IG REEL + YT Short"
+  },
+  {
+   "date": "2026-11-05",
+   "slug": "cummins",
+   "topic": "Cummins India -14% on Q2 FY27: sales +4%, profit -27%, EBITDA margin 21.9%->15.4%, ~Rs18,480 cr value lost",
+   "style": "comic art (pixel version rejected by user)",
+   "voice": "af_heart",
+   "length_s": 89.2,
+   "thumb_theme": "red",
+   "follow_overlay": true,
+   "status": "scheduled",
+   "files": "out/cummins_*",
+   "metricool_id": 417828026,
+   "scheduled": "2026-11-06 10:00 IST IG REEL + YT Short"
+  },
+  {
+   "date": "2026-11-05",
+   "slug": "turkey",
+   "tag": "animal-friday",
+   "topic": "Animal Friday: Turkey Problem with Yes Bank (₹404 Aug 2018 -> ₹5.55 Mar 2020 -> ₹16.24 today), 3 warning signs",
+   "style": "normal light template (chalkboard rejected)",
+   "voice": "am_michael",
+   "length_s": 98.3,
+   "thumb_theme": "blue",
+   "follow_overlay": true,
+   "status": "scheduled",
+   "files": "out/turkey_*",
+   "metricool_id": 417828220,
+   "scheduled": "2026-11-06 18:00 IST IG REEL + YT Short"
+  },
+  {
+   "date": "2026-11-05",
+   "slug": "kalyan",
+   "topic": "Kalyan Jewellers Part 1: 546 showrooms, sales 3.7x, profit to ₹1,350 Cr, ₹87 IPO to ₹560, ownership, catch (P/E 40, gold loans)",
+   "style": "PCJ paper collage",
+   "voice": "af_heart",
+   "length_s": 92.3,
+   "thumb_theme": "gold",
+   "follow_overlay": true,
+   "posted": "manual",
+   "status": "ready, manual post Fri 6 Nov 1:00 PM IST (Dhanteras)",
+   "files": "out/kalyan_*"
+  },
+  {
+   "date": "2026-11-06",
+   "slug": "weekly_2026-11-06",
+   "tag": "weekly-recap",
+   "topic": "Weekly recap 31 Oct-6 Nov: oil crash 11%, Cummins -14%, Laurus vs Intellect, One Point One, missing best Nifty days, Muhurat timings, tortoise vs hare",
+   "voice": "am_michael",
+   "parts": 7,
+   "length_s": 597.6,
+   "size_mb": 91.0,
+   "scheduled": "2026-11-06 16:00 IST YouTube video",
+   "metricool_id": 418568931,
+   "files": "2026-11-06/weekly_2026-11-06*"
+  },
+  {
+   "date": "2026-11-06",
+   "slug": "seeds",
+   "topic": "King's Treasury Ep 2 'The Golden Seeds': reinvest dividends = compounding; Nifty 50 20-yr price 11.09% vs TR 12.44% (NSE Indices)",
+   "style": "flat vector",
+   "voice": "am_michael",
+   "length_s": 79.6,
+   "thumb_theme": "green",
+   "follow_overlay": true,
+   "posted": "manual",
+   "status": "ready, manual post Mon 9 Nov 6:00 PM IST",
+   "files": "out/seeds_*"
+  },
+  {
+   "date": "2026-11-06",
+   "slug": "kasitip",
+   "topic": "Cloud Family Ep1: never trust this uncle's sure-shot tip (SEBI FY25 F&O 91% lost)",
+   "scheduled": "2026-11-10 19:00 IST (manual)",
+   "voice": "multi (narrator af_heart)",
+   "theme": "red"
+  },
+  {
+   "date": "2026-11-06",
+   "slug": "rbidomino",
+   "topic": "Domino: RBI repo 5.25->5.50 hits your EMI (+768/month on 50L)",
+   "scheduled": "2026-11-12 19:00 IST (manual)",
+   "voice": "am_michael",
+   "theme": "orange",
+   "style": "domino reveal"
+  },
+  {
+   "date": "2026-11-06",
+   "slug": "isobank",
+   "topic": "Isometric: bank pays 2.5% savings, lends at 7.5%+",
+   "scheduled": "2026-11-14 19:00 IST (manual)",
+   "voice": "af_heart",
+   "theme": "emerald",
+   "style": "isometric"
+  },
+  {
+   "date": "2026-11-07",
+   "slug": "storyreel",
+   "topic": "Money Story Ep1: The Raise That Disappeared (lifestyle creep)",
+   "scheduled": "2026-11-16 19:00 IST (manual)",
+   "voice": "am_michael",
+   "theme": "gold",
+   "style": "storybook animation (money-story-reel)"
+  },
+  {
+   "date": "2026-11-10",
+   "slug": "bonusexp_en",
+   "topic": "Bonus Express: where is your Diwali bonus going (4 stops)",
+   "scheduled": "2026-11-11 19:00 IST (manual)",
+   "voice": "af_heart",
+   "theme": "sky",
+   "style": "retro ticket (own mascot Cloudy)"
+  },
+  {
+   "date": "2026-11-10",
+   "slug": "watch27",
+   "topic": "2027 watchlist: 5 sectors HSBC named; Citi Nifty 28,000 end-2027",
+   "scheduled": "2026-11-13 19:00 IST (manual)",
+   "voice": "am_michael",
+   "theme": "oil",
+   "style": "glow atom"
+  },
+  {
+   "date": "2026-11-10",
+   "slug": "itc",
+   "topic": "ITC: you use it every day but 74% of profit is cigarettes (Q2 FY27)",
+   "scheduled": "2026-11-15 19:00 IST (manual)",
+   "voice": "af_heart",
+   "theme": "sky",
+   "style": "photo collage"
+  },
+  {
+   "slug": "ccard",
+   "date": "2026-11-10",
+   "topic": "Credit card basics: free period, minimum due trap, missed payment, EMI, card types, 3 rules",
+   "style": "Cloud Family realistic cast + data cards",
+   "voice": "am_michael + cast",
+   "colour": "purple",
+   "hook": "Never pay only the minimum due on your credit card. Here's why.",
+   "hook_score": 85.6,
+   "post": "2026-11-17 19:00 IST"
+  },
+  {
+   "slug": "jobagent",
+   "date": "2026-11-10",
+   "topic": "How an AI job agent works: 5 steps, you approve, 3 safety rules",
+   "style": "User cartoon stickers (host/poses) + drawn app screens",
+   "voice": "af_heart",
+   "colour": "teal",
+   "hook": "Never apply to two hundred jobs with one resume. An AI job agent fixes it.",
+   "hook_score": 80.4,
+   "post": "2026-11-18 19:00 IST"
+  },
+  {
+   "slug": "pharma10",
+   "date": "2026-11-10",
+   "topic": "10 mid cap pharma stocks and the medicines they make",
+   "style": "Medicine shelf + user cartoon host",
+   "voice": "am_michael",
+   "colour": "blue",
+   "hook": "Nobody tells you which company makes the medicine in your home. Here are ten.",
+   "hook_score": 80.4,
+   "post": "2026-11-19 19:00 IST"
+  },
+  {
+   "slug": "cupid",
+   "date": "2026-11-10",
+   "topic": "Cupid Ltd: products, tenders, growth guidance, operations, valuation check",
+   "style": "User cartoon host + drawn products and data cards",
+   "voice": "af_heart",
+   "colour": "pink",
+   "hook": "Nobody tells you a condom company plans to grow revenue one hundred and twenty three percent in one year.",
+   "hook_score": 80.4,
+   "post": "2026-11-20 19:00 IST"
+  },
+  {
+   "slug": "mana",
+   "date": "2026-11-10",
+   "topic": "Manappuram Finance: branches, profit per branch per day, gold loan model, growth, risks",
+   "style": "Gold-loan counter + user cartoon host",
+   "voice": "am_michael",
+   "colour": "gold",
+   "hook": "Never underestimate a gold loan shop. Every Manappuram branch earns about twelve thousand rupees profit a day.",
+   "hook_score": 81.8,
+   "post": "2026-11-21 19:00 IST"
+  },
+  {
+   "slug": "cipla",
+   "date": "2026-11-10",
+   "topic": "Cipla: geography revenue split, therapy areas, HIV story, Q2 FY27 profit drop",
+   "style": "Revenue donut + user cartoon host",
+   "voice": "af_heart",
+   "colour": "green",
+   "hook": "Nobody tells you where Cipla makes its money. Eighty six countries, here is the split.",
+   "hook_score": 77.5,
+   "post": "2026-11-22 19:00 IST"
+  },
+  {
+   "slug": "stylestory",
+   "date": "2026-11-11",
+   "topic": "Two friends, same 1 lakh bonus, 10 years: hype vs index fund (fictional), one chapter per animation style",
+   "style": "9 styles in one reel: comic, synthwave, domino, isometric, glow atom, maths diagram, 3D chart, paper-cut, flat vector",
+   "voice": "am_michael",
+   "colour": "orange",
+   "hook": "Never waste a one lakh rupee bonus. Two friends, same money, ten years later.",
+   "hook_score": 86.8,
+   "post": "2026-11-23 19:00 IST"
+  },
+  {
+   "slug": "eqmf",
+   "date": "2026-11-11",
+   "topic": "Stocks vs mutual funds: ownership vs basket, who picks/how many, ₹10,000 example, costs, tax, who should pick what",
+   "style": "Vox paper collage + paper-cut",
+   "voice": "af_heart",
+   "colour": "teal",
+   "hook": "Never confuse stocks and mutual funds again. Same ten thousand rupees, two very different rides.",
+   "hook_score": 80.4,
+   "post": "2026-11-24 19:00 IST"
+  },
+  {
+   "slug": "roadair",
+   "date": "2026-11-11",
+   "topic": "Highway & airport concession stocks: IRB projects + end years, GMR airport terms, risks",
+   "style": "Pro-edit dark (reel-director rules)",
+   "voice": "am_michael",
+   "colour": "orange",
+   "hook": "Never buy a toll road stock without checking this date. Mumbai Pune Expressway, 2030.",
+   "hook_score": 81.1,
+   "post": "2026-11-25 19:00 IST"
+  },
+  {
+   "slug": "jio",
+   "date": "2026-11-12",
+   "voice": "af_heart",
+   "hook": "Never chase a hot listing like Jio. Here's the math, two weeks later.",
+   "score": 80.4,
+   "style": "pro edit dark, no cover frame, 43s",
+   "post": "2026-11-12 19:00 IST",
+   "test": "new format: trending stock + debate + take + comment keyword"
+  },
+  {
+   "slug": "cupidq2",
+   "date": "2026-11-12",
+   "voice": "am_michael",
+   "hook": "Never buy Cupid's seven percent jump without reading this.",
+   "score": 94.8,
+   "style": "light motion, no cover frame, 47s",
+   "post": "2026-11-12 12:30 IST",
+   "test": "new format, light theme vs Jio dark"
+  },
+  {
+   "slug": "ram14",
+   "date": "2026-11-12",
+   "voice": "af_heart",
+   "hook": "Nobody tells you what Rama's fourteen years teach investors. One lakh became twenty six lakh.",
+   "score": 73.0,
+   "style": "light gold motion, no cover frame, 45s",
+   "post": "2026-11-13 19:00 IST"
+  },
+  {
+   "slug": "divi6",
+   "date": "2026-11-13",
+   "voice": "am_michael",
+   "hook": "Nobody tells you these six stocks pay you every year.",
+   "score": 81.4,
+   "style": "light mint cheat-sheet, no cover frame, 37s",
+   "post": "2026-11-14 19:00 IST"
+  },
+  {
+   "date": "2026-11-13",
+   "slug": "weekly_2026-11-13",
+   "tag": "weekly-recap",
+   "topic": "YouTube weekly recap 7–13 Nov 2026: race10, turkey, lossmath, under20, midcap6, usstock, invest4 (10:07, 7 parts)",
+   "voice": "am_michael",
+   "metricool_id": 426578967,
+   "publish": "2026-11-13 16:00 IST",
+   "platform": "youtube video"
+  },
+  {
+   "slug": "divi6ta",
+   "date": "2026-11-13",
+   "voice": "vidIQ Sarah (Tamil)",
+   "style": "Tamil audio + English on-screen text; light mint; 46s",
+   "note": "alternative to divi6, post only one"
+  },
+  {
+   "date": "2026-11-13",
+   "slug": "monkey",
+   "tag": "animal-friday",
+   "topic": "Animal Friday: Monkey vs Elephant - overtrading; SEBI FY26 F&O study (87.7% lost, ₹91,685 Cr loss, avg loser -₹1.47 L, ~₹24,800 Cr costs, options 92% of losses)",
+   "angle": "story",
+   "style": "paper Vox v2 light, original monkey + elephant characters",
+   "voice": "af_heart",
+   "length_s": 78.0,
+   "hook": "Never trade like the monkey. Eighty eight percent of F and O traders lost money doing it.",
+   "hook_score": 81.1,
+   "thumb_theme": "red",
+   "follow_overlay": true,
+   "status": "scheduled",
+   "files": "2026-11-13/monkey_*",
+   "metricool_id": 426675044,
+   "scheduled": "2026-11-13 18:00 IST IG REEL + YT Short",
+   "metricool_month_count": "19/20"
+  },
+  {
+   "slug": "penny15",
+   "date": "2026-11-13",
+   "voice": "am_michael",
+   "hook": "Nobody tells you this twelve rupee stock is worth one point four lakh crore.",
+   "score": 78.7,
+   "style": "doodle paper (HyperFrames), 44s",
+   "post": "2026-11-15 19:00 IST"
+  },
+  {
+   "slug": "earntax",
+   "title": "Earn → tax, spend → tax again (income tax + GST)",
+   "voice": "female af_heart",
+   "style": "doodle paper + owner's doodle stickers",
+   "date": "2026-11-13",
+   "scheduled": "2026-11-14 07:00 YT+IG"
+  },
+  {
+   "slug": "weekmov-2026-11-13",
+   "voices": "gain=male(am_michael), loss=female(af_heart)"
+  },
+  {
+   "date": "2026-11-16",
+   "slug": "tradetypes",
+   "topic": "Intraday vs swing vs F&O with real trades (Kalyan 11-13 Nov, Nifty fut 16 Nov 9:52)",
+   "voice": "am_michael",
+   "style": "paper Vox HyperFrames, camera moves (whip pans, tracking, push-ins)",
+   "length_s": 85.9,
+   "status": "draft, awaiting owner review"
+  },
+  {
+   "date": "2026-11-16",
+   "slug": "nhit-1-lakh",
+   "topic": "₹1 lakh in NHIT InvIT: payouts (Jun ₹3.187, Sep ₹2.529/unit) + catch: 25,000-unit lot ≈ ₹42 lakh; public InvITs (RIIT) 1 unit",
+   "voice": "af_heart",
+   "style": "colourful paper Vox, camera moves",
+   "length_s": 74.2,
+   "status": "draft, awaiting owner review"
+  },
+  {
+   "date": "2026-11-17",
+   "slug": "teasip",
+   "topic": "Tea/coffee not our tradition → ₹25 daily SIP: ₹1.22L in 20 yrs, ≈₹4.9L at Nifty 50 TRI past 12.44%",
+   "voice": "am_michael",
+   "style": "colourful paper Vox, camera moves",
+   "length_s": 65.5,
+   "status": "draft, awaiting owner review"
+  },
+  {
+   "date": "2026-11-17",
+   "slug": "under50-carousel",
+   "topic": "Carousel: 15 Nifty stocks under ₹50 by market cap (1 large, 3 mid, 11 small) + 7-step filter",
+   "format": "carousel 9 slides",
+   "status": "draft, awaiting owner review"
+  },
+  {
+   "date": "2026-11-18",
+   "slug": "ipo1118",
+   "tag": "ipo-listing",
+   "ipos": [
+    "BLS Polymers",
+    "SFC Environmental Technologies",
+    "M.K. Sons Fine Jewels",
+    "Bombay Coated & Special Steels"
+   ],
+   "topic": "IPO listing report: subscription vs listing day vs 17 Nov close (BLS 241x +79.2%/+83.7%; SFC 9.5x +29.1%/+31.1%; MK Sons 5.1x +0.1%/+15.8%; Bombay Coated 63.9x +15.6%/+1.7%)",
+   "angle": "myth-busting",
+   "hook": "Never trust the subscription number. This IPO lost almost all its listing gain.",
+   "hook_score": 83.0,
+   "voice": "af_heart",
+   "length_s": 79.7,
+   "style": "paper Vox HyperFrames, camera moves, bar race + real NSE charts",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "status": "queued",
+   "scheduled": "2026-11-18 10:00 IST IG reel + trial + story 11:00 + YT Short",
+   "files": "autopost/media/ipo-listing-report-bls-polymers-sfc-mk-sons-bombay-coated-18-nov-2026*"
+  },
+  {
+   "date": "2026-11-18",
+   "slug": "firstcry-brainbees-business-model-baby-products-profit-explained",
+   "voice": "male"
+  },
+  {
+   "date": "2026-11-18",
+   "slug": "kalyan-jewellers-business-showrooms-world-map-q2-profit-explained",
+   "voice": "female"
+  },
+  {
+   "date": "2026-11-19",
+   "slug": "irfc-multibagger-or-trap-railway-finance-26-to-229-to-81",
+   "voice": "male"
+  },
+  {
+   "date": "2026-11-19",
+   "slug": "manappuram-finance-gold-loan-multibagger-or-trap-q2-profit-223",
+   "voice": "female"
+  },
+  {
+   "date": "2026-11-19",
+   "slug": "anthropic-ipo-ant-nasdaq-opportunity-or-bubble-19-nov",
+   "voice": "male"
+  },
+  {
+   "date": "2026-11-20",
+   "slug": "weekly_2026-11-20",
+   "tag": "weekly-recap",
+   "topic": "YouTube weekly recap 14–20 Nov 2026: anthropic-ipo, irfc, ipo1118, manappuram, kalyan, nhit-1-lakh, earntax (10:03, 7 parts)",
+   "voice": "af_heart",
+   "publish": "2026-11-20 16:00 IST",
+   "platform": "youtube video (own auto-poster)",
+   "youtube": "https://www.youtube.com/watch?v=Spf2wQeVNeE"
+  },
+  {
+   "date": "2026-11-20",
+   "slug": "kaadu1",
+   "tag": "animal-friday",
+   "topic": "Kaadu Bank Ep 1: Ammu's Weekly Grain - small SIP, big pile (AMFI Oct 2026: SIP inflow ₹32,160 Cr, 9.99 Cr accounts paid, ~₹3,216/account, SIP AUM ₹17.68 L Cr)",
+   "series": "Kaadu Bank",
+   "episode": 1,
+   "angle": "story",
+   "style": "paper Vox v2 light + camera moves, Kaadu Bank cast (vox/kaadu_cast.py)",
+   "voice": "am_michael",
+   "length_s": 78.1,
+   "hook": "Never laugh at your small SIP. Almost ten crore accounts paid one last month.",
+   "hook_score": 82.3,
+   "thumb_theme": "green",
+   "follow_overlay": true,
+   "callback": "Ep1 opens with pilot: Mani paid a fee on every jump",
+   "next": "Ep 2: Kili's Hot Tip",
+   "status": "queued",
+   "scheduled": "2026-11-20 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
+   "queue_id": "kaadu-bank-ep1-2026-11-20",
+   "files": "2026-11-20/kaadu1_*"
+  },
+  {
+   "date": "2026-11-20",
+   "slug": "can-you-predict-gold-rate-india-comex-rupee-formula",
+   "topic": "Can you predict India's gold rate? Comex x rupee / 3.11 x 1.15 duty; 18 Nov check Rs 1,31,178 vs MCX open 1,31,624",
+   "voice": "female"
+  },
+  {
+   "date": "2026-11-20",
+   "slug": "gold-price-india-1990-2026-why-it-fell-why-it-rose",
+   "topic": "Gold in India 1990-2026: every fall and jump and why (RBI Table 35)",
+   "voice": "male"
+  },
+  {
+   "date": "2026-11-21",
+   "slug": "penny15_1121",
+   "tag": "penny-weekly",
+   "topic": "15 Penny Stocks of the Week 16–20 Nov 2026 (Nifty 500 under ₹50): only 4 rose, all banks; top Central Bank +6.67%, worst Vedanta Iron & Steel −9.34%; all 15 below 1-yr high (Reliance Power −57.7%)",
+   "series": "15 Penny Stocks of the Week",
+   "angle": "numbered",
+   "style": "doodle HyperFrames (motion/penny15) + camera moves, no subtitles",
+   "voice": "af_heart",
+   "length_s": 67.1,
+   "hook": "You won't guess what the only four rising penny stocks this week have in common.",
+   "hook_score": 70.0,
+   "thumb_theme": "blue",
+   "data": "own fallback: INDmoney 1week candles (movers run for 20 Nov missing; period.json still 13 Nov)",
+   "status": "queued",
+   "scheduled": "2026-11-21 12:00 IST IG reel + trial + story 13:00 + YT Short (own auto-poster)",
+   "queue_id": "penny15-weekly-2026-11-21",
+   "files": "autopost/media/15-penny-stocks-this-week-india-16-20-nov-2026*"
+  },
+  {
+   "date": "2026-11-21",
+   "slug": "antday1",
+   "tag": "anthropic-ipo-followup",
+   "topic": "Anthropic (ANT) listed on Nasdaq: IPO $83 (band $70-78), 980M shares, $81.3B raised; day 1 open $111.50 / high $115.10 / low $92.72 / close $97.17 (+17.1%), ~$1.76T; day 2 close $88.91 (-8.5%, +7.1% vs IPO), low $83.05; opening buyers ~-20.3%",
+   "angle": "result-first / POV (who's up)",
+   "style": "paper-collage (antipo engine) with real daily candles, no subtitles",
+   "voice": "am_michael",
+   "length_s": 86.7,
+   "hook": "Nobody tells you this about Anthropic's IPO. Opening buyers are down. Who's up?",
+   "hook_score": 81.6,
+   "thumb_theme": "navy",
+   "data": "INDmoney get_us_stocks_ohlc/details (19-20 Nov 2026); IPO price/size SEC filing via TechCrunch/AP/Forbes; value at close CNN; S-1 for revenue/loss/votes",
+   "disclosure": "Made with Claude, an Anthropic AI (conflict of interest) on screen + caption + YT description",
+   "status": "queued",
+   "scheduled": "2026-11-21 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
+   "queue_id": "antday1-2026-11-21",
+   "files": "autopost/media/anthropic-ipo-ant-day-1-2-what-happened-nasdaq-20-nov-2026*",
+   "approval": "owner chat 19 Nov 2026 21:25 IST 'ok for above all'"
+  },
+  {
+   "date": "2026-11-21",
+   "slug": "weekmov-2026-11-20",
+   "tag": "movers-weekly",
+   "topic": "Top 10 weekly gainers/losers 16–20 Nov 2026 (Nifty 100/Midcap 150/Smallcap 250): top gainer Max Healthcare +14.1%, top loser Kaynes Technology −15.2%; Nifty 50 +2.6%",
+   "voices": "gain=male(am_michael), loss=female(af_heart)",
+   "length_s": {
+    "gain": 42.0,
+    "loss": 37.3
+   },
+   "data": "INDmoney 1week candles, 500/500 constituents; extremes spot-checked vs 1day candles",
+   "status": "queued",
+   "scheduled": "2026-11-22 07:00 gainers, 09:00 losers IST (YT+IG+trial+story); owner approved rerun 21 Nov 18:39 IST",
+   "queue_id": [
+    "top-gainers-this-week-nifty-large-mid-smallcap-2026-11-20",
+    "top-losers-this-week-nifty-large-mid-smallcap-2026-11-20"
+   ],
+   "files": "autopost/media/top-{gainers,losers}-this-week-nifty-large-mid-smallcap-2026-11-20*"
+  },
+  {
+   "date": "2026-11-22",
+   "slot": "11:00",
+   "slug": "teasip",
+   "topic": "Tea/coffee money → ₹25 daily SIP (20-yr Nifty 50 TRI illustration)",
+   "voice": "af_heart",
+   "engine": "hyperframes",
+   "status": "posted",
+   "posted": "autopost queue teasip-2026-11-22"
+  },
+  {
+   "date": "2026-11-22",
+   "slug": "semiconductor-penny-stocks-india-multibagger-or-trap",
+   "topic": "Semiconductor penny stocks: multibagger or trap? SPEL (shut factory), MIC, Artificial Electronics, RIR, MosChip; cinematic HyperFrames",
+   "voice": "male"
+  },
+  {
+   "date": "2026-11-22",
+   "slug": "1-lakh-in-2021-which-stock-made-crores-2026",
+   "topic": "Rs 1 lakh in 2021 story (Ravi): 10 real stocks, Cupid 1.49 cr, Nurture Well 1.28 cr, Paytm IPO loss; cinematic HyperFrames",
+   "voice": "female"
+  },
+  {
+   "date": "2026-11-23",
+   "slug": "ipo1123",
+   "tag": "ipo-upcoming",
+   "ipos": [
+    "Foodlink F&B Holdings (India)",
+    "Integris Medtech"
+   ],
+   "topic": "IPOs this week: Foodlink F&B (opens 26 Nov; China Bistro/India Bistro/Art of Dum + wedding catering; 28 outlets, 13 UAE; FY26 rev ₹567.5 cr, PAT ₹29.1 cr, Apr–Sep 26 loss ₹16.2 cr; ₹192 cr fresh + OFS 88.35 lakh sh) and Integris Medtech (opens 27 Nov; stents, balloons, lab diagnostics; plants India/Germany/Netherlands; 65+ markets, ~65% revenue abroad; FY25 rev ₹1,902 cr, PAT ₹70.7 cr; ₹600 cr fresh + OFS 1.08 cr sh); price bands not out as of 23 Nov 7 am",
+   "angle": "numbered / business-first (price band not out)",
+   "hook": "Two IPOs open this week. Your mistake? Not knowing what they sell.",
+   "hook_score": 93.8,
+   "voice": "am_michael",
+   "length_s": 85.3,
+   "style": "paper Vox HyperFrames, camera moves, world maps + profit bars + donut, no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "chittorgarh.com (updated 20 Nov 2026), multibagg.ai RHP note (20 Nov), newboard.in DRHP study (15 Nov), goodreturns.in (22 Nov)",
+   "status": "queued",
+   "scheduled": "2026-11-23 10:00 IST (autopost ipo-upcoming-2026-11-23)",
+   "youtube": "https://youtube.com/shorts/DNfnljh6jSo",
+   "files": "autopost/media/ipos-this-week-foodlink-integris-medtech-business-price-band-23-nov-2026*"
+  },
+  {
+   "date": "2026-11-23",
+   "slug": "kt3",
+   "tag": "kings-treasury",
+   "episode": 3,
+   "topic": "King's Treasury Ep 3 'One Ship, All the Gold': diversification; Yes Bank ₹404 (Aug 2018 high, stockpricearchive.com) → ₹5.55 (6 Mar 2020 intraday low, Business Standard) −98.6% vs Nifty 50 above 11,700 (28 Aug 2018) → 10,989 (6 Mar 2020) ≈ −6%; today Yes Bank ₹17.91, Nifty 25,800.6 (NSE close 20 Nov 2026, INDmoney)",
+   "hook": "General Veeran put all his gold on one ship. One storm, and ninety nine percent was gone.",
+   "voice": "af_heart",
+   "length_s": 79.4,
+   "style": "paper storybook (seeds engine), flat vector cast, no subtitles",
+   "thumb_theme": "navy",
+   "follow_overlay": true,
+   "status": "queued",
+   "scheduled": "2026-11-23 18:00 IST (autopost kt3-2026-11-23)",
+   "files": "autopost/media/kings-treasury-ep3-one-ship-all-the-gold-diversification-yes-bank-nifty*"
+  },
+  {
+   "slug": "gold-jewellery-bill-chennai-making-charges-va-gst-hallmark",
+   "date": "2026-11-23",
+   "voice": "male",
+   "tag": "chennai-toon",
+   "topic": "Gold board rate vs jewellery bill (VA, GST, hallmark) - first Chennai Toon reel"
+  },
+  {
+   "date": "2026-11-24",
+   "slug": "ireda-multibagger-or-trap-32-to-310-to-132",
+   "tag": "multibagger-or-trap",
+   "topic": "IREDA multibagger or trap: IPO ₹32 (Nov 2023, 5paisa) → record high ₹310 intraday (15 Jul 2024, Business Standard) → ₹132.20 (NSE close 23 Nov 2026, INDmoney), -57% from top; Q2 FY27 (19 Oct 2026): income +14%, disbursements +31%, net NPA 1.97%→1.08%, PAT ₹554 cr (+1%), finance cost +13%, provisions ₹187 vs ₹70 cr; ₹673 cr Gensol-linked fraud exposure; govt stake 75%→71.76% after Jun 2025 QIP; ~2.6x book",
+   "angle": "contrarian / result-first",
+   "hook": "Nobody tells you why IREDA fell 57% while its new loans jumped 31%.",
+   "hook_score": 81.6,
+   "voice": "af_heart",
+   "length_s": 88.5,
+   "style": "PCJ paper collage (ireda.py), no subtitles",
+   "thumb_theme": "emerald",
+   "status": "queued",
+   "scheduled": "2026-11-24 19:00 IST (autopost ireda-multibagger-or-trap-2026-11-24)",
+   "files": "autopost/media/ireda-multibagger-or-trap-32-to-310-to-132*"
+  },
+  {
+   "date": "2026-11-25",
+   "slug": "ipo1125",
+   "tag": "ipo-listing",
+   "ipos": [
+    "Mahanadi Coalfields",
+    "Crystal Crop Protection",
+    "EAAA India Alternatives"
+   ],
+   "topic": "IPO listing report (no new mainboard listing 11-24 Nov, so closed IPOs + latest uncovered listing): Mahanadi Coalfields ₹8,981 cr 100% OFS, band ₹129-136, 1.52x (QIB 4.95x, NII 0.66x, retail 0.48x), lists 27 Nov; Crystal Crop Protection ₹455 cr, band ₹259-272, 17.68x (NII 39.16x, QIB 15.81x, retail 9.71x), lists 26 Nov; EAAA India Alternatives 5.3x, issue ₹1,665 → NSE open ₹1,675.50 (+0.6%) → day-1 close ₹1,727.80 (+3.8%) → ₹1,822.20 on 23 Nov (+9.4%)",
+   "angle": "myth-busting / contrast (big demand ≠ big listing)",
+   "hook": "Never trust IPO hype: a ₹8,981 crore IPO got retail bids for just 48%.",
+   "hook_score": 77.5,
+   "voice": "am_michael",
+   "length_s": 85.0,
+   "style": "PCJ paper collage (ipo1125.py), scoreboard + real NSE daily closes, myth vs fact, no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "Chittorgarh + Trendlyne subscription (20/23 Nov 2026); Business Standard (19 Nov 2026); NSE daily closes via INDmoney (2-23 Nov 2026); 5paisa/Groww listing (2 Nov 2026)",
+   "status": "queued",
+   "scheduled": "2026-11-25 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "ipo-listing-2026-11-25",
+   "files": "autopost/media/ipo-listing-report-mahanadi-coalfields-crystal-crop-eaaa-25-nov-2026*"
+  },
+  {
+   "date": "2026-11-25",
+   "slug": "bigbull",
+   "topic": "Big Bull lesson: Jhunjhunwala ₹5,000 → ₹46,000 Cr, Titan, most gains after 55",
+   "voice": "af_heart",
+   "style": "PCJ paper collage",
+   "length_s": 57.6,
+   "queue_id": "bigbull-2026-11-25",
+   "scheduled": "2026-11-25 12:01 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-25",
+   "slug": "swteam",
+   "topic": "AI software company: 8 agents (PM, architect, devs, tester, security, release) + 1 human approver",
+   "voice": "af_heart",
+   "style": "PCJ paper collage",
+   "length_s": 59.4,
+   "queue_id": "swteam-2026-11-25",
+   "scheduled": "2026-11-25 13:13 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-25",
+   "slug": "offagent",
+   "topic": "AI office agent: chatbot vs agent, 4 steps, 3 safety rules, comment AGENT for DM guide",
+   "voice": "am_michael",
+   "style": "PCJ paper collage",
+   "length_s": 50.0,
+   "queue_id": "offagent-2026-11-25",
+   "scheduled": "2026-11-25 22:23 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-25",
+   "slug": "ipochain",
+   "topic": "How an IPO works, full chain with Lenskart: bid, allotment, fresh vs OFS, listing, 1-year lock-ins, sell costs, tax",
+   "voice": "am_michael",
+   "style": "PCJ paper collage",
+   "length_s": 105.0,
+   "queue_id": "ipochain-2026-11-25",
+   "scheduled": "2026-11-25 22:23 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-25",
+   "slug": "twofriends",
+   "topic": "Two friends: SIP at 25 (₹5.51 Cr) vs at 45 (₹47.6 L), 12% illustration, inflation note",
+   "voice": "af_heart",
+   "style": "PCJ paper collage",
+   "length_s": 65.1,
+   "queue_id": "twofriends-2026-11-25",
+   "scheduled": "2026-11-25 22:51 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-26",
+   "slug": "hypecheck",
+   "topic": "Penny stock hype vs reality: 'best multibagger under ₹20 for 2026' list, 10/10 below list price, ₹1 L -> ₹63,810",
+   "voice": "am_michael",
+   "style": "PCJ paper collage",
+   "length_s": 71.5,
+   "queue_id": "hypecheck-2026-11-26",
+   "scheduled": "2026-11-26 15:13 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-26",
+   "slug": "paytm-multibagger-or-trap-ipo-2150-low-310-today-1769",
+   "tag": "multibagger-or-trap",
+   "topic": "Paytm multibagger or trap: IPO ₹2,150 (Nov 2021) → day-1 close ₹1,564 (-27%, BSE) → record low ₹310 (9 May 2024, after RBI Jan 2024 action on Paytm Payments Bank) → ₹1,768.90 (26 Nov 2026, NSE via INDmoney): -18% vs IPO, 5.7x from low; Q2 FY27 (26 Oct 2026): revenue ₹2,648 cr +28%, PAT ₹225 cr vs ₹21 cr, EBITDA ₹270 cr +90%, GMV ₹7.1 lakh cr +26%, fin services ₹912 cr +49%; 19 Nov -8.68% on UPI MDR delay report; RBI cancelled PPBL licence 24 Apr 2026",
+   "angle": "two endings / result-first",
+   "hook": "Never judge Paytm by its IPO. It crashed 86%, then rose 5.7 times. Multibagger, or trap?",
+   "hook_score": 71.8,
+   "voice": "af_heart",
+   "length_s": 88.5,
+   "style": "PCJ paper collage (paytm.py), no subtitles",
+   "thumb_theme": "blue",
+   "status": "queued",
+   "scheduled": "2026-11-26 19:00 IST IG reel + trial + story 20:00 + YT Short (own auto-poster)",
+   "queue_id": "paytm-multibagger-or-trap-2026-11-26",
+   "files": "autopost/media/paytm-multibagger-or-trap-ipo-2150-low-310-today-1769*"
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "autoten",
+   "topic": "10 auto stocks: Oct 2026 sales, top seller, export markets, 1y move (cars down, bikes/trucks up)",
+   "voice": "af_heart",
+   "style": "PCJ paper collage",
+   "length_s": 106.1,
+   "queue_id": "autoten-2026-11-27",
+   "scheduled": "2026-11-27 11:02 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "weekly_2026-11-27",
+   "tag": "weekly-recap",
+   "topic": "YouTube weekly recap 21–27 Nov 2026: paytm, autoten, ireda, hypecheck, ipo1123, ipo1125 (9:20, 6 parts)",
+   "voice": "am_michael",
+   "parts": 6,
+   "length_s": 559.8,
+   "size_mb": 95.6,
+   "publish": "2026-11-27 16:00 IST",
+   "platform": "youtube video (own auto-poster)",
+   "queue_id": "weekly-recap-2026-11-27",
+   "youtube": "https://www.youtube.com/watch?v=fLfJhua_MEQ",
+   "files": "autopost/media/this-week-in-indian-market-weekly-recap-21-27-nov-2026*"
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "kaadu2",
+   "tag": "animal-friday",
+   "topic": "Kaadu Bank Ep 2: Kili's Hot Tip - free tips and pump-and-dump (SEBI final order 26 Apr 2023: Telegram tip channel ~50,000 subscribers, unlawful gains ~₹2.84 Cr, penalties ~₹5.8 Cr, bans 1-3 years)",
+   "series": "Kaadu Bank",
+   "episode": 2,
+   "angle": "story",
+   "style": "paper Vox v2 light + camera moves, Kaadu Bank cast (vox/kaadu_cast.py)",
+   "voice": "af_heart",
+   "length_s": 80.5,
+   "hook": "Never trust a free stock tip. Fifty thousand people learned why.",
+   "hook_score": 92.6,
+   "thumb_theme": "red",
+   "follow_overlay": true,
+   "callback": "Ep1: Kili laughed at Ammu's one small grain ('Nothing!')",
+   "next": "Ep 3: Ponni's Hidden Nuts",
+   "status": "queued",
+   "scheduled": "2026-11-27 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
+   "queue_id": "kaadu-bank-ep2-2026-11-27",
+   "files": "autopost/media/kaadu-bank-ep2-kili-hot-tip-*"
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "weekmov-2026-11-27",
+   "tag": "movers-weekly",
+   "topic": "Top 10 weekly gainers/losers 23–27 Nov 2026 (Nifty 100/Midcap 150/Smallcap 250): top gainer Jupiter Wagons +17.6%, top loser APL Apollo Tubes −28.9%; Nifty 50 −0.8%",
+   "voices": "gain=male(am_michael), loss=female(af_heart)",
+   "length_s": {
+    "gain": 41.7,
+    "loss": 40.5
+   },
+   "data": "INDmoney 1week candles, 500/500 constituents, 4 sessions (24 Nov holiday); extremes spot-checked vs 1day candles",
+   "status": "queued",
+   "scheduled": "2026-11-28 07:00 gainers, 09:00 losers IST (YT+IG+trial+story); standing order owner chat 16 Nov 2026 09:46 IST",
+   "queue_id": [
+    "top-gainers-this-week-nifty-large-mid-smallcap-2026-11-27",
+    "top-losers-this-week-nifty-large-mid-smallcap-2026-11-27"
+   ],
+   "files": "autopost/media/top-{gainers,losers}-this-week-nifty-large-mid-smallcap-2026-11-27*"
+  },
+  {
+   "date": "2026-11-28",
+   "slug": "penny15_1128",
+   "tag": "penny-weekly",
+   "topic": "15 Penny Stocks of the Week 23–27 Nov 2026 (Nifty 500 under ₹50): same 15 names as last week; 4 rose again but none were banks (last week's 4 bank winners all fell); top Bharat Coking Coal +2.17%, Vedanta Iron & Steel +1.72% (last week's worst), worst Tata Teleservices −6.14%; all 15 below 1-yr high (Reliance Power −58.1%)",
+   "series": "15 Penny Stocks of the Week",
+   "angle": "result-first (reversal of last week)",
+   "style": "doodle HyperFrames (motion/penny15) + camera moves, no subtitles",
+   "voice": "am_michael",
+   "length_s": 74.6,
+   "hook": "You won't guess what happened to last week's four winning penny stocks.",
+   "hook_score": 76.4,
+   "thumb_theme": "blue",
+   "data": "studio/weekmov CSVs (movers run 27 Nov, INDmoney 1week candles, 4 sessions, 24 Nov holiday); 52w high + mcap from get_indian_stocks_details; BHARATCOAL/TTML spot-checked vs 1day candles",
+   "status": "queued",
+   "scheduled": "2026-11-28 12:00 IST IG reel + trial + story 13:00 + YT Short (own auto-poster)",
+   "queue_id": "penny15-weekly-2026-11-28",
+   "files": "autopost/media/15-penny-stocks-this-week-india-23-27-nov-2026*"
+  },
+  {
+   "date": "2026-11-28",
+   "slug": "homeloan",
+   "topic": "₹50 L home loan, 20 y at 8%: 4 ways to cut interest, reduce tenure not EMI",
+   "voice": "af_heart",
+   "style": "PCJ paper collage",
+   "length_s": 61.4,
+   "queue_id": "homeloan-2026-11-28",
+   "scheduled": "2026-11-28 18:19 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "groww",
+   "tag": "business-explainer",
+   "topic": "How Groww makes money: Q2 FY27 (Jul-Sep 2026) total income ₹1,541 cr (+44%), PAT ₹725 cr (+54%); mix equity F&O 44.8% (56.9% yr ago), stocks 17.4%, MTF 10.1% (book ₹4,351 cr +161%), float 8.4%, commodities 6.2%, PL+LAS 5.9%, other 7.3%; NSE active clients Oct 2026 1.38 cr (29.43%); IPO ₹100 (12 Nov 2025) → ₹222.41 (27 Nov 2026), mcap ≈ ₹1.40 lakh cr; risk F&O −14.3% QoQ after SEBI closing-auction rule",
+   "angle": "myth-busting (not a mutual fund app)",
+   "style": "HyperFrames business template (motion/groww, Mint Ledger restyle of FirstCry Soft Nursery) + camera moves, no subtitles",
+   "voice": "am_michael",
+   "length_s": 85.4,
+   "hook": "Groww made seven hundred twenty five crore rupees profit in three months. You won't guess where half its money comes from.",
+   "hook_score": 73.0,
+   "thumb_theme": "emerald",
+   "follow_overlay": true,
+   "data": "Q2 FY27 results 14 Oct 2026 via Business Today/Inc42/Finology/Multibagg; NSE active clients Oct 2026 via Analytics Insight/KnowYourBrokerage; IPO Business Standard 12 Nov 2025; INDmoney details + 1week OHLC 29 Nov 2026",
+   "approval": "owner chat 19 Nov 2026 21:25 IST 'ok for above all'; moved from Sat 28 Nov 18:00",
+   "status": "queued",
+   "scheduled": "2026-11-29 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "groww-business-explainer-2026-11-29",
+   "files": "autopost/media/how-groww-makes-money-revenue-mix-fno-mtf-q2-fy27*"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "divwk_1129",
+   "tag": "dividend-weekly",
+   "topic": "Dividend Week Ahead 30 Nov–4 Dec 2026: no NSE mainboard stock >₹1,000 Cr goes ex-dividend (INDmoney/Rupeezy/Kotak Neo/Anand Rathi, 28–29 Nov; only Altius InvIT ex 30 Nov) → fallback 'Dividend payers to know': INDmoney TTM yield REC 5.72% (₹17.10), NMDC 5.15% (₹3.50), HPCL 4.99% (₹19.25), Oil India 3.51% (₹15.00), Canara Bank 3.20% (₹4.20), Bank of Baroda 3.10% (₹8.50), 25–27 Nov 2026; ex-date rule + tax/not-guaranteed catch",
+   "stocks": [
+    "REC",
+    "NMDC",
+    "HPCL",
+    "Oil India",
+    "Canara Bank",
+    "Bank of Baroda"
+   ],
+   "angle": "result-first",
+   "hook": "Not one big stock goes ex-dividend this week. These six paid you over the last year.",
+   "hook_score": 82.3,
+   "style": "HyperFrames divi6ta template (motion/divwk_1129) + camera moves, no subtitles",
+   "voice": "af_heart",
+   "length_s": 54.7,
+   "thumb_theme": "green",
+   "queue_id": "dividend-week-ahead-2026-11-29",
+   "scheduled": "2026-11-29 18:00 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "tennum",
+   "topic": "10 money numbers every Indian should know (tax, DICGC, emergency fund, term cover, EMI, credit card, rule of 72, 1930)",
+   "voice": "am_michael",
+   "style": "PCJ paper collage",
+   "length_s": 72.7,
+   "queue_id": "tennum-2026-11-30",
+   "scheduled": "2026-11-30 08:00 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "salsplit",
+   "topic": "₹1 lakh salary split: pay yourself first, every rupee, ₹20k SIP -> ₹1.84 Cr",
+   "voice": "af_heart",
+   "style": "PCJ paper collage",
+   "length_s": 57.9,
+   "queue_id": "salsplit-2026-12-01",
+   "scheduled": "2026-12-01 19:30 IST IG reel + trial + story + YT Short (video in Release media-2026-12)"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "qual15",
+   "topic": "15 quality small caps (NSE Smallcap250 Quality 50): business, P/E, ROCE",
+   "voice": "am_michael",
+   "style": "PCJ paper collage",
+   "length_s": 91.1,
+   "queue_id": "qual15-2026-12-02",
+   "scheduled": "2026-12-02 19:30 IST IG reel + trial + story + YT Short (video in Release media-2026-12)"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "ipo1130",
+   "tag": "ipo-upcoming",
+   "ipos": [
+    "Swara Baby Products",
+    "Monomark Engineering (India)",
+    "Matangi Rubber"
+   ],
+   "topic": "IPOs this week 1-4 Dec 2026: Swara Baby Products (diapers/pads, 4 MP plants; ₹799.88 cr = ₹499.88 cr fresh + ₹300 cr OFS by Brainbees/Anadya; band ₹105-111; lot 135; 2-4 Dec; lists 9 Dec; Brainbees 22.64% of FY26 rev), Monomark Engineering (plant O&M, fabrication, projects; ₹175.5 cr all fresh; band ₹60-65; lot 225; 2-4 Dec; lists 9 Dec; Rajasthan 75%, UAE 1.3%, HZL 35.35% FY26), Matangi Rubber (tyre flaps/tubes/2-3W tyres, 5 plants Dehradun/Bhind/Chennai; ₹125.16 cr = ₹99.10 cr fresh + ₹26.06 cr OFS; band ₹163-172; lot 87; 1-3 Dec; lists 8 Dec; JK Tyre 88.67% of Apr-Jun 2026 rev). Integris Medtech (opens 4 Dec) skipped: covered in ipo1123.",
+   "angle": "quiz / withheld answer (which one needs one customer?)",
+   "hook": "Three IPOs open this week. You won't guess which one needs one customer.",
+   "hook_score": 81.6,
+   "voice": "af_heart",
+   "length_s": 86.4,
+   "style": "PCJ paper collage (ipo1130.py), regional map + drawn product icons, no subtitles",
+   "thumb_theme": "purple",
+   "data": "Chittorgarh IPO pages w/ RHP data (27-29 Nov 2026), Groww (25 Nov 2026), Multibagg RHP notes (23 Nov 2026), ipoji (27 Nov 2026)",
+   "status": "queued",
+   "scheduled": "2026-11-30 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "ipo-upcoming-2026-11-30",
+   "files": "autopost/media/ipos-this-week-swara-baby-monomark-matangi-rubber-price-band-30-nov-2026*",
+   "carousel": "none (3 carousels already posted in Nov)"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "us23h",
+   "topic": "US stocks 23 hours a day from 7 Dec 2026 (Nasdaq 23/5): sessions in IST, daily pause, day one, catches",
+   "voice": "am_michael",
+   "style": "PCJ paper collage, 24h IST dial, catchy clock/alarm/kaching SFX, no subtitles",
+   "length_s": 81.1,
+   "data": "Nasdaq 23/5 Trading hub (nasdaq.com/23-5-trading, checked 30 Nov 2026)",
+   "queue_id": "us23h-2026-11-30",
+   "scheduled": "2026-11-30 09:30 IST IG reel + trial + story + YT Short (video in Release media-2026-12)"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "kt4",
+   "tag": "kings-treasury",
+   "episode": 4,
+   "topic": "King's Treasury Ep 4 'The Royal Granary': emergency fund before investing; Nifty 50 fell 1,135.20 pts (−12.98%) to 7,610.25 on 23 Mar 2020 (Business Standard/PTI, worst one-day fall) → 25,607.20 close 27 Nov 2026 (NSE via INDmoney)",
+   "hook": "Never invest a single rupee before you build this. Veeran learned it in one drought.",
+   "hook_score": 73.6,
+   "voice": "af_heart",
+   "length_s": 76.1,
+   "style": "PCJ paper collage finish on the seeds/kt3 storybook engine (collage cards, stamps, receipts, slam text, counters, whip transitions, pcj2 sound bed), no subtitles",
+   "thumb_theme": "chai",
+   "follow_overlay": true,
+   "status": "queued",
+   "scheduled": "2026-11-30 18:00 IST (autopost kt4-2026-11-30)",
+   "files": "autopost/media/kings-treasury-ep4-royal-granary-emergency-fund-before-investing-nifty-2020-crash*"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "divlakh",
+   "topic": "How much to invest in dividend stocks for ₹1 lakh/month: yield maths, Nifty 50 top payers, catches, tax",
+   "voice": "af_heart",
+   "style": "PCJ paper collage, coin/ka-ching SFX, no subtitles",
+   "length_s": 79.0,
+   "data": "Trendlyne Nifty 50 top-dividend screener (27 Nov 2026); NSE Nifty 50 yield 1.45% (4 Nov 2026); prices INDmoney 30 Nov 2026",
+   "queue_id": "divlakh-2026-11-30",
+   "scheduled": "2026-11-30 16:00 IST all platforms"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "noemi",
+   "topic": "No-cost EMI hidden cost (send-to-a-friend share reel): GST on interest, processing fee, lost pay-in-full discount",
+   "voice": "am_michael",
+   "style": "PCJ paper collage, beep/ka-ching/alarm SFX, no subtitles",
+   "length_s": 88.6,
+   "data": "BankBazaar GST on credit card EMI (May 2026); HDFC Bank EasyEMI fee ₹199+GST; illustration 15% p.a.",
+   "queue_id": "noemi-2026-11-30",
+   "scheduled": "2026-11-30 21:00 IST all platforms"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "tmpvvote",
+   "topic": "Tata Motors PV postal ballot (SLTI Scheme 2026) explained: PSUs at ₹2, 50 lakh cap, 0.13% dilution, new shares, no lock-in, vesting, how to vote",
+   "voice": "af_heart",
+   "style": "PCJ paper collage, no subtitles",
+   "length_s": 113.6,
+   "data": "TMPVL Notice of Postal Ballot (user-supplied PDF); NSE price ₹260.85 30 Nov 2026",
+   "queue_id": "tmpvvote-2026-12-01",
+   "scheduled": "2026-12-01 07:45 IST all platforms"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "split40",
+   "topic": "₹1 lakh salary split, 40-second re-cut (number-first hook, send + comment SPLIT DM)",
+   "voice": "am_michael",
+   "style": "PCJ collage, no subtitles, no cover intro",
+   "length_s": 40.7,
+   "queue_id": "salsplit-2026-12-01 (Instagram video replaced)"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "q15short",
+   "topic": "15 quality small caps, 45-second re-cut (3 boards of 5)",
+   "voice": "af_heart",
+   "length_s": 45.4,
+   "queue_id": "qual15-2026-12-02 (Instagram video replaced)"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "gta6",
+   "topic": "GTA 6 money lesson: ₹1 crore without a heist (₹10k SIP 21 yrs at 12% illustration) + protect your crew; original visuals, no game art",
+   "voice": "am_michael",
+   "length_s": 46.1,
+   "data": "GTA 6 launch 19 Nov 2026 (Fragster, Dot Esports); SIP maths own calculation",
+   "queue_id": "not queued yet"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "ipo1202",
+   "tag": "ipo-listing",
+   "ipos": [
+    "Crystal Crop Protection",
+    "Mahanadi Coalfields",
+    "Foodlink F&B Holdings (India)"
+   ],
+   "topic": "IPO listing report: Crystal Crop 17.68x (QIB 15.81x, NII 39.16x, retail 9.71x), issue ₹272 → NSE open ₹278 (+2.2%) → day-1 close ₹277.85 (+2.2%) → ₹251.74 on 1 Dec (-7.4%); Mahanadi Coalfields 1.52x (QIB 4.95x, NII 0.66x, retail 0.48x), issue ₹136 → open ₹134 (-1.5%) → day-1 close ₹132.50 (-2.6%) → ₹133.81 on 1 Dec (-1.6%); next: Foodlink F&B closed 30 Nov at 3.10x, lists 3 Dec. Crystal/Mahanadi were covered in ipo1125 as closed-not-listed; this run adds their listing results (only mainboard listings 18 Nov-2 Dec).",
+   "angle": "result-first / contrast (hot IPO fell more)",
+   "hook": "Never trust seventeen times subscription. This IPO is down seven point four percent in a week. Why?",
+   "hook_score": 94.8,
+   "voice": "af_heart",
+   "length_s": 81.4,
+   "style": "PCJ paper collage (ipo1202.py), scoreboards + real NSE closes % chart, myth vs fact, no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "Chittorgarh subscription + listing-day pages (20/23/30 Nov 2026), Trendlyne mainboard dashboard (2 Dec 2026), NSE daily OHLC via INDmoney (26 Nov-1 Dec 2026)",
+   "status": "queued",
+   "scheduled": "2026-12-02 10:00 IST IG reel + story 11:00 + YT Short (own auto-poster; trial copies off since 1 Dec)",
+   "queue_id": "ipo-listing-2026-12-02",
+   "files": "autopost/media/ipo-listing-report-crystal-crop-mahanadi-coalfields-2-dec-2026*",
+   "carousel": "none (gold-today carousel already queued in Dec)"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "diefolder",
+   "topic": "If you die tomorrow: family money folder checklist (8 items, nominees); hook ₹1.84 lakh crore unclaimed",
+   "voice": "am_michael",
+   "length_s": 40.0,
+   "data": "FM Sitharaman 4 Oct 2025 'Your Money, Your Right' launch, DFS estimate ₹1.84 lakh crore (Business Today); Banking Laws (Amendment) Act 2025, up to 4 bank nominees from 1 Nov 2025 (Business Today, Tribune); PIB 26 Dec 2025 (UDGAM, Bima Bharosa, MITRA, IEPFA)",
+   "style": "PCJ paper collage (diefolder.py, from split40), no subtitles",
+   "comment_keyword": "FOLDER",
+   "guide": "guides/family-money-folder.md",
+   "status": "queued",
+   "scheduled": "2026-12-03 19:30 IST",
+   "queue_id": "diefolder-2026-12-03"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "weekly_2026-12-04",
+   "tag": "weekly-recap",
+   "topic": "YouTube weekly recap 28 Nov–4 Dec 2026: ipo1202, us23h, groww, noemi, divlakh, qual15 (8:59, 6 parts)",
+   "voice": "af_heart",
+   "parts": 6,
+   "length_s": 538.9,
+   "size_mb": 95.2,
+   "publish": "2026-12-04 16:00 IST",
+   "platform": "youtube video (own auto-poster)",
+   "queue_id": "weekly-recap-2026-12-04",
+   "youtube": "https://www.youtube.com/watch?v=MGN5UpCbeus",
+   "files": "autopost/media/this-week-in-indian-market-weekly-recap-28-nov-4-dec-2026*"
   }
+ ],
+ "next_ideas": [
+  "Inflation 6.09% vs your FD: reports say CPI inflation is at 6.09% (HDFC Sky). Explain 'real return' = interest minus inflation with a simple Rs 1 lakh example and why money that 'grows' can still lose buying power. Explainer format, education only, no product or return predictions",
+  "How crude at ~$96-97 reaches your wallet: crude has been trading around $96-97 (Moneylife/HDFC Sky). Trace the chain: crude -> import bill -> rupee -> petrol/diesel -> transport costs -> inflation. Step-timeline format, education only, no buy/sell calls",
+  "Sensex up, your stocks down? Market breadth explained: Moneylife reported Sensex/Nifty rising while midcaps and smallcaps saw selling; same session movers ranged from Jupiter Life Line +12.87% to SML Mahindra -12.12% (INDmoney). What an index really measures, advance/decline and why the headline number is not your portfolio. No buy/sell calls"
+ ],
+ "rules": {
+  "no_avatar": "31 Oct 2026: old caricature removed; use emotion pose avatar host/poses (40 poses) via listx.draw_pose"
+ },
+ "style_queue": [
+  "isometric",
+  "paper-cut",
+  "3d data chart",
+  "synthwave",
+  "3d explainer",
+  "maths diagram",
+  "cartoon explainer (cloud family)",
+  "domino reveal",
+  "glow atom",
+  "glow sketch",
+  "ps2 low-poly",
+  "comic art",
+  "flat vector",
+  "minimal bw sketch",
+  "cgi motion",
+  "toy-brick",
+  "3d macro explainer"
+ ],
+ "style_next": 0,
+ "style_notes": "User rejected pixel art and chalkboard (5 Nov 2026). Default back to the normal light template; ask before trying another style.",
+ "style_guide": {
+  "isometric": "3D-ish isometric city/blocks: sectors as buildings, money flow between companies (e.g. how a bank makes money)",
+  "paper-cut": "layered paper cut-outs with depth shadows (our PCJ collage look, more layers): stories, company histories",
+  "3d data chart": "perspective 3D bars/lines rising with camera move: results, returns, compare stocks",
+  "synthwave": "neon grid, purple-pink sunset, glowing lines: crypto, hype, F&O, bubbles",
+  "3d explainer": "3D objects (coin stacks, vault, piggy bank) with lighting and camera orbit: how SIP/FD/NPS works",
+  "maths diagram": "clean graph paper, equations writing themselves, curves: compounding, CAGR, rule of 72, EMI maths",
+  "cartoon explainer (cloud family)": "realistic Cloud Family cast with multi-voice dialogue (kasitip engine)",
+  "domino reveal": "tiles/dominoes falling in a chain, each revealing a step: cause-and-effect (rate hike -> EMI -> spending -> stocks)",
+  "glow atom": "dark navy space, glowing orbits and labels like an atom diagram: portfolio = nucleus + orbiting assets, diversification",
+  "vox paper collage": "Vox-style explainer: grainy paper, Playfair serif titles, torn taped notes, yellow highlighter swipes, red marker circles, layered paper-cut hills, user cartoon as cut-out sticker (eqmf.py)",
+  "pro edit dark": "reel-director rules in PIL: mask-reveal words, one ease-out curve, overlapping wipe transitions, grain + vignette, @handle top-left, kick/hat groove + swish per reveal (roadair.py)",
+  "light motion": "light pink base, drifting blurred colour blobs, moving diagonal stripes, scrolling ticker band, white cards, dark text; no cover frame",
+  "doodle paper": "HyperFrames + hand-drawn kit: grid notebook paper, Caveat handwriting, hw-boil wobble, draw-on circles/arrows/cards, highlighter, red stamps, checkboxes (motion/penny15/build/gen.py)"
+ },
+ "hook_rules": [
+  "Never open a hook with 'Stop' (user instruction, 10 Nov 2026). Rotate openers: 'Never…', 'Nobody tells you…', a number, a direct claim.",
+  "Hook must still score >= 70 on hookscore.py"
+ ],
+ "tamil_voices": {
+  "engine": "vidIQ voiceover (ElevenLabs multilingual), 28 credits per 1000 chars",
+  "male": {
+   "name": "Liam - Energetic, Social Media Creator",
+   "voiceId": "TX3LPaxmHKxFdv7VOQHJ"
+  },
+  "female": {
+   "name": "Sarah - Mature, Reassuring, Confident",
+   "voiceId": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "samples": {
+   "male": "https://assets.vidiq.com/voiceovers/4aaf05f1-aa3d-48b5-b072-07e6ce9eb800/282f16dd-12d9-42e0-a789-51fd4f97d9be.mp3",
+   "female": "https://assets.vidiq.com/voiceovers/4aaf05f1-aa3d-48b5-b072-07e6ce9eb800/347bf536-7e17-4b7c-a93f-8a09c7f3f845.mp3"
+  },
+  "notes": "Offline Tamil TTS blocked (no PyTorch; edge-tts/HF blocked). assets.vidiq.com not reachable from the workspace, so for a reel the user downloads the MP3 and attaches it. Write numbers as Tamil words.",
+  "owner": {
+   "ref": "myvoice/ta_ref/owner_ta_ref.wav",
+   "clean": "myvoice/ta_ref/owner_ta_clean.wav",
+   "len_s": 35.4,
+   "chain": "highpass 80 + afftdn nf=-30 + compressor 3:1 + loudnorm -16 LUFS",
+   "note": "Owner's own Tamil voice (WhatsApp voice note, 13 Nov 2026). Preferred for Tamil reels: owner records each script line as a voice note; clean with the chain above. Whisper-small Tamil ASR is unreliable for timing, so use the script text plus silence detection."
+  },
+  "format_pref": "Tamil audio with ENGLISH on-screen text/captions (owner, 13 Nov 2026). Timing uses TASCRIPT, captions use English SCRIPT (see vox/divi6ta.py)."
+ }
 }
