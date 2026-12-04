@@ -121,7 +121,7 @@ path {{ fill:none; stroke:var(--ink); stroke-width:7; stroke-linecap:round; stro
     <div id="kw"><span>{esc(D['kw'])}</span></div>
     <div class="ttl hand" style="top:300px">{esc(D['hook_ttl'])}</div>
     <div id="topbox"><svg viewBox="0 0 900 470"><path id="tb" d="" style="stroke:var(--col)" /></svg>
-      <div id="topname">{esc(top['name'])}</div><div id="toppct">{fmt(top['pct'])}</div><div id="topsub">{esc(top['sub'])}</div></div>
+      <div id="topname"{(' style="font-size:%dpx;white-space:nowrap"' % max(60, int(96 * 16 / len(top['name'])))) if len(top['name']) > 16 else ''}>{esc(top['name'])}</div><div id="toppct">{fmt(top['pct'])}</div><div id="topsub">{esc(top['sub'])}</div></div>
     <div id="hook2" class="hand">{D['hook2']}</div>
   </div></section>
 

@@ -1,11 +1,11 @@
 {
  "kind": "week",
- "end": "2026-11-27",
- "start": "2026-11-23",
- "prev_close": "2026-11-20",
- "sessions": 4,
- "prev_label": "20 Nov",
- "end_label": "27 Nov",
- "month_name": "November 2026",
- "range_label": "23\u201327 NOV 2026"
+ "end": "2026-12-04",
+ "start": "2026-11-30",
+ "prev_close": "2026-11-27",
+ "sessions": 5,
+ "prev_label": "27 Nov",
+ "end_label": "4 Dec",
+ "month_name": "December 2026",
+ "range_label": "30 NOV \u2013 4 DEC 2026"
 }

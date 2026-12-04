@@ -1,13 +1,13 @@
 {
  "mode": "loss",
  "title": "Top 10 weekly losers by market cap",
- "kw": "TOP LOSERS THIS WEEK · 23–27 NOV 2026",
+ "kw": "TOP LOSERS THIS WEEK · 30 NOV – 4 DEC 2026",
  "hook_ttl": "biggest fall this week",
  "hook2": "+ top 10 losers in<br><b>large · mid · small</b> caps 👇",
  "top": {
-  "name": "APL Apollo Tubes",
-  "pct": -28.85,
-  "sub": "Nifty Midcap 150 · ₹2,121.60 → ₹1,509.50"
+  "name": "Karur Vysya Bank",
+  "pct": -11.75,
+  "sub": "Nifty Smallcap 250 · ₹371.10 → ₹327.50"
  },
  "groups": [
   {
@@ -15,84 +15,84 @@
    "sub": "Nifty 100",
    "rows": [
     {
-     "name": "Adani Energy Solutions",
-     "spk": "Adani Energy Solutions",
-     "pct": -10.38,
-     "full": "Adani Energy Solutions",
-     "prev": 1491.8,
-     "close": 1337.0
+     "name": "Adani Green Energy",
+     "spk": "Adani Green Energy",
+     "pct": -9.61,
+     "full": "Adani Green Energy",
+     "prev": 1327.6,
+     "close": 1200.0
+    },
+    {
+     "name": "UltraTech Cement",
+     "spk": "UltraTech Cement",
+     "pct": -5.64,
+     "full": "UltraTech Cement",
+     "prev": 12578.0,
+     "close": 11869.0
+    },
+    {
+     "name": "Bharat Petroleum",
+     "spk": "Bharat Petroleum",
+     "pct": -5.23,
+     "full": "Bharat Petroleum",
+     "prev": 308.55,
+     "close": 292.4
+    },
+    {
+     "name": "Muthoot Finance",
+     "spk": "Muthoot Finance",
+     "pct": -4.76,
+     "full": "Muthoot Finance",
+     "prev": 2609.5,
+     "close": 2485.2
+    },
+    {
+     "name": "Ambuja Cements",
+     "spk": "Ambuja Cements",
+     "pct": -4.49,
+     "full": "Ambuja Cements",
+     "prev": 385.3,
+     "close": 368.0
+    },
+    {
+     "name": "Bajaj Auto",
+     "spk": "Bajaj Auto",
+     "pct": -4.37,
+     "full": "Bajaj Auto",
+     "prev": 10485.0,
+     "close": 10027.0
+    },
+    {
+     "name": "Adani Power",
+     "spk": "Adani Power",
+     "pct": -4.02,
+     "full": "Adani Power",
+     "prev": 205.25,
+     "close": 197.0
+    },
+    {
+     "name": "Bajaj Finserv",
+     "spk": "Bajaj Finserv",
+     "pct": -3.92,
+     "full": "Bajaj Finserv",
+     "prev": 1849.0,
+     "close": 1776.6
+    },
+    {
+     "name": "Cholamandalam Finance",
+     "spk": "Cholamandalam Finance",
+     "pct": -3.85,
+     "full": "Cholamandalam Investment & Finance",
+     "prev": 1802.0,
+     "close": 1732.7
     },
     {
      "name": "Hyundai Motor India",
      "spk": "Hyundai Motor India",
-     "pct": -9.44,
+     "pct": -3.79,
      "full": "Hyundai Motor India",
-     "prev": 2215.0,
-     "close": 2006.0
-    },
-    {
-     "name": "Tata Steel",
-     "spk": "Tata Steel",
-     "pct": -7.9,
-     "full": "Tata Steel",
-     "prev": 178.0,
-     "close": 163.94
-    },
-    {
-     "name": "Adani Green Energy",
-     "spk": "Adani Green Energy",
-     "pct": -7.48,
-     "full": "Adani Green Energy",
-     "prev": 1435.0,
-     "close": 1327.6
-    },
-    {
-     "name": "Tata Motors (CV)",
-     "spk": "Tata Motors (CV)",
-     "pct": -6.96,
-     "full": "Tata Motors (CV)",
-     "prev": 456.75,
-     "close": 424.95
-    },
-    {
-     "name": "Tata Power",
-     "spk": "Tata Power",
-     "pct": -5.78,
-     "full": "Tata Power",
-     "prev": 339.7,
-     "close": 320.05
-    },
-    {
-     "name": "Punjab National Bank",
-     "spk": "Punjab National Bank",
-     "pct": -5.68,
-     "full": "Punjab National Bank",
-     "prev": 155.33,
-     "close": 146.5
-    },
-    {
-     "name": "Canara Bank",
-     "spk": "Canara Bank",
-     "pct": -5.62,
-     "full": "Canara Bank",
-     "prev": 138.92,
-     "close": 131.11
-    },
-    {
-     "name": "Shriram Finance",
-     "spk": "Shriram Finance",
-     "pct": -4.99,
-     "full": "Shriram Finance",
-     "prev": 972.0,
-     "close": 923.5
-    },
-    {
-     "name": "Vodafone Idea",
-     "spk": "Vodafone Idea",
-     "pct": -4.94,
-     "full": "Vodafone Idea",
-     "prev": 12.15,
-     "close": 11.55
+     "prev": 2006.0,
+     "close": 1930.0
     }
    ]
   },
@@ -101,84 +101,84 @@
    "sub": "Nifty Midcap 150",
    "rows": [
     {
-     "name": "APL Apollo Tubes",
-     "spk": "APL Apollo Tubes",
-     "pct": -28.85,
-     "full": "APL Apollo Tubes Ltd",
-     "prev": 2121.6,
-     "close": 1509.5
+     "name": "Vishal Mega Mart",
+     "spk": "Vishal Mega Mart",
+     "pct": -7.59,
+     "full": "Vishal Mega Mart Ltd",
+     "prev": 96.15,
+     "close": 88.85
     },
     {
-     "name": "Lloyds Metals & Energy",
-     "spk": "Lloyds Metals & Energy",
-     "pct": -9.69,
-     "full": "Lloyds Metals & Energy Ltd",
-     "prev": 1723.8,
-     "close": 1556.8
+     "name": "Nippon Life India AMC",
+     "spk": "Nippon Life India AMC",
+     "pct": -7.09,
+     "full": "Nippon Life India Asset Management Ltd",
+     "prev": 1047.0,
+     "close": 972.8
     },
     {
-     "name": "Ashok Leyland",
-     "spk": "Ashok Leyland",
-     "pct": -7.3,
-     "full": "Ashok Leyland Ltd",
-     "prev": 163.35,
-     "close": 151.42
+     "name": "HDB Financial Services",
+     "spk": "HDB Financial Services",
+     "pct": -7.09,
+     "full": "HDB Financial Services Ltd",
+     "prev": 550.5,
+     "close": 511.45
     },
     {
-     "name": "Torrent Power",
-     "spk": "Torrent Power",
-     "pct": -5.97,
-     "full": "Torrent Power Ltd",
-     "prev": 1225.4,
-     "close": 1152.2
+     "name": "Godrej Properties",
+     "spk": "Godrej Properties",
+     "pct": -6.04,
+     "full": "Godrej Properties Ltd",
+     "prev": 1943.0,
+     "close": 1825.6
     },
     {
-     "name": "Dalmia Bharat",
-     "spk": "Dalmia Bharat",
-     "pct": -5.77,
-     "full": "Dalmia Bharat Ltd",
-     "prev": 1578.1,
-     "close": 1487.1
+     "name": "Exide Industries",
+     "spk": "Exide Industries",
+     "pct": -5.89,
+     "full": "Exide Industries Ltd",
+     "prev": 399.1,
+     "close": 375.6
     },
     {
-     "name": "Havells India",
-     "spk": "Havells India",
-     "pct": -5.66,
-     "full": "Havells India Ltd",
-     "prev": 1211.0,
-     "close": 1142.4
+     "name": "Linde India",
+     "spk": "Linde India",
+     "pct": -5.65,
+     "full": "Linde India Ltd",
+     "prev": 6983.0,
+     "close": 6588.5
     },
     {
-     "name": "JSW Energy",
-     "spk": "JSW Energy",
-     "pct": -5.53,
-     "full": "JSW Energy Ltd",
-     "prev": 513.4,
-     "close": 485.0
+     "name": "AIA Engineering",
+     "spk": "AIA Engineering",
+     "pct": -5.34,
+     "full": "AIA Engineering Ltd",
+     "prev": 3386.5,
+     "close": 3205.6
     },
     {
-     "name": "GMR Airports",
-     "spk": "GMR Airports",
-     "pct": -5.47,
-     "full": "GMR Airports Ltd",
-     "prev": 105.0,
-     "close": 99.26
+     "name": "Hero MotoCorp",
+     "spk": "Hero MotoCorp",
+     "pct": -5.05,
+     "full": "Hero MotoCorp Ltd",
+     "prev": 5701.0,
+     "close": 5413.0
     },
     {
-     "name": "Oracle Fin. Services",
-     "spk": "Oracle Fin. Services",
-     "pct": -5.28,
-     "full": "Oracle Financial Services Software Ltd",
-     "prev": 9766.0,
-     "close": 9250.0
+     "name": "J K Cements",
+     "spk": "J K Cements",
+     "pct": -4.98,
+     "full": "J K Cements Ltd",
+     "prev": 5470.3,
+     "close": 5198.0
     },
     {
-     "name": "Bharti Hexacom",
-     "spk": "Bharti Hexacom",
-     "pct": -4.67,
-     "full": "Bharti Hexacom Ltd",
-     "prev": 1631.4,
-     "close": 1555.2
+     "name": "Piramal Finance",
+     "spk": "Piramal Finance",
+     "pct": -4.96,
+     "full": "Piramal Finance Ltd",
+     "prev": 1937.6,
+     "close": 1841.5
     }
    ]
   },
@@ -187,126 +187,126 @@
    "sub": "Nifty Smallcap 250",
    "rows": [
     {
-     "name": "HFCL",
-     "spk": "HFCL",
-     "pct": -8.26,
-     "full": "HFCL Ltd",
-     "prev": 188.0,
-     "close": 172.48
+     "name": "Karur Vysya Bank",
+     "spk": "Karur Vysya Bank",
+     "pct": -11.75,
+     "full": "Karur Vysya Bank Ltd",
+     "prev": 371.1,
+     "close": 327.5
     },
     {
-     "name": "Sun TV Network",
-     "spk": "Sun TV Network",
-     "pct": -7.7,
-     "full": "Sun Tv Network Ltd",
-     "prev": 694.2,
-     "close": 640.75
+     "name": "J&K Bank",
+     "spk": "J&K Bank",
+     "pct": -10.64,
+     "full": "Jammu and Kashmir Bank Ltd",
+     "prev": 166.39,
+     "close": 148.68
     },
     {
-     "name": "Five-Star Finance",
-     "spk": "Five-Star Finance",
-     "pct": -7.42,
-     "full": "Five-Star Business Finance Ltd",
-     "prev": 433.0,
-     "close": 400.85
+     "name": "IIFL Finance",
+     "spk": "IIFL Finance",
+     "pct": -9.59,
+     "full": "IIFL Finance Limited",
+     "prev": 598.5,
+     "close": 541.1
     },
     {
-     "name": "Godawari Power and Ispat",
-     "spk": "Godawari Power and Ispat",
-     "pct": -6.86,
-     "full": "Godawari Power and Ispat Ltd",
-     "prev": 226.69,
-     "close": 211.14
+     "name": "Jupiter Wagons",
+     "spk": "Jupiter Wagons",
+     "pct": -9.58,
+     "full": "Jupiter Wagons Ltd",
+     "prev": 224.84,
+     "close": 203.29
     },
     {
-     "name": "Kaynes Technology",
-     "spk": "Kaynes Technology",
-     "pct": -6.36,
-     "full": "Kaynes Technology India Ltd",
-     "prev": 2910.0,
-     "close": 2725.0
+     "name": "R R Kabel",
+     "spk": "R R Kabel",
+     "pct": -9.19,
+     "full": "R R Kabel Ltd",
+     "prev": 1827.4,
+     "close": 1659.5
+    },
+    {
+     "name": "Intellect Design Arena",
+     "spk": "Intellect Design Arena",
+     "pct": -9.15,
+     "full": "Intellect Design Arena Ltd",
+     "prev": 583.9,
+     "close": 530.45
+    },
+    {
+     "name": "Crompton Greaves",
+     "spk": "Crompton Greaves",
+     "pct": -9.0,
+     "full": "Crompton Greaves Consumer Electricals Limited",
+     "prev": 211.0,
+     "close": 192.0
     },
     {
      "name": "City Union Bank",
      "spk": "City Union Bank",
-     "pct": -6.31,
+     "pct": -8.84,
      "full": "City Union Bank Ltd",
-     "prev": 248.8,
-     "close": 233.1
+     "prev": 233.1,
+     "close": 212.5
     },
     {
-     "name": "Tata Teleservices",
-     "spk": "Tata Teleservices",
-     "pct": -6.14,
-     "full": "Tata Teleservices (Maharashtra) Ltd",
-     "prev": 36.02,
-     "close": 33.81
+     "name": "Cemindia Projects",
+     "spk": "Cemindia Projects",
+     "pct": -8.82,
+     "full": "Cemindia Projects Ltd",
+     "prev": 1405.6,
+     "close": 1281.6
     },
     {
-     "name": "Zee Entertainment",
-     "spk": "Zee Entertainment",
-     "pct": -6.04,
-     "full": "Zee Entertainment Enterprises Limited",
-     "prev": 71.39,
-     "close": 67.08
-    },
-    {
-     "name": "Prime Focus",
-     "spk": "Prime Focus",
-     "pct": -5.96,
-     "full": "Prime Focus Limited",
-     "prev": 252.7,
-     "close": 237.65
-    },
-    {
-     "name": "FirstCry (Brainbees)",
-     "spk": "FirstCry (Brainbees)",
-     "pct": -5.89,
-     "full": "Brainbees Solutions Limited",
-     "prev": 170.2,
-     "close": 160.17
+     "name": "Aditya Birla SL AMC",
+     "spk": "Aditya Birla SL AMC",
+     "pct": -7.52,
+     "full": "Aditya Birla Sun Life AMC Ltd",
+     "prev": 982.7,
+     "close": 908.85
     }
    ]
   }
  ],
  "spoken": [
-  "Top losers this week: APL Apollo Tubes fell 28.9% in just four trading days.",
-  "Large caps, Nifty 100: Adani Energy Solutions, Hyundai Motor India and Tata Steel fell the most.",
-  "Midcaps, Nifty Midcap 150: APL Apollo Tubes, Lloyds Metals & Energy and Ashok Leyland fell the most.",
-  "Smallcaps, Nifty Smallcap 250: HFCL, Sun TV Network and Five-Star Finance fell the most.",
-  "And this was a week when the Nifty 50 fell 0.8%.",
+  "Top losers this week: Karur Vysya Bank fell 11.8% in just five trading days.",
+  "Large caps, Nifty 100: Adani Green Energy, UltraTech Cement and Bharat Petroleum fell the most.",
+  "Midcaps, Nifty Midcap 150: Vishal Mega Mart, Nippon Life India AMC and HDB Financial Services fell the most.",
+  "Smallcaps, Nifty Smallcap 250: Karur Vysya Bank, J&K Bank and IIFL Finance fell the most.",
+  "And this was a week when the Nifty 50 rose 0.4%.",
   "Did you hold any of these? Comment LOSS, and follow for next week's list."
  ],
  "context": {
   "rows": [
    [
     "Nifty 50",
-    -0.75
+    0.36
    ],
    [
     "Nifty 100",
-    -0.75
+    0.48
    ],
    [
     "Nifty Midcap 150",
-    -0.43
+    0.24
    ]
   ],
-  "line": "Index down, these stocks <b style='color:#D93A2B'>down</b>.<br>That's stock risk."
+  "line": "Index up, these stocks <b style='color:#D93A2B'>down</b>.<br>That's stock risk."
  },
  "cta_ttl": "Did you hold any of these?",
  "cta_kw": "LOSS",
- "disc": "Week change: 20 Nov close → 27 Nov close · Data: INDmoney · Not a buy/sell call · Education only",
+ "disc": "Week change: 27 Nov close → 4 Dec close · Data: INDmoney · Not a buy/sell call · Education only",
  "follow_pill": "FOLLOW FOR NEXT WEEK",
  "period": {
   "kind": "week",
-  "end": "2026-11-27",
-  "start": "2026-11-23",
-  "prev_close": "2026-11-20",
-  "sessions": 4,
-  "prev_label": "20 Nov",
-  "end_label": "27 Nov",
-  "month_name": "November 2026",
-  "range_label": "23–27 NOV 2026"
+  "end": "2026-12-04",
+  "start": "2026-11-30",
+  "prev_close": "2026-11-27",
+  "sessions": 5,
+  "prev_label": "27 Nov",
+  "end_label": "4 Dec",
+  "month_name": "December 2026",
+  "range_label": "30 NOV – 4 DEC 2026"
  }
 }

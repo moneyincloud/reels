@@ -1328,6 +1328,25 @@
    "scheduled": "2026-12-04 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
    "queue_id": "kaadu-bank-ep3-2026-12-04",
    "files": "autopost/media/kaadu-bank-ep3-ponni-hidden-nuts-*"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "weekmov-2026-12-04",
+   "tag": "movers-weekly",
+   "topic": "Top 10 weekly gainers/losers 30 Nov–4 Dec 2026 (Nifty 100/Midcap 150/Smallcap 250): top gainer HEG Advanced Materials +23.8%, top loser Karur Vysya Bank −11.75%; Nifty 50 +0.36%",
+   "voices": "gain=male(am_michael), loss=female(af_heart)",
+   "length_s": {
+    "gain": 44.8,
+    "loss": 41.2
+   },
+   "data": "INDmoney 1week candles (lookback 14d), 500/500 constituents, 5 sessions (27 Nov close → 4 Dec close); 6 extremes spot-checked vs 1day candles, all match; no move >40%",
+   "status": "queued",
+   "scheduled": "2026-12-05 07:00 IST gainers, 09:00 IST losers (autopost queue, standing order 16 Nov 2026)",
+   "queue_id": [
+    "top-gainers-this-week-nifty-large-mid-smallcap-2026-12-04",
+    "top-losers-this-week-nifty-large-mid-smallcap-2026-12-04"
+   ],
+   "files": "autopost/media/top-{gainers,losers}-this-week-nifty-large-mid-smallcap-2026-12-04*"
   }
  ],
  "next_ideas": [

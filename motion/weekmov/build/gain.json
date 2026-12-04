@@ -1,13 +1,13 @@
 {
  "mode": "gain",
  "title": "Top 10 weekly gainers by market cap",
- "kw": "TOP GAINERS THIS WEEK · 23–27 NOV 2026",
+ "kw": "TOP GAINERS THIS WEEK · 30 NOV – 4 DEC 2026",
  "hook_ttl": "biggest jump this week",
  "hook2": "+ top 10 gainers in<br><b>large · mid · small</b> caps 👇",
  "top": {
-  "name": "Jupiter Wagons",
-  "pct": 17.58,
-  "sub": "Nifty Smallcap 250 · ₹191.23 → ₹224.84"
+  "name": "HEG Advanced Materials",
+  "pct": 23.8,
+  "sub": "Nifty Smallcap 250 · ₹285.79 → ₹353.80"
  },
  "groups": [
   {
@@ -15,84 +15,84 @@
    "sub": "Nifty 100",
    "rows": [
     {
-     "name": "TCS",
-     "spk": "TCS",
-     "pct": 8.26,
-     "full": "Tata Consultancy Services",
-     "prev": 2376.2,
-     "close": 2572.5
+     "name": "Divis Laboratories",
+     "spk": "Divis Laboratories",
+     "pct": 11.08,
+     "full": "Divis Laboratories",
+     "prev": 11560.0,
+     "close": 12841.0
     },
     {
-     "name": "Torrent Pharmaceuticals",
-     "spk": "Torrent Pharmaceuticals",
-     "pct": 7.35,
-     "full": "Torrent Pharmaceuticals",
-     "prev": 4689.5,
-     "close": 5034.0
+     "name": "Bosch",
+     "spk": "Bosch",
+     "pct": 9.81,
+     "full": "Bosch",
+     "prev": 49170.0,
+     "close": 53995.0
     },
     {
-     "name": "HCL Technologies",
-     "spk": "HCL Technologies",
-     "pct": 5.93,
-     "full": "HCL Technologies",
-     "prev": 1344.4,
-     "close": 1424.1
-    },
-    {
-     "name": "Hindustan Aeronautics",
-     "spk": "Hindustan Aeronautics",
-     "pct": 5.51,
-     "full": "Hindustan Aeronautics",
-     "prev": 4809.0,
-     "close": 5074.0
+     "name": "Vedanta Aluminium Metal",
+     "spk": "Vedanta Aluminium Metal",
+     "pct": 8.99,
+     "full": "Vedanta Aluminium Metal",
+     "prev": 370.25,
+     "close": 403.55
     },
     {
      "name": "Siemens Energy",
      "spk": "Siemens Energy",
-     "pct": 5.37,
+     "pct": 8.31,
      "full": "Siemens Energy India",
-     "prev": 2944.0,
-     "close": 3102.0
+     "prev": 3102.0,
+     "close": 3359.8
     },
     {
-     "name": "Infosys",
-     "spk": "Infosys",
-     "pct": 4.85,
-     "full": "Infosys",
-     "prev": 1098.0,
-     "close": 1151.3
+     "name": "Hindustan Aeronautics",
+     "spk": "Hindustan Aeronautics",
+     "pct": 7.45,
+     "full": "Hindustan Aeronautics",
+     "prev": 5074.0,
+     "close": 5452.0
     },
     {
-     "name": "Hindustan Zinc",
-     "spk": "Hindustan Zinc",
-     "pct": 4.49,
-     "full": "Hindustan Zinc",
-     "prev": 521.6,
-     "close": 545.0
+     "name": "Kotak Mahindra Bank",
+     "spk": "Kotak Mahindra Bank",
+     "pct": 5.99,
+     "full": "Kotak Mahindra Bank",
+     "prev": 500.0,
+     "close": 529.95
+    },
+    {
+     "name": "ABB India",
+     "spk": "ABB India",
+     "pct": 5.42,
+     "full": "ABB India",
+     "prev": 7060.0,
+     "close": 7443.0
+    },
+    {
+     "name": "Bank of Baroda",
+     "spk": "Bank of Baroda",
+     "pct": 5.13,
+     "full": "Bank of Baroda",
+     "prev": 274.9,
+     "close": 289.0
+    },
+    {
+     "name": "Axis Bank",
+     "spk": "Axis Bank",
+     "pct": 4.56,
+     "full": "Axis Bank",
+     "prev": 1380.1,
+     "close": 1443.0
     },
     {
      "name": "BSE",
      "spk": "BSE",
-     "pct": 4.34,
+     "pct": 4.47,
      "full": "BSE",
-     "prev": 3781.0,
-     "close": 3945.0
-    },
-    {
-     "name": "Solar Industries India",
-     "spk": "Solar Industries India",
-     "pct": 3.96,
-     "full": "Solar Industries India",
-     "prev": 18710.0,
-     "close": 19450.0
-    },
-    {
-     "name": "Tech Mahindra",
-     "spk": "Tech Mahindra",
-     "pct": 3.88,
-     "full": "Tech Mahindra",
-     "prev": 1746.2,
-     "close": 1813.9
+     "prev": 3945.0,
+     "close": 4121.4
     }
    ]
   },
@@ -101,84 +101,84 @@
    "sub": "Nifty Midcap 150",
    "rows": [
     {
-     "name": "PB Fintech",
-     "spk": "PB Fintech",
-     "pct": 16.01,
-     "full": "PB Fintech Ltd",
-     "prev": 1022.8,
-     "close": 1186.5
+     "name": "Tata Investment",
+     "spk": "Tata Investment",
+     "pct": 10.51,
+     "full": "Tata Investment Corporation Ltd",
+     "prev": 579.75,
+     "close": 640.7
     },
     {
-     "name": "MCX",
-     "spk": "MCX",
-     "pct": 10.33,
-     "full": "Multi Commodity Exchange of India Ltd",
-     "prev": 3535.0,
-     "close": 3900.0
+     "name": "Apar Industries",
+     "spk": "Apar Industries",
+     "pct": 9.94,
+     "full": "Apar Industries Ltd",
+     "prev": 14160.0,
+     "close": 15567.0
     },
     {
-     "name": "Laurus Labs",
-     "spk": "Laurus Labs",
-     "pct": 9.14,
-     "full": "Laurus Labs Ltd",
-     "prev": 2294.6,
-     "close": 2504.4
+     "name": "Groww",
+     "spk": "Groww",
+     "pct": 8.4,
+     "full": "Billionbrains Garage Ventures Ltd (Groww)",
+     "prev": 222.41,
+     "close": 241.09
+    },
+    {
+     "name": "ITC Hotels",
+     "spk": "ITC Hotels",
+     "pct": 7.57,
+     "full": "ITC Hotels Ltd",
+     "prev": 184.66,
+     "close": 198.64
+    },
+    {
+     "name": "Gujarat Fluorochemicals",
+     "spk": "Gujarat Fluorochemicals",
+     "pct": 7.37,
+     "full": "Gujarat Fluorochemicals Ltd",
+     "prev": 4824.5,
+     "close": 5180.3
+    },
+    {
+     "name": "Petronet LNG",
+     "spk": "Petronet LNG",
+     "pct": 7.03,
+     "full": "Petronet LNG Ltd",
+     "prev": 322.35,
+     "close": 345.0
     },
     {
      "name": "Glenmark Pharmaceuticals",
      "spk": "Glenmark Pharmaceuticals",
-     "pct": 7.06,
+     "pct": 6.37,
      "full": "Glenmark Pharmaceuticals Ltd",
-     "prev": 2648.0,
-     "close": 2834.9
+     "prev": 2834.9,
+     "close": 3015.6
     },
     {
-     "name": "Prestige Estates",
-     "spk": "Prestige Estates",
-     "pct": 6.95,
-     "full": "Prestige Estates Projects Ltd",
-     "prev": 1680.0,
-     "close": 1796.7
+     "name": "Aurobindo Pharma",
+     "spk": "Aurobindo Pharma",
+     "pct": 6.13,
+     "full": "Aurobindo Pharma Ltd",
+     "prev": 1791.8,
+     "close": 1901.6
     },
     {
-     "name": "Linde India",
-     "spk": "Linde India",
-     "pct": 6.25,
-     "full": "Linde India Ltd",
-     "prev": 6572.0,
-     "close": 6983.0
+     "name": "Anthem Biosciences",
+     "spk": "Anthem Biosciences",
+     "pct": 5.92,
+     "full": "Anthem Biosciences Ltd",
+     "prev": 984.15,
+     "close": 1042.4
     },
     {
-     "name": "Dabur India",
-     "spk": "Dabur India",
-     "pct": 5.0,
-     "full": "Dabur India Ltd",
-     "prev": 393.1,
-     "close": 412.75
-    },
-    {
-     "name": "Vishal Mega Mart",
-     "spk": "Vishal Mega Mart",
-     "pct": 4.53,
-     "full": "Vishal Mega Mart Ltd",
-     "prev": 91.98,
-     "close": 96.15
-    },
-    {
-     "name": "Escorts Kubota",
-     "spk": "Escorts Kubota",
-     "pct": 4.24,
-     "full": "Escorts Kubota Ltd",
-     "prev": 2471.4,
-     "close": 2576.3
-    },
-    {
-     "name": "JSW Infrastructure",
-     "spk": "JSW Infrastructure",
-     "pct": 4.18,
-     "full": "JSW Infrastructure Ltd",
-     "prev": 341.25,
-     "close": 355.5
+     "name": "MCX",
+     "spk": "MCX",
+     "pct": 5.44,
+     "full": "Multi Commodity Exchange of India Ltd",
+     "prev": 3900.0,
+     "close": 4112.3
     }
    ]
   },
@@ -187,126 +187,126 @@
    "sub": "Nifty Smallcap 250",
    "rows": [
     {
-     "name": "Jupiter Wagons",
-     "spk": "Jupiter Wagons",
-     "pct": 17.58,
-     "full": "Jupiter Wagons Ltd",
-     "prev": 191.23,
-     "close": 224.84
-    },
-    {
-     "name": "BEML",
-     "spk": "BEML",
-     "pct": 14.31,
-     "full": "BEML Ltd",
-     "prev": 2052.4,
-     "close": 2346.1
-    },
-    {
-     "name": "ACE (Action Constr.)",
-     "spk": "ACE (Action Constr.)",
-     "pct": 13.27,
-     "full": "Action Construction Equipment Ltd",
-     "prev": 1170.35,
-     "close": 1325.7
-    },
-    {
-     "name": "J&K Bank",
-     "spk": "J&K Bank",
-     "pct": 11.13,
-     "full": "Jammu and Kashmir Bank Ltd",
-     "prev": 149.73,
-     "close": 166.39
-    },
-    {
      "name": "HEG Advanced Materials",
      "spk": "HEG Advanced Materials",
-     "pct": 11.03,
+     "pct": 23.8,
      "full": "HEG Advanced Materials Ltd",
-     "prev": 257.39,
-     "close": 285.79
+     "prev": 285.79,
+     "close": 353.8
     },
     {
-     "name": "Aegis Logistics",
-     "spk": "Aegis Logistics",
-     "pct": 9.55,
-     "full": "Aegis Logistics Ltd",
-     "prev": 1184.8,
-     "close": 1297.9
+     "name": "MTAR Technologies",
+     "spk": "MTAR Technologies",
+     "pct": 21.01,
+     "full": "MTAR Technologies Limited",
+     "prev": 5800.5,
+     "close": 7019.0
     },
     {
-     "name": "Balrampur Chini Mills",
-     "spk": "Balrampur Chini Mills",
-     "pct": 9.19,
-     "full": "Balrampur Chini Mills Ltd",
-     "prev": 618.6,
-     "close": 675.45
+     "name": "IGI India",
+     "spk": "IGI India",
+     "pct": 16.41,
+     "full": "International Gemological Institute Ltd",
+     "prev": 429.65,
+     "close": 500.15
     },
     {
-     "name": "Rubicon Research",
-     "spk": "Rubicon Research",
-     "pct": 8.76,
-     "full": "Rubicon Research Limited",
-     "prev": 1718.7,
-     "close": 1869.3
+     "name": "Cyient",
+     "spk": "Cyient",
+     "pct": 15.14,
+     "full": "Cyient Limited",
+     "prev": 1156.9,
+     "close": 1332.1
     },
     {
-     "name": "Aether Industries",
-     "spk": "Aether Industries",
-     "pct": 8.71,
-     "full": "Aether Industries Limited",
-     "prev": 1620.3,
-     "close": 1761.4
+     "name": "Force Motors",
+     "spk": "Force Motors",
+     "pct": 13.71,
+     "full": "Force Motors Ltd",
+     "prev": 20179.0,
+     "close": 22945.0
     },
     {
-     "name": "Angel One",
-     "spk": "Angel One",
-     "pct": 7.95,
-     "full": "Angel One Ltd",
-     "prev": 348.3,
-     "close": 376.0
+     "name": "Cupid",
+     "spk": "Cupid",
+     "pct": 12.94,
+     "full": "Cupid Ltd",
+     "prev": 389.5,
+     "close": 439.9
+    },
+    {
+     "name": "Urban Company",
+     "spk": "Urban Company",
+     "pct": 12.86,
+     "full": "Urban Company Limited",
+     "prev": 174.92,
+     "close": 197.42
+    },
+    {
+     "name": "CMPDI",
+     "spk": "CMPDI",
+     "pct": 12.65,
+     "full": "Central Mine Planning & Design Institute Ltd",
+     "prev": 183.84,
+     "close": 207.1
+    },
+    {
+     "name": "TD Power Systems",
+     "spk": "TD Power Systems",
+     "pct": 10.77,
+     "full": "TD Power Systems Ltd",
+     "prev": 617.65,
+     "close": 684.2
+    },
+    {
+     "name": "Techno Electric",
+     "spk": "Techno Electric",
+     "pct": 9.18,
+     "full": "Techno Electric & Engineering Company Ltd",
+     "prev": 894.6,
+     "close": 976.7
     }
    ]
   }
  ],
  "spoken": [
-  "Top gainers this week: Jupiter Wagons jumped 17.6% in just four trading days.",
-  "Large caps, Nifty 100: TCS, Torrent Pharmaceuticals and HCL Technologies led the gains.",
-  "Midcaps, Nifty Midcap 150: PB Fintech, MCX and Laurus Labs led the gains.",
-  "Smallcaps, Nifty Smallcap 250: Jupiter Wagons, BEML and ACE (Action Constr.) led the gains.",
-  "Meanwhile, the Nifty 50 moved just 0.8% this week.",
+  "Top gainers this week: HEG Advanced Materials jumped 23.8% in just five trading days.",
+  "Large caps, Nifty 100: Divis Laboratories, Bosch and Vedanta Aluminium Metal led the gains.",
+  "Midcaps, Nifty Midcap 150: Tata Investment, Apar Industries and Groww led the gains.",
+  "Smallcaps, Nifty Smallcap 250: HEG Advanced Materials, MTAR Technologies and IGI India led the gains.",
+  "Meanwhile, the Nifty 50 moved just 0.4% this week.",
   "Which one do you hold? Comment GAIN, and follow for next week's list."
  ],
  "context": {
   "rows": [
    [
     "Nifty 50",
-    -0.75
+    0.36
    ],
    [
     "Nifty 100",
-    -0.75
+    0.48
    ],
    [
     "Nifty Midcap 150",
-    -0.43
+    0.24
    ]
   ],
-  "line": "Nifty 50: just <b style='color:#1E8E4E'>−0.8%</b>.<br>These stocks did far more."
+  "line": "Nifty 50: just <b style='color:#1E8E4E'>+0.4%</b>.<br>These stocks did far more."
  },
  "cta_ttl": "Which one do you hold?",
  "cta_kw": "GAIN",
- "disc": "Week change: 20 Nov close → 27 Nov close · Data: INDmoney · Not a buy/sell call · Education only",
+ "disc": "Week change: 27 Nov close → 4 Dec close · Data: INDmoney · Not a buy/sell call · Education only",
  "follow_pill": "FOLLOW FOR NEXT WEEK",
  "period": {
   "kind": "week",
-  "end": "2026-11-27",
-  "start": "2026-11-23",
-  "prev_close": "2026-11-20",
-  "sessions": 4,
-  "prev_label": "20 Nov",
-  "end_label": "27 Nov",
-  "month_name": "November 2026",
-  "range_label": "23–27 NOV 2026"
+  "end": "2026-12-04",
+  "start": "2026-11-30",
+  "prev_close": "2026-11-27",
+  "sessions": 5,
+  "prev_label": "27 Nov",
+  "end_label": "4 Dec",
+  "month_name": "December 2026",
+  "range_label": "30 NOV – 4 DEC 2026"
  }
 }
