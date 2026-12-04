@@ -34,3 +34,13 @@ rules:
       Adjust it for your city and family. Pay yourself first on salary day.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: endowment-maths-sheet
+    enabled: true
+    keywords: ["POLICY"]
+    reels: [endowment-2026-12-04]   # 42-second endowment vs term + SIP reel, 4 Dec 2026
+    dm: |
+      Hi! 👋 Here's the endowment vs term + SIP maths sheet (all numbers + 5 questions to ask before any policy):
+      https://github.com/moneyincloud/reels/blob/main/guides/endowment-vs-term-sip.md
+      Already in a policy? Check the surrender value before you stop it.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"

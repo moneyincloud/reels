@@ -1291,6 +1291,21 @@
    "queue_id": "weekly-recap-2026-12-04",
    "youtube": "https://www.youtube.com/watch?v=MGN5UpCbeus",
    "files": "autopost/media/this-week-in-indian-market-weekly-recap-28-nov-4-dec-2026*"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "endowment",
+   "topic": "STOP buying endowment plans: ₹50k/yr for 20 yrs, endowment @5% (typical 4-6%) ₹17.4 L vs ₹1 Cr term (₹12,683/yr) + index SIP ₹37,317/yr @12% illustration ₹30.1 L (₹27.4 L after LTCG); hook ₹10 lakh gap",
+   "angle": "forbid-the-advice / maths",
+   "voice": "af_heart",
+   "length_s": 42.4,
+   "data": "CNBCTV18 via GoCredit 23 Jun 2026 (endowment IRR 4-6%); Dealplexus 30 Jun 2026 (LIC New Endowment ~4.1-4.3% IRR); Ditto updated 13 Oct 2026 (ICICI Pru iProtect Smart Plus ₹12,683/yr, ₹1 Cr to 60, male 30 NS); our calculation; Sec 10(10D) ₹5 L limit; LTCG 12.5% above ₹1.25 L",
+   "style": "PCJ paper collage (endowment.py, from diefolder/split40), no subtitles",
+   "comment_keyword": "POLICY",
+   "guide": "guides/endowment-vs-term-sip.md",
+   "status": "queued",
+   "scheduled": "2026-12-04 19:30 IST",
+   "queue_id": "endowment-2026-12-04"
   }
  ],
  "next_ideas": [
