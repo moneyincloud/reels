@@ -212,7 +212,7 @@ tl.fromTo("#stampB", {{opacity:0, scale:2.4}}, {{opacity:1, scale:1, duration:0.
 tl.to("#stampB", {{opacity:0, duration:0.25}}, TS.f4[0] - 0.25);
 // worst: crash zoom on the last card
 const lc = document.getElementById("cw14"); const ox = (parseFloat(lc.style.left)+156)+"px", oy = (parseFloat(lc.style.top)+78)+"px";
-cam.crashZoom("#cam2", TS.f14[0] + 1.2, {{to:1.15, hold:1.4, ox:ox, oy:oy}});
+cam.crashZoom("#cam2", TS.f14[0] + 1.2, {{to:1.07, hold:1.4, ox:"540px", oy:oy}});
 // twist: below-1-yr-high line on every card
 cam.dutch("#cam2", TS.twist[0], {{deg:-5, dur:0.5, hold:1.6}});
 tl.fromTo("#twist", {{opacity:0, y:20}}, {{opacity:1, y:0, duration:0.4, ease:EIN}}, TS.twist[0] + 1.9);
