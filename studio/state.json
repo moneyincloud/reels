@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1347,6 +1347,25 @@
     "top-losers-this-week-nifty-large-mid-smallcap-2026-12-04"
    ],
    "files": "autopost/media/top-{gainers,losers}-this-week-nifty-large-mid-smallcap-2026-12-04*"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "penny15_1205",
+   "tag": "penny-weekly",
+   "topic": "15 Penny Stocks of the Week 30 Nov–4 Dec 2026 (Nifty 500 under ₹50): 5 of 15 rose; top Ola Electric +6.46% (4 down days then +18.27% on Fri 4 Dec), worst Tata Teleservices −4.08% (last 2 weeks running); Suzlon in by 2 paise over Vedanta Power; all 15 below 1-yr high (Reliance Power −56.0%)",
+   "series": "15 Penny Stocks of the Week",
+   "angle": "result-first (one-day spike mystery)",
+   "style": "doodle HyperFrames (motion/penny15) + camera moves, no subtitles",
+   "voice": "af_heart",
+   "length_s": 76.9,
+   "hook": "You won't guess which penny stock jumped eighteen percent in one single day.",
+   "hook_score": 75.0,
+   "thumb_theme": "blue",
+   "data": "studio/weekmov CSVs (movers run 4 Dec, INDmoney 1week candles, 5 sessions); 52w high + mcap from get_indian_stocks_details (4 Dec close); OLAELEC/TTML spot-checked vs 1day candles",
+   "status": "queued",
+   "scheduled": "2026-12-05 11:00 IST IG reel + trial + story 12:00 + YT Short (own auto-poster); moved from 12:00 because salsplit posts at 12:30",
+   "queue_id": "penny15-weekly-2026-12-05",
+   "files": "autopost/media/15-penny-stocks-this-week-india-30-nov-4-dec-2026*"
   }
  ],
  "next_ideas": [
