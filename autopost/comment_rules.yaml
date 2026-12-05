@@ -44,3 +44,13 @@ rules:
       Already in a policy? Check the surrender value before you stop it.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: gold-jewellery-etf-sheet
+    enabled: true
+    keywords: ["GOLD"]
+    reels: [goldsisters-2026-12-05]   # 43-second two sisters jewellery vs gold ETF reel, 5 Dec 2026
+    dm: |
+      Hi! 👋 Here's the gold jewellery vs gold ETF sheet (the 10-year maths + 5 checks before you buy gold):
+      https://github.com/moneyincloud/reels/blob/main/guides/gold-jewellery-vs-etf.md
+      Buying for a wedding? Ask the making charge and buyback policy in writing.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"

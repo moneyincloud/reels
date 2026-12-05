@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1366,6 +1366,22 @@
    "scheduled": "2026-12-05 11:00 IST IG reel + trial + story 12:00 + YT Short (own auto-poster); moved from 12:00 because salsplit posts at 12:30",
    "queue_id": "penny15-weekly-2026-12-05",
    "files": "autopost/media/15-penny-stocks-this-week-india-30-nov-4-dec-2026*"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "goldsisters",
+   "topic": "Two sisters, ₹1 lakh of gold each in Dec 2016: 22K necklace (12% making + ~2% tax, ₹87,535 of gold) ≈ ₹3.85 L vs gold ETF (0.69%/yr) ≈ ₹4.11 L on 1 Dec 2026; gap ≈ ₹25,400",
+   "angle": "story (two sisters), number-first hook",
+   "style": "PCJ paper collage, no subtitles",
+   "voice": "am_michael",
+   "length_s": 42.9,
+   "hook": "Twenty five thousand rupees. Same gold, same year, but one sister lost it.",
+   "data": "24K Delhi ₹28,300/10g 31 Dec 2016 (PTI via Business Standard); ₹1,24,520 24K / ₹1,14,143 22K Delhi 1 Dec 2026 (Business Today); making 5-25% (ClearTax), 12% used; 2016 tax 1% excise + 1-2% VAT (IIFL); Gold BeES expense 0.69% (Value Research Oct 2026); GOLDBEES ₹102.56 4 Dec (INDmoney, context)",
+   "status": "queued",
+   "scheduled": "2026-12-05 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "goldsisters-2026-12-05",
+   "comment_keyword": "GOLD",
+   "files": "autopost/media/gold-jewellery-vs-gold-etf-two-sisters-25000-gap*; video on release media-2026-12"
   }
  ],
  "next_ideas": [
