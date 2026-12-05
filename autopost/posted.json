@@ -905,6 +905,14 @@
    "error": null,
    "api": "https://graph.facebook.com/v23.0",
    "at": "2026-12-04T21:46:58.682701+05:30"
+  },
+  "2026-12-05T07:46:30.250391+05:30": {
+   "ok": true,
+   "username": "moneyincloud",
+   "media_count": 164,
+   "error": null,
+   "api": "https://graph.facebook.com/v23.0",
+   "at": "2026-12-05T07:46:30.250391+05:30"
   }
  },
  "tax-gst-carousel-2026-11-13": {
@@ -2343,6 +2351,15 @@
   "youtube_thumb": {
    "ok": true,
    "at": "2026-12-04T18:38:13.973494+05:30"
+  },
+  "instagram": {
+   "media_id": "18093330476258967",
+   "permalink": "https://www.instagram.com/reel/DgjUTfSplZk/",
+   "at": "2026-12-05T09:01:03.342464+05:30"
+  },
+  "instagram_story": {
+   "media_id": "17895090495457335",
+   "at": "2026-12-05T09:01:22.151700+05:30"
   }
  },
  "top-losers-this-week-nifty-large-mid-smallcap-2026-12-04": {
@@ -2355,6 +2372,11 @@
   "youtube_thumb": {
    "ok": true,
    "at": "2026-12-04T18:38:17.990553+05:30"
+  },
+  "instagram": {
+   "media_id": "18128646161294551",
+   "permalink": "https://www.instagram.com/reel/DgjUc_FBJvm/",
+   "at": "2026-12-05T09:02:04.860548+05:30"
   }
  }
 }
