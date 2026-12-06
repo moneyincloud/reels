@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -1398,6 +1398,30 @@
    "queue_id": "docs12-2026-12-06",
    "comment_keyword": "DOCS",
    "files": "autopost/media/12-money-documents-every-family-must-keep-ready-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "divwk_1206",
+   "tag": "dividend-weekly",
+   "topic": "Dividend Week Ahead 7–11 Dec 2026: only Patanjali Foods (₹1.25 2nd interim, ex/record 11 Dec, 0.32% of ₹393) goes ex-dividend above ₹1,000 Cr (Steel City ₹130 Cr, Milkfood ₹299 Cr excluded; Anand Rathi/Upstox/Trendlyne 6 Dec) → fallback 'Dividend payers to know': INDmoney 12-month ₹/share ÷ 4 Dec close: Castrol India 6.06% (₹11.50), HCL Tech 4.17% (₹60), Hero MotoCorp 3.42% (₹185), GAIL 2.86% (₹5.50), Union Bank 2.39% (₹5), Hindustan Zinc 2.04% (₹11); PFC/Petronet skipped (inconsistent INDmoney rows), Vedanta skipped (TTM spans demerger); ex-date rule + tax/not-guaranteed catch",
+   "stocks": [
+    "Patanjali Foods",
+    "Castrol India",
+    "HCL Tech",
+    "Hero MotoCorp",
+    "GAIL",
+    "Union Bank of India",
+    "Hindustan Zinc"
+   ],
+   "angle": "result-first",
+   "hook": "Only one big stock goes ex-dividend this week. These six paid you over the last year.",
+   "hook_score": 82.3,
+   "style": "HyperFrames divi6ta template (motion/divwk_1206) + camera moves, no subtitles",
+   "voice": "am_michael",
+   "length_s": 62.5,
+   "thumb_theme": "green",
+   "queue_id": "dividend-week-ahead-2026-12-06",
+   "scheduled": "2026-12-06 18:00 IST IG reel + trial + story + YT Short"
   }
  ],
  "next_ideas": [
