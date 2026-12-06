@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -1382,6 +1382,22 @@
    "queue_id": "goldsisters-2026-12-05",
    "comment_keyword": "GOLD",
    "files": "autopost/media/gold-jewellery-vs-gold-etf-two-sisters-25000-gap*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "docs12",
+   "topic": "12 money documents every family must keep ready (₹1,000 PAN-Aadhaar late fee hook, sec 234H; inoperative PAN: refunds held, higher TDS/TCS)",
+   "angle": "screenshot checklist, number-first hook",
+   "style": "PCJ paper collage, no subtitles",
+   "voice": "af_heart",
+   "length_s": 32.1,
+   "hook": "One thousand rupees. That's the late fee for one unlinked PAN.",
+   "data": "Income Tax Dept (inoperative PAN consequences, 234H fee); Business Today 7 Jul 2026 (₹1,000 fee); Zerodha support (CMR contents); SEBI investor site (CAS); Lawyers Club India (Registration Act sec 18, will registration optional)",
+   "status": "queued",
+   "scheduled": "2026-12-06 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "docs12-2026-12-06",
+   "comment_keyword": "DOCS",
+   "files": "autopost/media/12-money-documents-every-family-must-keep-ready-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [
