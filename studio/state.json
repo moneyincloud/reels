@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -1464,6 +1464,25 @@
    "queue_id": "taxcal-2026-12-07",
    "comment_keyword": "CALENDAR",
    "files": "autopost/media/money-calendar-2027-every-tax-deadline-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "kt5",
+   "tag": "kings-treasury",
+   "episode": 5,
+   "topic": "King's Treasury Ep 5 'The Money Lender's Ring': credit card / borrowing interest; story 100 coins at 3%/month → ~143 (1 yr) → ~203 (2 yrs); real: SBI Card MITC finance charges up to 3.35% p.m. (40.2% p.a.) on unsecured cards (sbicard.com, read 7 Dec 2026); our maths ₹1 lakh unpaid 12 months at 3.35%/month ≈ ₹1.48 lakh before GST/fees",
+   "hook": "Never touch the money lender's ring. Three percent a month doubled Veeran's debt.",
+   "hook_score": 81.8,
+   "voice": "af_heart",
+   "length_s": 77.1,
+   "style": "PCJ paper collage finish on the seeds/kt3/kt4 storybook engine (collage cards, stamps, receipt, scroll counter, slam text, whip transitions, pcj2 sound bed), no subtitles",
+   "thumb_theme": "maroon",
+   "follow_overlay": true,
+   "next": "Ep 6: The Shrinking Coin",
+   "status": "queued",
+   "scheduled": "2026-12-07 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
+   "queue_id": "kt5-2026-12-07",
+   "files": "autopost/media/kings-treasury-ep5-money-lenders-ring-credit-card-interest-40-percent*"
   }
  ],
  "next_ideas": [
