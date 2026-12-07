@@ -64,3 +64,13 @@ rules:
       Start with #1: check your PAN-Aadhaar link status today.
       — @moneyincloud
     public_reply: "Sent you the checklist in DMs 📩"
+  - id: money-calendar-2027
+    enabled: true
+    keywords: ["CALENDAR"]
+    reels: [taxcal-2026-12-07]   # 41-second money calendar 2027 reel, 7 Dec 2026
+    dm: |
+      Hi! 👋 Here's the money calendar 2027 (every tax + savings deadline, with who it applies to):
+      https://github.com/moneyincloud/reels/blob/main/guides/money-calendar-2027.md
+      Next one is close: advance tax on 15 December. Put the dates in your phone today.
+      — @moneyincloud
+    public_reply: "Sent you the calendar in DMs 📩"

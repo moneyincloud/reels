@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -1448,6 +1448,22 @@
    "youtube": "https://youtube.com/shorts/9IvDKCOsxsY",
    "files": "autopost/media/ipos-this-week-incred-veritas-milestone-gears-price-band-7-dec-2026*",
    "carousel": "none (gold-today carousels already queued in Dec)"
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "taxcal",
+   "topic": "Money calendar 2027: every tax + savings deadline (₹5,000 late ITR fee hook, sec 428 Income-tax Act 2025; 15 Mar/15 Jun/15 Sep/15 Dec advance tax 100/15/45/75%; 31 Mar tax-saving + PPF ₹500/SSY ₹250/NPS ₹1,000 minimums; 31 Jul ITR-1/2, 31 Aug non-audit business; 31 Dec belated ITR TY 2026-27)",
+   "angle": "calendar checklist fills in, number-first hook",
+   "style": "PCJ paper collage, no subtitles",
+   "voice": "am_michael",
+   "length_s": 41.4,
+   "hook": "Five thousand rupees. That's the late fee if you miss your ITR date.",
+   "data": "Income Tax Dept e-filing FAQ on Income-tax Act 2025 (sec 263, 428); Taxmann advance tax under ITA 2025 (sec 403, 408); Business Today 17 Jun 2026 (ITR due dates, revised return fee); Angel One Mar 2026 (PPF/SSY/NPS minimums)",
+   "status": "queued",
+   "scheduled": "2026-12-07 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "taxcal-2026-12-07",
+   "comment_keyword": "CALENDAR",
+   "files": "autopost/media/money-calendar-2027-every-tax-deadline-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [

@@ -446,3 +446,19 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+
+- id: taxcal-2026-12-07
+  approved: true   # owner chat 30 Nov 2026 00:22 IST standing order: "create all the reels and schedule it till Dec end each day"; format update 1 Dec ("do it all")
+  publish_at: 2026-12-07 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: money-calendar-2027-every-tax-deadline.mp4
+  yt_video: money-calendar-2027-every-tax-deadline.mp4
+  cover: money-calendar-2027-every-tax-deadline-cover.jpg
+  story: money-calendar-2027-every-tax-deadline-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹5,000. That's the late fee if you miss your ITR date. Here's every money deadline for 2027 📅\n\n15 Mar: last advance tax instalment (100% of tax year 2026-27)\n31 Mar: tax-saving deadline + minimum deposits: PPF ₹500, SSY ₹250, NPS Tier I ₹1,000\n15 Jun: advance tax, 15% of the new year's tax\n31 Jul: file your ITR (ITR-1/2; business without audit: 31 Aug)\n15 Sep: advance tax, 45% paid by now\n15 Dec: advance tax, 75% paid by now\n31 Dec: last date for a late (belated) ITR for tax year 2026-27\n\nThe late fee is ₹1,000 if your total income is up to ₹5 lakh. Advance tax only applies if your tax after TDS is ₹10,000 or more. Next one is close: 15 December 2026.\n\n📤 Send this to the friend who files at midnight on 31 July.\n💬 Comment CALENDAR and I'll DM you the full list.\n\nSources: Income Tax Department e-filing FAQ, Income-tax Act 2025 (sec 263, 428); Taxmann, advance tax under the Income-tax Act 2025 (sec 403, 408); Business Today, 17 Jun 2026 (ITR due dates); Angel One, Mar 2026 (PPF/SSY/NPS minimums). Dates can be extended by CBDT notification.\nNot financial advice. Education only.\n\n#incometax #itrfiling #advancetax #personalfinanceindia #moneyincloud"
+  first_comment: "Which of these 7 dates have you missed before? Be honest 👇 (Comment CALENDAR for the full list)"
+  yt_title: "Money Calendar 2027: Every Tax Deadline in India #shorts"
+  yt_description: "Rs 5,000: the late fee if you miss your ITR due date (Rs 1,000 if total income is up to Rs 5 lakh), section 428 of the Income-tax Act 2025.\nThe 2027 dates: 15 Mar last advance tax instalment (100%), 31 Mar tax-saving deadline plus minimum deposits (PPF Rs 500, SSY Rs 250, NPS Tier I Rs 1,000), 15 Jun advance tax (15%), 31 Jul ITR due date for ITR-1/2 (business without audit: 31 Aug), 15 Sep advance tax (45%), 15 Dec advance tax (75%), 31 Dec last date for a belated ITR for tax year 2026-27.\nAdvance tax applies only if tax after TDS/TCS is Rs 10,000 or more. Dates can be extended by CBDT notification.\nFull list: https://github.com/moneyincloud/reels/blob/main/guides/money-calendar-2027.md\nSources: Income Tax Department e-filing FAQ; Taxmann; Business Today (17 Jun 2026); Angel One (Mar 2026).\nSend this to the friend who files at midnight on 31 July. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["money calendar 2027", "itr due date 2027", "advance tax due dates", "income tax act 2025", "ppf minimum deposit", "tax deadlines india", "moneyincloud"]
