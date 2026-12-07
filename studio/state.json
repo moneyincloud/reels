@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -1422,6 +1422,32 @@
    "thumb_theme": "green",
    "queue_id": "dividend-week-ahead-2026-12-06",
    "scheduled": "2026-12-06 18:00 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "ipo1207",
+   "tag": "ipo-upcoming",
+   "ipos": [
+    "InCred Holdings",
+    "Veritas Finance",
+    "Milestone Gears"
+   ],
+   "topic": "IPOs this week 8-11 Dec 2026 (3 largest mainboard with price bands): InCred Holdings (personal/student/MSME/secured business loans, 158 branches 19 states/UTs; ₹1,494.05 cr = ₹750 cr fresh + ₹744 cr OFS incl. KKR; band ₹123-130; lot 115; 9-11 Dec; lists 16 Dec; FY26 PAT ₹415.7 cr), Veritas Finance (MSME/home/used CV loans, 444 branches, 10 states + 1 UT; ₹1,183.57 cr = ₹900 cr fresh + ₹283.57 cr OFS; band ₹333-351; lot 42; 9-11 Dec; lists 16 Dec; AUM ₹9,134 cr Mar 2026), Milestone Gears (tractor transmission parts, 9 plants Punjab/Haryana/HP, exports to 10 countries; ₹975 cr = ₹800 cr fresh + ₹175 cr OFS; band ₹211-222; lot 67; 8-10 Dec; lists 15 Dec; tractors 74.2%/EV 14.0% of FY26 product sales; top-10 customers 92.43%; 37% of India's tractor bull gears by volume FY26 per 1Lattice). Skipped: Social Worth Technologies (Fibe) and Lalbaba Engineering (open 10 Dec, no price band on 6 Dec), Gujarat Victory Forging ₹281 cr, Mehta Hitech ₹153.5 cr.",
+   "angle": "numbered / guess-the-business (two lenders vs one gear maker)",
+   "hook": "Two IPOs this week lend money. You won't guess what the third one makes.",
+   "hook_score": 81.6,
+   "voice": "af_heart",
+   "length_s": 87.5,
+   "style": "PCJ paper collage (ipo1207.py from ipo1130/pcj2), India maps + drawn product icons, sales-mix bars, bull-gear reveal, no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "Chittorgarh IPO pages (6 Dec 2026), Outlook Money (6 Dec 2026), ipoguru (6 Dec 2026), Univest (6 Dec 2026), Free Press Journal (4 Dec 2026), Groww IPO page (RHP data, 6 Dec 2026), Multibagg RHP note (3 Dec 2026), YourStory (InCred FY26), Inc42 (KKR OFS)",
+   "status": "queued",
+   "scheduled": "2026-12-07 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "ipo-upcoming-2026-12-07",
+   "youtube": "https://youtube.com/shorts/9IvDKCOsxsY",
+   "files": "autopost/media/ipos-this-week-incred-veritas-milestone-gears-price-band-7-dec-2026*",
+   "carousel": "none (gold-today carousels already queued in Dec)"
   }
  ],
  "next_ideas": [
