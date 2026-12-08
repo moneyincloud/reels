@@ -74,3 +74,13 @@ rules:
       Next one is close: advance tax on 15 December. Put the dates in your phone today.
       — @moneyincloud
     public_reply: "Sent you the calendar in DMs 📩"
+  - id: retire-age-sheet
+    enabled: true
+    keywords: ["RETIRE"]
+    reels: [retireage-2026-12-08]   # 39-second retire at 30/40/50/60 reel, 8 Dec 2026
+    dm: |
+      Hi! 👋 Here's the retirement sheet (corpus at 30/40/50/60 + the formula to put in your own numbers):
+      https://github.com/moneyincloud/reels/blob/main/guides/retire-at-30-40-50-60.md
+      Plug in your own monthly spend. It's a rule of thumb, not a guarantee.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"

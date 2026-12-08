@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -1483,6 +1483,22 @@
    "scheduled": "2026-12-07 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
    "queue_id": "kt5-2026-12-07",
    "files": "autopost/media/kings-treasury-ep5-money-lenders-ring-credit-card-interest-40-percent*"
+  },
+  {
+   "date": "2026-12-08",
+   "slug": "retireage",
+   "topic": "How much you need to retire at 30/40/50/60: age 25 today, ₹50,000/month spend, 6% inflation, 30x yearly expenses (rule of thumb) → ₹2.41 cr / ₹4.31 cr / ₹7.73 cr / ₹13.83 cr; ₹50k/month becomes ₹3.84 lakh/month at 60; early retirees 33-40x",
+   "angle": "empty board fills in, number-first hook",
+   "style": "PCJ paper collage, no subtitles",
+   "voice": "am_michael",
+   "length_s": 39.3,
+   "hook": "Thirteen point eight crore rupees. That's what you need to retire at sixty, if you're twenty-five and spend fifty thousand a month today.",
+   "data": "freefincal, What does 25X or 30X refer to in retirement planning (30x threshold); Outlook Money 31 Jul 2026, The 25X rule: why it might fail you in India (CPI 6-7% avg two decades, 33-40x); our compound maths",
+   "status": "queued",
+   "scheduled": "2026-12-08 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "retireage-2026-12-08",
+   "comment_keyword": "RETIRE",
+   "files": "autopost/media/how-much-to-retire-at-30-40-50-60-india-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [

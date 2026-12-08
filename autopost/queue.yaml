@@ -498,3 +498,19 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+
+- id: retireage-2026-12-08
+  approved: true   # owner chat 30 Nov 2026 00:22 IST standing order: "create all the reels and schedule it till Dec end each day"; format update 1 Dec ("do it all")
+  publish_at: 2026-12-08 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: how-much-to-retire-at-30-40-50-60-india.mp4
+  yt_video: how-much-to-retire-at-30-40-50-60-india.mp4
+  cover: how-much-to-retire-at-30-40-50-60-india-cover.jpg
+  story: how-much-to-retire-at-30-40-50-60-india-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹13.8 crore. That's what you need to retire at 60 if you're 25 and spend ₹50,000 a month today 😳\n\nRetire at 30: ₹2.4 crore\nRetire at 40: ₹4.3 crore\nRetire at 50: ₹7.7 crore\nRetire at 60: ₹13.8 crore\n\nHow: rule of thumb = 30 × your yearly expenses in the year you stop working. Same lifestyle, prices up 6% a year, so ₹50,000 a month today becomes about ₹3.84 lakh a month at 60. Retiring early? Some planners use 33-40x because the money has to last longer.\n\n📤 Send this to the friend who thinks ₹1 crore is enough.\n💬 Comment RETIRE and I'll DM you the sheet with the formula for your own numbers.\n\nSources: freefincal (30x rule of thumb); Outlook Money, 31 Jul 2026 (India CPI ~6-7% over two decades, 33-40x for Indian retirees). Calculations ours. Rule of thumb + illustration, not guaranteed.\nNot financial advice. Education only.\n\n#retirementplanning #financialfreedom #fire #personalfinanceindia #moneyincloud"
+  first_comment: "At what age do YOU want to retire: 40, 50 or 60? 👇 (Comment RETIRE for the sheet)"
+  yt_title: "How Much Money to Retire at 30, 40, 50 or 60 in India? #shorts"
+  yt_description: "Rs 13.8 crore: what a 25-year-old spending Rs 50,000 a month today needs to retire at 60.\nRetire at 30: Rs 2.4 crore. At 40: Rs 4.3 crore. At 50: Rs 7.7 crore. At 60: Rs 13.8 crore.\nMethod: rule of thumb corpus = 30 x yearly expenses in the year you stop working; expenses grow 6% a year with the same lifestyle (Rs 50,000 a month today = about Rs 3.84 lakh a month at 60). Early retirees may need 33-40x.\nSheet with the formula: https://github.com/moneyincloud/reels/blob/main/guides/retire-at-30-40-50-60.md\nSources: freefincal (30x rule); Outlook Money, 31 Jul 2026 (India CPI 6-7% over two decades, 33-40x). Rule of thumb and illustration, not guaranteed.\nSend this to the friend who thinks 1 crore is enough. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["how much money to retire in india", "retirement corpus calculator", "retire at 40", "30x rule", "fire india", "retirement planning india", "moneyincloud"]
