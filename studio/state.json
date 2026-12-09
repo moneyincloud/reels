@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1542,6 +1542,15 @@
    "queue_id": "pf6-2026-12-09",
    "comment_keyword": "PF",
    "files": "autopost/media/six-things-nobody-told-you-about-your-pf-epf-india-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-09",
+   "slug": "tiger37",
+   "topic": "Vandalur tiger T-37 escape as panic-vs-plan money lesson (don't kill your SIP, emergency fund, check facts)",
+   "voice": "af_heart",
+   "length_s": 44.3,
+   "data": "Open magazine 9 Dec 2026 (T-37, day 5, Madras HC capture-alive order, unverified videos)",
+   "queue_id": "not queued yet"
   }
  ],
  "next_ideas": [
