@@ -548,3 +548,18 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+- id: pf6-2026-12-09
+  approved: true   # owner chat 30 Nov 2026 00:22 IST standing order: "create all the reels and schedule it till Dec end each day"; format update 1 Dec ("do it all")
+  publish_at: 2026-12-09 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: six-things-nobody-told-you-about-your-pf-epf-india.mp4
+  yt_video: six-things-nobody-told-you-about-your-pf-epf-india.mp4
+  cover: six-things-nobody-told-you-about-your-pf-epf-india-cover.jpg
+  story: six-things-nobody-told-you-about-your-pf-epf-india-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹7 lakh. That's the free life cover hiding in your PF, and nobody told you 😳\n\n6 things about your PF:\n1️⃣ Up to ₹7 lakh free life cover (EDLI). Employer pays, no premium. Minimum ₹2.5 lakh.\n2️⃣ 8.25% interest for FY 2025-26 (ratified June 2026).\n3️⃣ 8.33% of your employer's 12% goes to pension (EPS, wage-capped), not to your PF.\n4️⃣ EPS pension needs 10 years of service.\n5️⃣ Interest on your own contribution above ₹2.5 lakh a year is taxable.\n6️⃣ Withdraw before 5 years of service = taxable. 10% TDS on ₹50,000 or more.\n\nHow many did you know? 👇\n\n📤 Send this to the friend who just got their first payslip.\n💬 Comment PF and I'll DM you the checklist (with the 5-minute to-do list).\n\nSources: Business Today, 5 Jun 2026 (EDLI ₹2.5-7 lakh); The Tribune, 18 Jun 2026 (8.25% for FY26); ClearTax (tax on interest above ₹2.5 lakh); Business Today, 10 Jun 2026 (tax/TDS on withdrawal before 5 years); EPFO (EPS rules). Rules can change: check epfindia.gov.in.\nNot financial advice. Education only.\n\n#epf #pf #providentfund #epfo #personalfinanceindia #moneyincloud"
+  first_comment: "Be honest: how many of the 6 did you already know? 👇 (Comment PF for the checklist)"
+  yt_title: "6 Things Nobody Told You About Your PF (₹7 Lakh Free Cover!) #shorts"
+  yt_description: "Rs 7 lakh: the free life cover (EDLI) hiding in your PF.\n1. Up to Rs 7 lakh EDLI life cover, employer-funded, no premium, minimum Rs 2.5 lakh.\n2. 8.25% EPF interest for FY 2025-26 (ratified June 2026).\n3. 8.33% of the employer's 12% goes to the pension scheme (EPS, wage-capped), not your PF.\n4. EPS pension needs 10 years of service.\n5. Interest on your own contribution above Rs 2.5 lakh a year is taxable.\n6. Withdraw before 5 years of service and it is taxable; 10% TDS on Rs 50,000 or more.\nChecklist: https://github.com/moneyincloud/reels/blob/main/guides/pf-6-things-checklist.md\nSources: Business Today (5 Jun 2026, 10 Jun 2026); The Tribune (18 Jun 2026); ClearTax; EPFO. Rules can change, check epfindia.gov.in.\nSend this to the friend who just got their first payslip. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["epf", "pf rules", "edli 7 lakh", "epf interest rate 2025-26", "eps pension", "pf withdrawal tax", "provident fund india", "moneyincloud"]

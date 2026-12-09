@@ -84,3 +84,13 @@ rules:
       Plug in your own monthly spend. It's a rule of thumb, not a guarantee.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: pf-6-things-checklist
+    enabled: true
+    keywords: ["PF"]
+    reels: [pf6-2026-12-09]   # 43-second "6 things nobody told you about your PF" reel, 9 Dec 2026
+    dm: |
+      Hi! 👋 Here's the PF checklist (all 6 numbers + the 5-minute to-do list):
+      https://github.com/moneyincloud/reels/blob/main/guides/pf-6-things-checklist.md
+      Start with your e-nomination on the EPFO portal. Rules can change, so check epfindia.gov.in.
+      — @moneyincloud
+    public_reply: "Sent you the checklist in DMs 📩"

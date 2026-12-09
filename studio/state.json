@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -1526,6 +1526,22 @@
    "files": "autopost/media/ipo-listing-report-matangi-rubber-encube-tmc-travelstack-9-dec-2026*",
    "carousel": "none (gold-today carousels already queued in Dec)",
    "youtube": "https://youtube.com/shorts/giBBqxYr30s"
+  },
+  {
+   "date": "2026-12-09",
+   "slug": "pf6",
+   "topic": "6 things nobody told you about your PF: up to ₹7 lakh EDLI life cover (employer-funded, min ₹2.5 lakh); 8.25% EPF interest FY 2025-26 (ratified Jun 2026); 8.33% of employer's 12% goes to EPS (wage-capped); EPS pension needs 10 yrs service; interest on own contribution above ₹2.5 lakh/yr taxable; withdrawal before 5 yrs taxable, 10% TDS from ₹50,000. Skipped volatile partial-withdrawal % (board approved 25%→10% on 20 Nov 2026, pending notification) and EPS ₹1,250 cap (₹25,000 ceiling approved by Cabinet Sep 2026).",
+   "angle": "numbered checklist fills in (1/6 → 6/6), number-first hook",
+   "style": "PCJ paper collage, no subtitles",
+   "voice": "am_michael",
+   "length_s": 43.3,
+   "hook": "Up to seven lakh rupees. Free life cover, hiding in your PF. Nobody told you. That's one of six.",
+   "data": "Business Today 5 Jun 2026 (EDLI ₹2.5-7 lakh); The Tribune 18 Jun 2026 (8.25% FY26 ratified); ClearTax (₹2.5 lakh interest tax, from FY 2021-22); Business Today 10 Jun 2026 (withdrawal before 5 yrs, TDS 10% ≥ ₹50,000); EPFO EPS rules; Deccan Herald 20 Nov 2026 (pending 10% minimum balance, guide only)",
+   "status": "queued",
+   "scheduled": "2026-12-09 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "pf6-2026-12-09",
+   "comment_keyword": "PF",
+   "files": "autopost/media/six-things-nobody-told-you-about-your-pf-epf-india-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [
