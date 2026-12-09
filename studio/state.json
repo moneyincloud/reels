@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -1499,6 +1499,33 @@
    "queue_id": "retireage-2026-12-08",
    "comment_keyword": "RETIRE",
    "files": "autopost/media/how-much-to-retire-at-30-40-50-60-india-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-09",
+   "slug": "ipo1209",
+   "tag": "ipo-listing",
+   "ipos": [
+    "Matangi Rubber",
+    "Encube Ethicals",
+    "TMC Transformers (India)",
+    "Travelstack Tech"
+   ],
+   "topic": "IPO listing report: Matangi Rubber 218.26x (NII 527.15x, QIB 166.19x, retail 115.63x), issue ₹172 → NSE open ₹172 (0.0%; BSE ₹173) → day-1 close ₹180.60 (+5.0%, upper circuit) on 8 Dec (= latest close); closed, listing this week: Encube Ethicals 85.96x (QIB 237.95x, NII 66.15x, retail 8.31x; ₹657, ₹2,830 cr 100% OFS; Soframycin; USA 64.7% FY26 rev; lists 10 Dec), TMC Transformers 3.50x (retail 5.35x, NII 5.33x, QIB 1.98x; ₹611-642, ₹550 cr fresh; railways ≈88% of ₹1,064 cr order book; lists 11 Dec), Travelstack Tech 0.95x (QIB 1.42x, retail 0.77x, NII 0.12x; TravelPlus; ₹166-175, ₹662.65 cr; lists 11 Dec). Skipped: Foodlink (covered ipo1202), Swara Baby/Monomark (list today 9 Dec, after posting time; covered ipo1130), Integris Medtech (covered ipo1123). Only mainboard listing in window not yet covered as a listing: Matangi (8 Dec).",
+   "angle": "myth-busting (hot subscription vs flat open), result-first",
+   "hook": "You'd think two hundred eighteen times bids can't lose. You'd have made zero at the open.",
+   "hook_score": 81.6,
+   "voice": "af_heart",
+   "length_s": 85.0,
+   "style": "PCJ paper collage (ipo1209.py from ipo1202/pcj2): scoreboard, subscription bars, drawn tyre/cream tube/transformer/hotel icons, myth vs fact, cheat sheet, no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "Outlook Money 8 Dec 2026 (Matangi subscription, BSE open); NSE prices via INDmoney (8 Dec 2026); Chittorgarh final subscription (Encube 7 Dec 5:55 PM, TMC 8 Dec 5:53 PM); IPO Guru (Travelstack 8 Dec 5:30 PM; Encube/TMC business); Groww (Travelstack business, 30 Jun 2026)",
+   "status": "queued",
+   "scheduled": "2026-12-09 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "ipo-listing-2026-12-09",
+   "files": "autopost/media/ipo-listing-report-matangi-rubber-encube-tmc-travelstack-9-dec-2026*",
+   "carousel": "none (gold-today carousels already queued in Dec)",
+   "youtube": "https://youtube.com/shorts/giBBqxYr30s"
   }
  ],
  "next_ideas": [
