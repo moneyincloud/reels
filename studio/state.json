@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1552,6 +1552,23 @@
    "data": "Open magazine 9 Dec 2026 (T-37, day 5, Madras HC capture-alive order, unverified videos)",
    "queue_id": "tiger37-2026-12-09",
    "scheduled": "2026-12-09 15:55 IST all platforms"
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "crcard",
+   "topic": "Credit card minimum-due trap: ₹50,000 bill, minimum due only (3.75%/month + 18% GST, min due = interest + GST + 2% of balance) -> ₹83,009 paid in 3 yrs and still owe ₹24,161; ₹1.56 lakh over ~14 yrs. Min due on ₹50,000 = ₹3,213 (₹1,875 interest + ₹338 GST + ₹1,000 principal). Fix: pay total due.",
+   "angle": "maths story, number-first hook, bars + 14-year track, screenshot payoff card",
+   "hook": "Eighty-three thousand rupees. That's what a fifty thousand rupee credit card bill costs you in three years, if you only pay the minimum due.",
+   "style": "PCJ paper collage, no subtitles",
+   "voice": "am_michael",
+   "length_s": 43.2,
+   "thumb_theme": "purple",
+   "data": "Upstox 7 Dec 2026 (SBI Card/HDFC/BOBCARD 3.75%/month, 18% GST); Business Standard 17 Jun 2025 (SBI Card min due = interest+GST+fees+2%); RBI Master Direction credit/debit cards 2022 (interest-free period lost, late fee on unpaid only, no negative amortisation); simulation is an illustration",
+   "status": "queued",
+   "scheduled": "2026-12-10 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "crcard-2026-12-10",
+   "comment_keyword": "CARD",
+   "files": "autopost/media/credit-card-minimum-due-trap-50000-bill-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [

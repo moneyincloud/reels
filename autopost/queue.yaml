@@ -599,3 +599,19 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+
+- id: crcard-2026-12-10
+  approved: true   # owner chat 30 Nov 2026 00:22 IST standing order: "create all the reels and schedule it till Dec end each day"; format update 1 Dec ("do it all")
+  publish_at: 2026-12-10 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: credit-card-minimum-due-trap-50000-bill.mp4
+  yt_video: credit-card-minimum-due-trap-50000-bill.mp4
+  cover: credit-card-minimum-due-trap-50000-bill-cover.jpg
+  story: credit-card-minimum-due-trap-50000-bill-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹83,000 paid on a ₹50,000 credit card bill. And you still owe ₹24,161 😳\n\nThat's 3 years of paying only the minimum due:\n💳 Card interest: 3.75% a month = 45% a year, plus 18% GST on it.\n🧾 On ₹50,000, the minimum due is ₹3,213. Only ₹1,000 of it cuts your debt. The rest is interest + GST.\n📉 So only 2% of what you owe goes down each month.\n⏳ Keep going: ₹1.56 lakh over about 14 years.\n\n✅ Fix: pay the total due, not the minimum. Even ₹5,000 a month clears it in 14 months (₹67,499 total).\n\n📤 Send this to the friend who pays only the minimum.\n💬 Comment CARD and I'll DM you the payoff sheet.\n\nIllustration, not guaranteed: 3.75%/month + 18% GST, minimum due = interest + GST + 2% of balance (₹200 floor), no new spending, no late fees. Your bank's rate and formula may differ.\nSources: Upstox, 7 Dec 2026 (SBI Card, HDFC Bank, BOBCARD 3.75%/month); Business Standard, 17 Jun 2025 (SBI Card minimum due formula); RBI Master Direction on credit cards, 2022 (interest-free period lost if the total due isn't paid).\nNot financial advice. Education only.\n\n#creditcard #creditcarddebt #minimumdue #personalfinanceindia #moneyincloud"
+  first_comment: "Honest answer: have you ever paid only the minimum due? 👇 (Comment CARD for the payoff sheet)"
+  yt_title: "₹50,000 Credit Card Bill Becomes ₹83,000: The Minimum Due Trap #shorts"
+  yt_description: "Rs 83,000 paid on a Rs 50,000 credit card bill in 3 years, and you still owe Rs 24,161, if you only pay the minimum due.\nCard interest: 3.75% a month (45% a year) plus 18% GST.\nOn Rs 50,000 the minimum due is Rs 3,213: Rs 1,875 interest + Rs 338 GST + only Rs 1,000 off your debt.\nKeep paying only the minimum: Rs 1.56 lakh over about 14 years.\nFix: pay the total due, not the minimum. Rs 5,000 a month clears it in 14 months.\nPayoff sheet: https://github.com/moneyincloud/reels/blob/main/guides/credit-card-minimum-due-trap.md\nIllustration, not guaranteed: 3.75%/month + 18% GST, minimum due = interest + GST + 2% of balance (Rs 200 floor), no new spending, no late fees. Your bank's rate and formula may differ.\nSources: Upstox (7 Dec 2026); Business Standard (17 Jun 2025, SBI Card minimum due formula); RBI Master Direction on credit and debit cards (2022).\nSend this to the friend who pays only the minimum. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["credit card minimum due", "credit card interest", "credit card trap", "credit card debt india", "minimum amount due", "sbi credit card", "personal finance india", "moneyincloud"]
