@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1600,6 +1600,30 @@
    "queue_id": "whichaccount-2026-12-11",
    "comment_keyword": "GOAL",
    "files": "autopost/media/which-account-for-which-goal-2500-vs-6300-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "kaadu4",
+   "tag": "animal-friday",
+   "topic": "Kaadu Bank Ep 4: Aandhai Reads the Label - direct vs regular plan expense ratio (INDmoney Dec 2026, Parag Parikh Flexi Cap as example: Direct TER 0.69%, Regular 1.30%, gap 0.61% = ~Rs 6,100/yr per Rs 10 lakh; NAV Regular Rs 88.36 vs Direct Rs 96.55)",
+   "series": "Kaadu Bank",
+   "episode": 4,
+   "angle": "story",
+   "style": "paper Vox v2 light + camera moves, Kaadu Bank cast (vox/kaadu_cast.py), baskets/magnifier/seller's-cut pouch props",
+   "voice": "am_michael",
+   "length_s": 89.8,
+   "hook": "Nobody tells you your mutual fund has two prices. Aandhai the owl does.",
+   "hook_score": 81.6,
+   "thumb_theme": "navy",
+   "follow_overlay": true,
+   "callback": "Ep3: Mani hid six months of nuts with Ponni; now he wants to grow the rest",
+   "next": "Ep 5: Mani's Margin Call",
+   "data": "INDmoney MF details (Direct TER 0.69%, NAV 96.5525, AUM Rs 1,46,785 Cr) + indmoney.com Regular plan page (TER 1.30%, NAV 88.36 on 9 Dec 2026); gap maths ours",
+   "status": "queued",
+   "scheduled": "2026-12-11 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
+   "queue_id": "kaadu-bank-ep4-2026-12-11",
+   "youtube": "https://youtube.com/shorts/oaV3BosOcHs",
+   "files": "autopost/media/kaadu-bank-ep4-aandhai-reads-the-label-direct-vs-regular-mutual-fund-expense-ratio-animal-friday-11-dec-2026*"
   }
  ],
  "next_ideas": [
