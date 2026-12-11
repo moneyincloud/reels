@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1583,6 +1583,23 @@
    "scheduled": "2026-12-11 16:00 IST YouTube (own auto-poster, yt_long)",
    "youtube": "https://www.youtube.com/watch?v=QMUPh6e9U3s",
    "files": "autopost/media/this-week-in-indian-market-weekly-recap-5-11-dec-2026*"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "whichaccount",
+   "topic": "Which account for which goal: ₹1 lakh for a year earned ₹2,500 in SBI savings (2.50%) vs ₹6,300 in a liquid fund (category 1-yr avg 6.3%). Ladder: any day = savings + liquid fund; 1-3 yrs = bank FD (SBI 6.25-6.40%, DICGC ₹5 lakh); 3-5 yrs = hybrid fund; 5+ yrs = Nifty 50 index fund (10.61%/yr 10 yrs, -38% in 2020).",
+   "angle": "number-first hook, two bars, goal ladder chart fills row by row, screenshot payoff card",
+   "hook": "Two thousand five hundred, or six thousand three hundred rupees. That's what one lakh earned last year, in a savings account, or a liquid fund.",
+   "style": "PCJ paper collage, no subtitles",
+   "voice": "af_heart",
+   "length_s": 40.8,
+   "thumb_theme": "green",
+   "data": "Business Today 10 Sep 2026 (SBI savings 2.50%); INDmoney 9 Dec 2026 (liquid fund category 1-yr 6.3%); ratescan.in checked 10 Dec 2026 (SBI FD 6.25%/6.40%); Upstox 4 Dec 2026 (repo hike to 6%); bookofexams 18 Nov 2026 (DICGC ₹5 lakh); RupeeCase/NSE (Nifty 10.61% CAGR Aug16-Aug26, -38.44% Jan-Mar 2020); Upstox May 2026 + ClearTax (MF tax)",
+   "status": "queued",
+   "scheduled": "2026-12-11 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "whichaccount-2026-12-11",
+   "comment_keyword": "GOAL",
+   "files": "autopost/media/which-account-for-which-goal-2500-vs-6300-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [

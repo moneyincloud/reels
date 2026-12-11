@@ -674,3 +674,19 @@
 
     #StockMarketIndia #PersonalFinance #WeeklyRecap
   yt_tags: ["indian stock market", "weekly market recap", "stock market this week", "ipo listing", "matangi rubber ipo", "incred ipo", "veritas finance ipo", "milestone gears ipo", "top gainers this week", "penny stocks", "dividend stocks", "credit card minimum due", "epf", "personal finance india", "moneyincloud"]
+
+- id: whichaccount-2026-12-11
+  approved: true   # owner chat 30 Nov 2026 00:22 IST standing order: "create all the reels and schedule it till Dec end each day"; format update 1 Dec ("do it all")
+  publish_at: 2026-12-11 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: which-account-for-which-goal-2500-vs-6300.mp4
+  yt_video: which-account-for-which-goal-2500-vs-6300.mp4
+  cover: which-account-for-which-goal-2500-vs-6300-cover.jpg
+  story: which-account-for-which-goal-2500-vs-6300-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹2,500 vs ₹6,300. That's what ₹1 lakh earned in a year: savings account vs liquid fund 👀\n\nPick the account by WHEN you need the money:\n🟢 Any day (emergency fund): savings + liquid fund. Liquid fund money usually comes back the next working day.\n🔵 1-3 years: bank FD. SBI ~6.25-6.40%, insured up to ₹5 lakh per bank (DICGC).\n🟠 3-5 years: hybrid fund. Part stocks, part bonds, smaller swings.\n🔴 5+ years: Nifty 50 index fund. 10.6% a year over 10 years, but it fell 38% in early 2020.\n\n✅ Rule of thumb: the sooner you need it, the safer the account.\n\nTax: savings interest, FD interest and liquid/debt fund gains at your slab. Equity funds: 20% within 1 year, then 12.5% on gains above ₹1.25 lakh a year. Hybrid: depends on equity share.\n\n📤 Send this to the friend who keeps everything in a savings account.\n💬 Comment GOAL and I'll DM you the chart.\n\nPast returns, before tax. Illustration, not guaranteed. RBI raised the repo rate to 6% on 4 Dec, so rates may change.\nSources: Business Today, 10 Sep 2026 (SBI savings 2.50%); INDmoney, 9 Dec 2026 (liquid fund category 1-yr avg 6.3%); ratescan.in, 10 Dec 2026 (SBI FD rates); DICGC ₹5 lakh cover; RupeeCase from NSE data (Nifty 50 10-yr CAGR 10.61%, 38.44% fall Jan-Mar 2020); Upstox (repo hike, MF tax).\nNot financial advice. Education only.\n\n#personalfinanceindia #emergencyfund #fixeddeposit #indexfund #moneyincloud"
+  first_comment: "Be honest: where is your emergency fund sitting right now? 👇 (Comment GOAL for the chart)"
+  yt_title: "₹2,500 vs ₹6,300: Which Account for Which Goal? #shorts"
+  yt_description: "Rs 1 lakh for one year earned about Rs 2,500 in an SBI savings account (2.50%) vs about Rs 6,300 in a liquid fund (category average 6.3%, last 1 year).\nPick the account by when you need the money:\nAny day (emergency fund): savings + liquid fund.\n1-3 years: bank FD, SBI about 6.25-6.40%, DICGC insured up to Rs 5 lakh per bank.\n3-5 years: hybrid fund, part stocks, part bonds.\n5+ years: Nifty 50 index fund, 10.6% a year over 10 years, but it fell 38% in early 2020.\nRule of thumb: the sooner you need it, the safer the account.\nChart: https://github.com/moneyincloud/reels/blob/main/guides/which-account-for-which-goal.md\nPast returns, before tax. Illustration, not guaranteed.\nSources: Business Today (10 Sep 2026); INDmoney (9 Dec 2026); ratescan.in (10 Dec 2026); DICGC; RupeeCase from NSE data; Upstox.\nSend this to the friend who keeps everything in a savings account. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["which account for which goal", "liquid fund vs savings account", "emergency fund india", "fd vs liquid fund", "index fund", "hybrid fund", "personal finance india", "moneyincloud"]

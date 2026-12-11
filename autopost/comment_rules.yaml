@@ -104,3 +104,13 @@ rules:
       Pay the total due, not the minimum. Check your own card's rate and minimum-due formula in the MITC.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: which-account-goal-chart
+    enabled: true
+    keywords: ["GOAL"]
+    reels: [whichaccount-2026-12-11]   # 41-second which-account-for-which-goal reel, 11 Dec 2026
+    dm: |
+      Hi! 👋 Here's the "which account for which goal" chart (time horizon, account, return, tax, risk):
+      https://github.com/moneyincloud/reels/blob/main/guides/which-account-for-which-goal.md
+      The sooner you need the money, the safer the account. Rule of thumb, not advice.
+      — @moneyincloud
+    public_reply: "Sent you the chart in DMs 📩"
