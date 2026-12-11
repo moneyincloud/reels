@@ -1569,6 +1569,20 @@
    "queue_id": "crcard-2026-12-10",
    "comment_keyword": "CARD",
    "files": "autopost/media/credit-card-minimum-due-trap-50000-bill-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "weekly_2026-12-11",
+   "tag": "weekly-recap",
+   "topic": "YouTube weekly recap 5–11 Dec 2026: ipo1209, ipo1207, weekmov gainers + losers, penny15_1205, divwk_1206, crcard, pf6 (8:49, 8 parts)",
+   "voice": "af_heart",
+   "parts": 8,
+   "length_s": 529.4,
+   "size_mb": 95.2,
+   "queue_id": "weekly-recap-2026-12-11",
+   "scheduled": "2026-12-11 16:00 IST YouTube (own auto-poster, yt_long)",
+   "youtube": "https://www.youtube.com/watch?v=QMUPh6e9U3s",
+   "files": "autopost/media/this-week-in-indian-market-weekly-recap-5-11-dec-2026*"
   }
  ],
  "next_ideas": [
