@@ -636,3 +636,41 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+
+- id: weekly-recap-2026-12-11
+  approved: true   # standing order: Friday weekly recap task
+  publish_at: 2026-12-11 16:00
+  platforms: [youtube]
+  yt_long: true
+  video: this-week-in-indian-market-weekly-recap-5-11-dec-2026.mp4
+  cover: this-week-in-indian-market-weekly-recap-5-11-dec-2026-thumbnail.jpg
+  yt_title: "This Week in the Indian Market (5-11 Dec 2026): IPO Subscribed 218x, Flat at Open & more"
+  yt_description: |
+    Eight stories from this week's @moneyincloud Shorts in one video: an IPO subscribed 218 times that opened flat, three new IPOs (InCred, Veritas Finance, Milestone Gears), the week's top gainers and losers, 15 penny stocks, the dividend week ahead, the credit card minimum-due trap and 6 PF facts.
+    Every number comes from the source and date listed below and on screen in each part.
+
+    Chapters:
+    0:00 Intro
+    0:39 IPO subscribed 218 times: how it listed
+    2:04 IPOs this week: InCred, Veritas, Milestone
+    3:31 Top gainers: HEG Advanced +23.8%
+    4:16 Top losers: Karur Vysya Bank -11.8%
+    4:56 15 penny stocks: Ola Electric +18% in a day
+    6:13 Dividend week ahead: Patanjali Foods
+    7:15 Credit card minimum due trap
+    7:57 6 things nobody told you about PF
+    8:40 Wrap-up
+
+    Key numbers and sources:
+    - Matangi Rubber: subscribed 218.26x, issue Rs 172, NSE open Rs 172, day-1 close Rs 180.60 (+5.0%) on 8 Dec 2026. Sources: Outlook Money (8 Dec 2026), NSE prices via INDmoney (8 Dec 2026), Chittorgarh final subscription (7-8 Dec 2026).
+    - InCred Holdings Rs 1,494.05 Cr (band Rs 123-130), Veritas Finance Rs 1,183.57 Cr (band Rs 333-351), Milestone Gears Rs 975 Cr (band Rs 211-222). Sources: Chittorgarh IPO pages and Outlook Money (6 Dec 2026), RHP data via Groww (6 Dec 2026).
+    - Weekly movers 30 Nov-4 Dec 2026 (Nifty 100/Midcap 150/Smallcap 250): HEG Advanced Materials +23.8%, Karur Vysya Bank -11.75%, Nifty 50 +0.36%. Source: NSE prices via INDmoney weekly candles (27 Nov-4 Dec 2026 closes).
+    - Penny stocks (Nifty 500 under Rs 50), week 30 Nov-4 Dec 2026: Ola Electric +18.27% on 4 Dec, +6.46% for the week. Source: NSE prices via INDmoney (4 Dec 2026).
+    - Patanjali Foods Rs 1.25 interim dividend, ex/record date 11 Dec 2026 (Anand Rathi, Upstox, Trendlyne, 6 Dec 2026); 12-month yields from INDmoney dividends / 4 Dec 2026 close.
+    - Credit card: 3.75% a month + 18% GST (Upstox, 7 Dec 2026); minimum due rule (Business Standard, 17 Jun 2025); Rs 50,000 to Rs 83,009 in 3 years is an illustration.
+    - PF: EDLI cover up to Rs 7 lakh (Business Today, 5 Jun 2026); 8.25% EPF interest FY 2025-26 (The Tribune, 18 Jun 2026); tax on interest above Rs 2.5 lakh (ClearTax); TDS rule (Business Today, 10 Jun 2026).
+
+    Education only, not investment advice. Not a buy/sell call or a recommendation to apply for any IPO. Past prices do not predict future returns. I may hold some of the stocks named.
+
+    #StockMarketIndia #PersonalFinance #WeeklyRecap
+  yt_tags: ["indian stock market", "weekly market recap", "stock market this week", "ipo listing", "matangi rubber ipo", "incred ipo", "veritas finance ipo", "milestone gears ipo", "top gainers this week", "penny stocks", "dividend stocks", "credit card minimum due", "epf", "personal finance india", "moneyincloud"]
