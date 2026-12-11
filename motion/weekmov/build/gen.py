@@ -18,7 +18,7 @@ for i, line in enumerate(SPOKEN):
     words = line.split(); cur = []; gs = []
     for w in words:
         cur.append(w)
-        if len(cur) >= 4 or re.search(r'[.,?!:]$', w): gs.append(cur); cur = []
+        if len(cur) >= 4 or len(' '.join(cur)) >= 22 or re.search(r'[.,?!:]$', w): gs.append(cur); cur = []
     if cur: gs.append(cur)
     tot = sum(len(' '.join(g)) for g in gs); t0 = T['VO'][i]; d = T['DURS'][i]; acc = 0
     for g in gs:

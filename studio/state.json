@@ -1624,6 +1624,25 @@
    "queue_id": "kaadu-bank-ep4-2026-12-11",
    "youtube": "https://youtube.com/shorts/oaV3BosOcHs",
    "files": "autopost/media/kaadu-bank-ep4-aandhai-reads-the-label-direct-vs-regular-mutual-fund-expense-ratio-animal-friday-11-dec-2026*"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "weekmov-2026-12-11",
+   "tag": "movers-weekly",
+   "topic": "Top 10 weekly gainers/losers 7–11 Dec 2026 (Nifty 100/Midcap 150/Smallcap 250): top gainer Swiggy +22.48%, top loser PI Industries −16.62%; Nifty 50 +0.87%",
+   "voices": "gain=male(am_michael), loss=female(af_heart)",
+   "length_s": {
+    "gain": 41.3,
+    "loss": 40.3
+   },
+   "data": "INDmoney 1week candles (lookback 14d), 500/500 constituents, 5 sessions (4 Dec close → 11 Dec close); 6 extremes + Vedanta Aluminium Metal spot-checked vs 1day candles, all match; no move >40%; PI Industries and Patanjali Foods fell ~15% on Fri 11 Dec alone",
+   "status": "queued",
+   "scheduled": "2026-12-12 07:00 IST gainers, 09:00 IST losers (autopost queue, standing order 16 Nov 2026)",
+   "queue_id": [
+    "top-gainers-this-week-nifty-large-mid-smallcap-2026-12-11",
+    "top-losers-this-week-nifty-large-mid-smallcap-2026-12-11"
+   ],
+   "files": "autopost/media/top-{gainers,losers}-this-week-nifty-large-mid-smallcap-2026-12-11*"
   }
  ],
  "next_ideas": [
