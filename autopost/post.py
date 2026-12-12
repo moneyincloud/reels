@@ -20,6 +20,7 @@ an entry with `media_release: <tag>` reads `video` / `yt_video` from
 https://github.com/<repo>/releases/download/<tag>/<file>. Covers and story images stay in media/.
 Upload with: autopost/upload_media.sh <tag> <files...>
 """
+import re
 import argparse, datetime as dt, json, os, sys, time
 from zoneinfo import ZoneInfo
 
@@ -51,6 +52,49 @@ def save_state(st):
 REPO = os.environ.get("GITHUB_REPOSITORY", "moneyincloud/reels")
 
 
+# ---- Hashtags (owner, 12 Dec 2026: "use this hashtag in all the post") ----
+# Instagram caps posts and Reels at 5 hashtags since Dec 2025, and YouTube ignores ALL hashtags on a video
+# that has more than 15. So every Instagram post gets the best 5 of the owner's list for its topic, and every
+# YouTube description gets 15 of them.
+OWNER_TAGS = ["#stockmarket", "#sharemarket", "#investment", "#finance", "#stockmarketindia", "#indianstockmarket",
+              "#sharemarketindia", "#nifty", "#sensex", "#banknifty", "#nse", "#bse", "#intradaytrading", "#daytrading",
+              "#swingtrade", "#stockmarketnews", "#technicalanalysis", "#stockmarketeducation"]
+_TOPIC = [  # (words in the caption/id, tags to prefer), checked in order
+    (("intraday", "swing trad", "f&o", "options trading", "technical analysis", "breakout"), ["#intradaytrading", "#swingtrade", "#technicalanalysis"]),
+    (("bank nifty", "banknifty", "bank stock", "banks"), ["#banknifty"]),
+    (("gainers", "losers", "nifty", "sensex", "market today", "this week", "weekly"), ["#nifty", "#sensex", "#stockmarketnews"]),
+    (("ipo", "listing", "listed", "results", "dividend", "ballot", "nse", "shares of"), ["#stockmarketnews", "#nse"]),
+    (("sip", "salary", "loan", "emi", "tax", "insurance", "gold", "pf", "retire", "crore", "lakh", "budget", "fd"), ["#investment", "#finance", "#stockmarketeducation"]),
+]
+_HASH = re.compile(r"(?:^|\s)#[\w]+", re.UNICODE)
+
+
+def ig_tags(entry):
+    text = (entry.get("id", "") + " " + entry.get("ig_caption", "")).lower()
+    picks = ["#stockmarketindia", "#sharemarket"]
+    for words, tags in _TOPIC:
+        if any(w in text for w in words):
+            picks += [t for t in tags if t not in picks]
+    picks += ["#stockmarket", "#investment", "#stockmarketeducation", "#nifty"]
+    out = []
+    for t in picks:
+        if t not in out: out.append(t)
+    return out[:5]
+
+
+def with_tags(caption, tags):
+    """Remove any hashtags already in the caption, then add the chosen ones on the last line."""
+    body = _HASH.sub("", caption).rstrip()
+    return body + "\n\n" + " ".join(tags)
+
+
+def ig_caption(entry):
+    return with_tags(entry["ig_caption"].strip(), ig_tags(entry))
+
+
+def yt_tags_line():
+    return " ".join([t for t in OWNER_TAGS if t not in ("#daytrading", "#swingtrade", "#bse")][:15])
+
 def media_url(entry, name, base):
     """Public URL for a media file: a Release asset if the entry says so and it isn't in git, else the raw git URL."""
     if entry.get("media_release") and not os.path.exists(os.path.join(HERE, "media", name)):
@@ -81,7 +125,7 @@ def ig_post(entry, dry, trial=False):
     uid, tok, base = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"], os.environ["RAW_BASE"].rstrip("/")
     if entry.get("images"):
         return ig_carousel(entry, dry, GRAPH, base)
-    params = {"media_type": "REELS", "video_url": media_url(entry, entry['video'], base), "caption": entry["ig_caption"].strip(),
+    params = {"media_type": "REELS", "video_url": media_url(entry, entry['video'], base), "caption": ig_caption(entry),
               "share_to_feed": "true", "access_token": tok}
     if trial:  # Instagram trial reel: shown to non-followers only; graduate it yourself in the app (MANUAL)
         params.pop("share_to_feed"); params["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
@@ -145,7 +189,7 @@ def ig_carousel(entry, dry, GRAPH, base):
         if not r.ok: raise RuntimeError(f"carousel item failed: {r.text[:300]}")
         kids.append(r.json()["id"]); ig_wait(GRAPH, kids[-1], tok)
     r = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "CAROUSEL", "children": ",".join(kids),
-                      "caption": entry["ig_caption"].strip(), "access_token": tok}, timeout=60)
+                      "caption": ig_caption(entry), "access_token": tok}, timeout=60)
     if not r.ok: raise RuntimeError(f"carousel container failed: {r.text[:300]}")
     cid = r.json()["id"]; ig_wait(GRAPH, cid, tok)
     r = requests.post(f"{GRAPH}/{uid}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
@@ -180,7 +224,7 @@ def yt_post(entry, dry):
     if t > dt.datetime.now(IST) + dt.timedelta(minutes=15):  # let YouTube release it at the slot
         status = {"privacyStatus": "private", "publishAt": t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                   "selfDeclaredMadeForKids": False}
-    desc = entry.get("yt_description", "").strip()
+    desc = with_tags(entry.get("yt_description", "").strip(), yt_tags_line().split())
     if not entry.get("yt_long") and "Subscribe" not in desc:
         desc += "\n\n" + YT_FOOTER
     desc = desc.replace("<", "less than ").replace(">", "more than ")  # YouTube rejects angle brackets
