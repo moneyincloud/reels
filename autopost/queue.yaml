@@ -785,3 +785,19 @@
     Week change = 4 Dec close → 11 Dec close. Data: INDmoney.
     Not a buy/sell call. Education only. I may hold some of the stocks named.
   yt_tags: ["top losers this week", "stock market india", "nifty 100", "nifty midcap 150", "nifty smallcap 250", "weekly losers", "vedanta aluminium metal share", "pi industries share", "ptc industries share", "moneyincloud"]
+
+- id: carrule-2026-12-12
+  approved: true   # owner chat 30 Nov 2026 00:22 IST standing order: "create all the reels and schedule it till Dec end each day"; format update 1 Dec ("do it all")
+  publish_at: 2026-12-12 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: car-20-4-10-rule-salary-for-9-lakh-car-emi.mp4
+  yt_video: car-20-4-10-rule-salary-for-9-lakh-car-emi.mp4
+  cover: car-20-4-10-rule-salary-for-9-lakh-car-emi-cover.jpg
+  story: car-20-4-10-rule-salary-for-9-lakh-car-emi-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹1.79 lakh a month. That's the salary you need before a ₹9 lakh car on EMI, by the 20/4/10 rule 🚗\n\nThe 20/4/10 rule (rule of thumb):\n🟢 20% down payment, at least\n🔵 4-year loan, at most\n🔴 EMI + fuel + insurance under 10% of monthly income\n\nThe maths: Swift ZXI, Chennai on-road ₹8,98,083. 20% down = ₹1,79,617. Loan ₹7,18,466 at 9% for 4 years = EMI ₹17,879. EMI alone at 10% of income = ₹1.79 lakh a month.\n\nThe dealer's way: 10% down, 7 years. EMI just ₹13,004, but interest ₹2.84 lakh vs ₹1.40 lakh. Double.\n\nDon't earn that yet? Buy cheaper, or wait.\n\n📤 Send this to the friend who's about to book a car on EMI.\n💬 Comment CAR and I'll DM you the sheet (₹6-20 lakh cars).\n\nIllustration, not guaranteed. 9% used as an example rate; RBI raised the repo rate on 4 Dec, so loan rates may change.\nSources: Autocar India, updated 7 Dec 2026 (Swift ZXI on-road price, Chennai); Upstox, 4 Dec 2026 (car loan rates: SBI 8.55-9.50%, HDFC/ICICI from 8.40%).\nNot financial advice. Education only.\n\n#carloan #personalfinanceindia #emi #moneytips #moneyincloud"
+  first_comment: "Be honest: how many years is your car loan? 👇 (Comment CAR for the sheet)"
+  yt_title: "₹1.79 Lakh Salary for a ₹9 Lakh Car? The 20/4/10 Rule #shorts"
+  yt_description: "Rs 1.79 lakh a month: the take-home you need before a Rs 9 lakh car on EMI, by the 20/4/10 rule.\nThe 20/4/10 rule (rule of thumb): 20% down payment, a loan of 4 years at most, and EMI + fuel + insurance under 10% of monthly income.\nMaths: Swift ZXI, Chennai on-road Rs 8,98,083. 20% down = Rs 1,79,617. Loan Rs 7,18,466 at 9% for 4 years = EMI Rs 17,879. EMI alone at 10% of income = Rs 1.79 lakh a month.\nDealer's way: 10% down, 7 years: EMI Rs 13,004 but total interest Rs 2.84 lakh vs Rs 1.40 lakh. Double.\nDon't earn that yet? Buy cheaper, or wait.\nSheet: https://github.com/moneyincloud/reels/blob/main/guides/car-20-4-10-rule.md\nIllustration, not guaranteed. 9% used as an example rate.\nSources: Autocar India (updated 7 Dec 2026); Upstox (4 Dec 2026).\nSend this to the friend who is about to book a car on EMI. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["20/4/10 rule", "car loan", "car emi", "car loan india", "how much salary to buy a car", "car buying rule", "personal finance india", "moneyincloud"]

@@ -114,3 +114,13 @@ rules:
       The sooner you need the money, the safer the account. Rule of thumb, not advice.
       — @moneyincloud
     public_reply: "Sent you the chart in DMs 📩"
+  - id: car-20-4-10-sheet
+    enabled: true
+    keywords: ["CAR"]
+    reels: [carrule-2026-12-12]   # 44-second 20/4/10 car rule reel, 12 Dec 2026
+    dm: |
+      Hi! 👋 Here's the 20/4/10 car sheet (EMI and income needed for ₹6-20 lakh cars, dealer's loan vs 20/4/10):
+      https://github.com/moneyincloud/reels/blob/main/guides/car-20-4-10-rule.md
+      Rule of thumb, not advice. Compare 2-3 banks before you sign.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"
