@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1700,6 +1700,22 @@
    "thumb_theme": "green",
    "queue_id": "dividend-week-ahead-14-18-dec-2026",
    "scheduled": "2026-12-13 18:00 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-12-13",
+   "slug": "mb20",
+   "topic": "How to spot a multibagger: 6 checks (mcap <₹20k Cr, sales 15%+/yr 3y, ROCE 20%+, debt <0.4x equity, promoters 50%+, P/E <50); ~60 NSE small/mid caps screened, 20 passed; twist: Shilchar passes all six yet -38% from 52-wk high",
+   "angle": "numbered checklist + result-first",
+   "hook": "Sixty stocks. Six multibagger checks. Only twenty passed, and you're probably missing check three.",
+   "hook_score": 78.7,
+   "style": "PCJ paper collage, no subtitles",
+   "voice": "am_michael",
+   "length_s": 86.7,
+   "thumb_theme": "teal",
+   "data": "Screener.in company pages fetched 12-13 Dec 2026; INDmoney weekly candles (Shilchar ₹3,336.6 on 11 Dec vs high ₹5,399)",
+   "status": "delivered, not queued",
+   "suggested_slot": "2026-12-15 19:00 IST",
+   "files": "studio/out/mb20_*"
   }
  ],
  "next_ideas": [
