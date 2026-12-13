@@ -124,3 +124,13 @@ rules:
       Rule of thumb, not advice. Compare 2-3 banks before you sign.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: fd-debt-rbi-bond-sheet
+    enabled: true
+    keywords: ["BOND"]
+    reels: [fdvsdebt-2026-12-13]   # 42-second FD vs debt fund vs RBI bond after-tax reel, 13 Dec 2026
+    dm: |
+      Hi! 👋 Here's the FD vs debt fund vs RBI bond sheet (after-tax amounts at 0-30% slabs, lock-ins and catches):
+      https://github.com/moneyincloud/reels/blob/main/guides/fd-vs-debt-fund-vs-rbi-bond.md
+      Illustration, not advice. Rates change, so check before you invest.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"

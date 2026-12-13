@@ -1,5 +1,5 @@
 {
-  "last_voice": "female",
+  "last_voice": "male",
   "history": [
     {
       "date": "2026-10-23",
@@ -1660,6 +1660,23 @@
       "queue_id": "carrule-2026-12-12",
       "comment_keyword": "CAR",
       "files": "autopost/media/car-20-4-10-rule-salary-for-9-lakh-car-emi-*; video on release media-2026-12"
+    },
+    {
+      "date": "2026-12-13",
+      "slug": "fdvsdebt",
+      "topic": "FD vs debt fund vs RBI bond after 30% tax: ₹10 lakh for 7 years keeps ₹3.94 L in RBI FRSB (8.05%), ₹3.74 L in a debt fund (~6.3%), ₹3.46 L in SBI FD (6.05%)",
+      "angle": "comparison, number-first hook, paper docs, 7 yearly tax stamps, after-tax bars, the catch cards",
+      "hook": "Three lakh, ninety-four thousand rupees. That's what ten lakh earns in seven years in an RBI bond, after thirty percent tax.",
+      "style": "PCJ paper collage, no subtitles",
+      "voice": "am_michael",
+      "length_s": 41.6,
+      "thumb_theme": "navy",
+      "data": "ratescan.in SBI FD rates checked 12 Dec 2026 (5-10 yr 6.05% general; Billcut 7 Dec: no revision after 4 Dec repo hike); Business Standard 2 Jul 2026 (FRSB 8.05% Jul-Dec 2026 = NSC 7.7% + 0.35%); mymoneyway.in 12 Nov 2026 (FRSB rules); INDmoney corporate bond category, NAV 11 Dec 2026 (15 biggest funds, avg 5-yr 6.31%, 1-yr 3.63-6.02%); ClearTax (debt MF slab tax after 1 Apr 2023); maths ours, 30% slab, cess excluded",
+      "status": "queued",
+      "scheduled": "2026-12-13 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+      "queue_id": "fdvsdebt-2026-12-13",
+      "comment_keyword": "BOND",
+      "files": "autopost/media/fd-vs-debt-fund-vs-rbi-bond-after-tax-10-lakh-7-years-*; video on release media-2026-12"
     }
   ],
   "next_ideas": [
