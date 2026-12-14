@@ -882,3 +882,24 @@
     Sources: Chittorgarh IPO pages (RHP/DRHP data, 11-12 Dec 2026), Business Standard/PTI (13 Dec 2026), Outlook Money (13 Dec 2026), ipoji (11 Dec 2026), Anjali Labtech DRHP on SEBI, The Next Read (13 Dec 2026).
     Not a recommendation to apply for any IPO. Not a buy/sell call. Education only.
   yt_tags: ["upcoming ipo", "ipo this week", "carlsberg india ipo", "svatantra microfin ipo", "anjali labtech ipo", "fresh issue vs ofs", "ipo december 2026", "moneyincloud"]
+
+- id: gold-today-2026-12-14
+  approved: true   # standing order: owner chat 25 Nov 2026 – daily gold carousel
+  publish_at: 2026-12-14 08:00
+  platforms: [instagram]
+  images: [gold-today-2026-12-14-slide1.jpg, gold-today-2026-12-14-slide2.jpg, gold-today-2026-12-14-slide3.jpg, gold-today-2026-12-14-slide4.jpg, gold-today-2026-12-14-slide5.jpg, gold-today-2026-12-14-slide6.jpg]
+  ig_caption: |
+    Gold today (14 Dec): 22K ₹11,657/g · 8 g ₹93,256 (formula estimate, before GST)
+
+    How we got it (3 inputs):
+    1) Comex gold futures (front month, Dec): $3,720.6/oz, settle 11 Dec, -0.04% vs 10 Dec settle $3,722.2 (The Library metals desk)
+    2) USD/INR: ₹92.51, close 11 Dec (PTI via Daily Excelsior)
+    3) MCX Gold Feb futures: ₹1,27,825/10 g, close 11 Dec (INDmoney)
+
+    Formula: Comex $/oz × USD/INR ÷ 3.11035 × 1.15 (15% duty) = ₹1,27,260 per 10 g (24K). ÷ 10 × 0.916 = 22K per gram. With 3% GST, 8 g ≈ ₹96,053; shops add making charges.
+
+    Yesterday's check (11 Dec): formula ₹11,692/g vs MCX open ₹11,633/g, 0.5% apart.
+
+    Estimate, not a forecast. Not a buy/sell call. Education only.
+
+    #goldrate #goldpricetoday #mcx #comex #moneyincloud
