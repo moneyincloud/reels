@@ -134,3 +134,13 @@ rules:
       Illustration, not advice. Rates change, so check before you invest.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: inflation-prices-sheet
+    enabled: true
+    keywords: ["PRICES"]
+    reels: [inflation30-2026-12-14]   # 42-second inflation reel (₹1 crore in 2046 ≈ ₹28 lakh today), 14 Dec 2026
+    dm: |
+      Hi! 👋 Here's the inflation sheet (what ₹1 crore is worth in 5-30 years at 5-8% inflation, the "future rupees" multipliers, and 2006 vs 2026 prices):
+      https://github.com/moneyincloud/reels/blob/main/guides/inflation-what-1-crore-will-buy.md
+      Illustration, not advice. Inflation is never fixed.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"

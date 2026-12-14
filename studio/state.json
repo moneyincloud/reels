@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1744,6 +1744,24 @@
    "files": "autopost/media/ipos-this-week-svatantra-carlsberg-anjali-labtech-price-band-14-dec-2026*",
    "carousel": "none (gold-today carousels already queued in Dec)",
    "youtube": "https://youtube.com/shorts/LsuGdiiMh3E"
+  },
+  {
+   "date": "2026-12-14",
+   "slug": "inflation30",
+   "topic": "Inflation: ₹1 crore in 2046 buys what ₹28 lakh (₹27.7 L) buys today, if prices rise like 2006-07 to Oct 2026 (CPI-IW 3.61x, ~6.6%/yr); petrol Delhi ₹47.51 (6 Jun 2006) to ₹102.12 (11 Dec 2026), gold 10 g ₹9,240 (2006-07 avg) to ₹1,26,898 (MCX Feb fut 14 Dec 2026)",
+   "angle": "shock number + 2006 vs today price proof (guess-first delay)",
+   "hook": "Twenty-eight lakh. Nobody tells you this: that's all your one crore buys in 2046, if prices keep rising like the last twenty years.",
+   "hook_score": 78.7,
+   "style": "PCJ paper collage, no subtitles",
+   "voice": "am_michael",
+   "length_s": 41.5,
+   "thumb_theme": "teal",
+   "data": "RBI Handbook of Statistics Table 34 (CPI-IW 2006-07 = 125, 2001=100) and Table 35 (gold 2006-07 Mumbai avg ₹9,240.32), 31 Jul 2026; Labour Bureau CPI-IW Oct 2026 = 156.7 (2016=100) via staffnews.in press release PDF; linking factor 2.88 (Business Today 22 Oct 2020); PPAC Delhi petrol RSP table (₹47.51 from 6 Jun 2006); HDFC Sky 11 Dec 2026 (Delhi petrol ₹102.12); INDmoney MCX Gold Feb 2027 futures ₹1,26,898 at 11:49 IST 14 Dec 2026; milk and school fee skipped (no sourced 2006 figure)",
+   "status": "queued",
+   "scheduled": "2026-12-14 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "inflation30-2026-12-14",
+   "comment_keyword": "PRICES",
+   "files": "autopost/media/inflation-1-crore-in-2046-worth-28-lakh-prices-2006-vs-2026-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [

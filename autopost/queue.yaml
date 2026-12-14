@@ -903,3 +903,18 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+- id: inflation30-2026-12-14
+  approved: true   # owner chat 30 Nov 2026 00:22 IST standing order: "create all the reels and schedule it till Dec end each day"; format update 1 Dec ("do it all")
+  publish_at: 2026-12-14 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: inflation-1-crore-in-2046-worth-28-lakh-prices-2006-vs-2026.mp4
+  yt_video: inflation-1-crore-in-2046-worth-28-lakh-prices-2006-vs-2026.mp4
+  cover: inflation-1-crore-in-2046-worth-28-lakh-prices-2006-vs-2026-cover.jpg
+  story: inflation-1-crore-in-2046-worth-28-lakh-prices-2006-vs-2026-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹28 lakh. That's all ₹1 crore will buy in 2046, if prices keep rising like they did since 2006 📉\n\n2006 vs 2026:\n⛽ Petrol, 1 litre, Delhi: ₹47.51 → ₹102.12 (2.1x)\n🪙 Gold, 10 g: ₹9,240 → ₹1,26,898 (13.7x)\n🛒 Whole shopping basket (CPI for Industrial Workers): ₹100 → ₹361 (3.6x)\n\n3.6x in 20 years = about 6.6% a year, every year. Divide ₹1 crore by 3.6 and you get ₹27.7 lakh of today's shopping.\n\nThe lesson: plan every goal in future rupees. A ₹50,000-a-month life today needs roughly ₹1.6-1.8 lakh a month in 20 years (6-6.6% a year, rule of thumb).\n\n📤 Send this to the friend who thinks ₹1 crore is enough.\n💬 Comment PRICES and I'll DM you the sheet (₹1 crore in 5-30 years at 5-8% inflation).\n\n₹28 lakh is an illustration, not guaranteed. Past prices don't predict future ones.\nSources: CPI-IW 2006-07 = 125, RBI Handbook of Statistics (Jul 2026); CPI-IW Oct 2026 = 156.7 × 2.88 link factor, Labour Bureau; petrol: PPAC (6 Jun 2006), HDFC Sky (11 Dec 2026); gold: RBI Handbook 2006-07 Mumbai average, MCX Feb futures via INDmoney (14 Dec 2026).\nNot financial advice. Education only.\n\n#inflation #1crore #retirementplanning #personalfinanceindia #moneyincloud"
+  first_comment: "What did petrol or milk cost when you started your first job? 👇 (Comment PRICES for the sheet)"
+  yt_title: "Your ₹1 Crore Will Feel Like ₹28 Lakh: Prices 2006 vs 2026 #shorts"
+  yt_description: "Rs 28 lakh: what Rs 1 crore will buy in 2046, if prices rise as fast as they did from 2006 to 2026.\n2006 vs 2026: petrol in Delhi Rs 47.51 to Rs 102.12 (2.1x). Gold 10 g Rs 9,240 to Rs 1,26,898 (13.7x). The whole shopping basket (CPI for Industrial Workers) Rs 100 to Rs 361 (3.6x), about 6.6% a year.\nRs 1 crore divided by 3.61 = Rs 27.7 lakh in today's money. Plan every goal in future rupees.\nSheet: https://github.com/moneyincloud/reels/blob/main/guides/inflation-what-1-crore-will-buy.md\nIllustration, not guaranteed. Past prices don't predict future ones.\nSources: RBI Handbook of Statistics Tables 34-35 (Jul 2026); Labour Bureau CPI-IW Oct 2026 (156.7, link factor 2.88); PPAC Delhi petrol price (6 Jun 2006); HDFC Sky (11 Dec 2026); INDmoney MCX gold (14 Dec 2026).\nSend this to the friend who thinks Rs 1 crore is enough. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["inflation india", "1 crore in 20 years", "value of 1 crore in future", "inflation calculator india", "petrol price 2006 vs 2026", "gold price 2006", "retirement planning india", "personal finance india", "moneyincloud"]
