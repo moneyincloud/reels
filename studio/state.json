@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1718,6 +1718,31 @@
    "files": "autopost/media/how-to-spot-a-multibagger-6-checks-20-stocks*",
    "scheduled": "2026-12-13 21:40 IST IG reel + trial + story (60 min later) + YT Short",
    "queue_id": "mb20-2026-12-13"
+  },
+  {
+   "date": "2026-12-14",
+   "slug": "ipo1214",
+   "tag": "ipo-upcoming",
+   "ipos": [
+    "Svatantra Microfin",
+    "Carlsberg India",
+    "Anjali Labtech"
+   ],
+   "topic": "IPOs this week 16-18 Dec 2026 (3 largest mainboard): Svatantra Microfin (NBFC-MFI, microloans mostly to women; 44.2 lakh borrowers, 2,410 branches, 23 states/UTs, AUM ₹25,933 cr Sep 2026; top 5 states Bihar/UP/Maharashtra/Karnataka/WB 67.24%; ₹2,116.21 cr = ₹1,366.21 cr fresh + ₹750 cr OFS; band ₹104-110; lot 136; 16-18 Dec; lists 23 Dec), Carlsberg India (Tuborg/Carlsberg/1664 Blanc; 7 breweries; 17 states + 4 UTs; ~80,000 outlets; FY26 PAT ₹534.51 cr; 8.64 cr shares = 15%, 100% OFS by South Asian Breweries, company gets ₹0; ~₹3,700 cr reported; band not out as of 13 Dec; 17-21 Dec; lists 24 Dec), Anjali Labtech (Surat LGD + MPCVD machines + jewellery; 7 leased Surat plants; 23 countries FY26, exports 34.11%; 36% global MPCVD share by volume per Wazir report; ₹1,225 cr = ₹925 cr fresh + ₹300 cr OFS; band not out as of 13 Dec; 18-22 Dec; lists 28 Dec). Skipped: NDR InvIT (InvIT units), Sillverton ₹425 cr, APPL Containers ₹306.72 cr, Hotel Polo Towers, Ujin Pharma.",
+   "angle": "contrarian / myth-busting (company gets ₹0 from beer IPO), fresh vs OFS payoff",
+   "hook": "Nobody tells you this. This week's beer IPO pays Carlsberg India zero rupees.",
+   "hook_score": 83.0,
+   "voice": "af_heart",
+   "length_s": 88.0,
+   "style": "PCJ paper collage (ipo1214.py from ipo1207/pcj2): India maps (Svatantra states, Carlsberg breweries), world map (Anjali, Surat ripple), drawn beer/diamond/reactor icons, fresh-vs-OFS bars, cheat sheet, no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "Chittorgarh IPO pages (RHP/DRHP data, updated 11-12 Dec 2026); Business Standard/PTI 13 Dec 2026; Outlook Money 13 Dec 2026; ipoji 11 Dec 2026; Anjali Labtech DRHP abridged prospectus on SEBI (Sep 2026); The Next Read 13 Dec 2026 (Carlsberg RHP page refs); Indian Opinion 13 Dec 2026 (Carlsberg dates, ~₹3,700 cr reported); IPO Guru 12 Dec 2026",
+   "status": "queued",
+   "scheduled": "2026-12-14 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "ipo-upcoming-2026-12-14",
+   "files": "autopost/media/ipos-this-week-svatantra-carlsberg-anjali-labtech-price-band-14-dec-2026*",
+   "carousel": "none (gold-today carousels already queued in Dec)"
   }
  ],
  "next_ideas": [

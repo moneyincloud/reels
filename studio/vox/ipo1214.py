@@ -1,0 +1,768 @@
+"""IPOs this week 14-18 Dec 2026: Svatantra Microfin, Carlsberg India, Anjali Labtech (PCJ collage style, female VO)"""
+import os as _os; ROOT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))) + '/'
+import math, json, functools, random
+import numpy as np
+from PIL import Image, ImageDraw
+from lib import *
+from scenes import words_line, slam, stamp_c, bgs, typed, drop, warn_icon, receipt
+from fridge import follow_btn
+import saveshare as SS
+import suzlon as SZ
+import tea as TEA
+import defence as DF
+
+SH = ROOT + _os.environ.get('LDIR', 'ipo1214') + '/'
+SCRIPT = json.load(open(SH + 'script.json'))
+DURS = json.load(open(SH + 'vo/durs.json'))
+LEAD, TAIL = 0.15, 0.3
+STARTS, VO = [], []
+_t = 0.0
+for i, d in enumerate(DURS):
+    STARTS.append(_t); VO.append(_t + (0.1 if i == 0 else LEAD)); _t = VO[-1] + d + TAIL
+DUR = _t + 1.8
+B = STARTS[1:]
+NAVY = (30, 60, 120); BLUE = (40, 100, 200); GREY = (120, 112, 104); TEAL = (20, 140, 130); GOLD = (214, 160, 40); ORG = (230, 120, 30)
+SOFT = (252, 250, 244)
+label = TEA.label
+PUR = (110, 60, 150); PINK = (225, 90, 140)
+
+
+def at(i, phrase, off=0.0):
+    s = SCRIPT[i]; k = s.find(phrase)
+    assert k >= 0, phrase
+    return VO[i] + DURS[i] * (k / len(s)) + off
+
+
+def pp(t, t0, d=0.35, s=1.6): return eback(prog(t, t0, d), s)
+
+
+def src(c, t, txt, t0, y=1720, col=GREY):
+    if t > t0: place_text(c, txt, 'type', 24, col, 540, y, t, None, t0, 'fade', track=1)
+
+
+def bars(c, t, rows, base, maxh, vmax, x0=200, gap=230, w=150, unit='₹', suffix=' CR', neg_base=None):
+    d = ImageDraw.Draw(c)
+    for k, (lab, v, col, tk) in enumerate(rows):
+        if t < tk: continue
+        x = x0 + k * gap; q = eo(prog(t, tk, 0.8)); hg = int(abs(v) / vmax * maxh * q)
+        if v >= 0:
+            d.rounded_rectangle((x - w / 2, base - hg, x + w / 2, base), 12, fill=col, outline=INK, width=5)
+            place(c, text_img(f'{unit}{int(v * q):,}{suffix}', 'anton', 46, INK), x, base - hg - 34)
+        else:
+            d.rounded_rectangle((x - w / 2, base, x + w / 2, base + hg), 12, fill=col, outline=INK, width=5)
+            place(c, text_img(f'-{unit}{int(-v * q):,}{suffix}', 'anton', 46, RED), x, base + hg + 34)
+        place(c, text_img(lab, 'osw5', 34, GREY), x, base + (40 if v >= 0 else -30))
+    d.line((80, base, 1000, base), fill=INK, width=5)
+
+
+def clip(hp, head, top, sub):
+    w, h = 880, 360
+    im = torn_rect(w, h, (234, 228, 212), seed=7, jag=12)
+    d = ImageDraw.Draw(im)
+    mt = text_img(top, 'pf', 30, INK, 3); im.alpha_composite(mt, (w // 2 - mt.size[0] // 2, 14))
+    d.line((40, 66, w - 40, 66), fill=INK, width=3); d.line((40, 72, w - 40, 72), fill=INK, width=1)
+    st = text_img(sub, 'type', 22, (90, 85, 80), 2); im.alpha_composite(st, (w // 2 - st.size[0] // 2, 78))
+    fs = min(104, int(100 * 780 / max(1, text_w(head, 'pf', 100))))
+    hl = text_img(head, 'pf', fs, INK)
+    hx, hy = w // 2 - hl.size[0] // 2, 112 + (104 - fs) // 2
+    if hp > 0: highlight(im, hx + 14, hy + 46 * fs / 104, hx + hl.size[0] - 14, hy + hl.size[1] - 6, hp, seed=11, alpha=225)
+    im.alpha_composite(hl, (hx, hy))
+    r = random.Random(4)
+    for col in range(3):
+        x0 = 44 + col * 270
+        for k in range(4):
+            y = 272 + k * 18; ln = r.uniform(170, 240) if k < 3 else r.uniform(80, 150)
+            d.line((x0, y, x0 + ln, y), fill=(160, 152, 140), width=7)
+    return cutout(im, border=0, shadow=0.36, blur=10, off=(8, 14))
+
+
+def lot_tag(c, t, t0, key):
+    if t < t0: return
+    I = IPOS[key]; q = pp(t, t0, 0.4)
+    place(c, label('MIN. LOT: ' + I['lot'].replace(' sh', ' SHARES').upper(), INK), 540, 1100, q, -1.5)
+    place(c, label('LISTS ' + I['lists'] + ' (TENTATIVE)', I['col'] if key != 'SW' else PUR), 540, 1220, pp(t, t0 + 0.4), 1.5)
+
+# ---- regional map (India + Gulf) ----
+RL0, RL1, RA0, RA1 = 50.0, 98.0, 5.0, 37.5
+RW = 900; RH = int(RW * (RA1 - RA0) / (RL1 - RL0) * 1.08)
+
+
+def rproj(lon, lat):
+    return (lon - RL0) / (RL1 - RL0) * RW, (RA1 - lat) / (RA1 - RA0) * RH
+
+
+@functools.lru_cache(maxsize=4)
+def rmap(hi='India'):
+    d = json.load(open(ROOT + 'tvs/world.geojson'))
+    S_ = 2; im = Image.new('RGBA', (RW * S_, RH * S_), SOFT + (255,)); dr = ImageDraw.Draw(im)
+    for f in d['features']:
+        nm = f['properties']['NAME']; g = f['geometry']
+        polys = g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]
+        lit = nm in hi.split('|')
+        col = (255, 176, 90) if nm == 'India' else ((255, 214, 120) if lit else (222, 215, 200))
+        for poly in polys:
+            P = [tuple(v * S_ for v in rproj(x, y)) for x, y in poly[0]]
+            if len(P) < 3: continue
+            dr.polygon(P, fill=col); dr.line(P + [P[0]], fill=INK if (lit or nm == 'India') else (160, 150, 136), width=4 if (lit or nm == 'India') else 2)
+    im = im.resize((RW, RH), Image.LANCZOS)
+    return cutout(im, border=10, shadow=0.32)
+
+
+def map_scene(c, t, t0, pins, cy=1080, hi='India', arc=None):
+    """pins: [(label, lon, lat, colour, (dx,dy), t_pin)]"""
+    if t < t0: return
+    p = prog(t, t0, 0.45); oy = cy + (1 - eo(p)) * 500
+    place(c, rmap(hi), 540, oy, 0.92, -0.8, clamp(p * 3))
+    if p < 0.7: return
+    d = ImageDraw.Draw(c); s = 0.92
+    def xy(lon, lat):
+        x, y = rproj(lon, lat); return 540 + (x - RW / 2) * s, oy + (y - RH / 2) * s
+    if arc:
+        (a_lon, a_lat), (b_lon, b_lat), ta, col = arc
+        if t > ta:
+            pts = DF.arc_pts(xy(a_lon, a_lat), xy(b_lon, b_lat))
+            m = max(2, int(len(pts) * eio(prog(t, ta, 0.7)))); stroke(c, pts[:m], 6, col)
+    for nm, lon, lat, col, off, tk in pins:
+        if t < tk: continue
+        x, y = xy(lon, lat); pr = eback(prog(t, tk, 0.3)); rr = 15 * pr
+        pul = 1 + 0.2 * math.sin((t - tk) * 6)
+        d.ellipse((x - rr * pul, y - rr * pul, x + rr * pul, y + rr * pul), fill=col, outline=INK, width=4)
+        place(c, label(nm, col), x + off[0], y + off[1], 0.62 * pr, -2)
+
+# ---- product icons (drawn, no logos) ----
+@functools.lru_cache(None)
+def icon(kind, col=None):
+    S_ = 2; w = h = 200 * S_; im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    L = 6 * S_
+    if kind in ('diaper', 'adult'):
+        k = 1.0 if kind == 'diaper' else 1.15
+        body = [(40, 50), (160, 50), (150, 100), (125, 160), (75, 160), (50, 100)]
+        P = [(100 + (x - 100) * k * S_ / S_ * 1, 100 + (y - 100) * k) for x, y in body]
+        P = [(x * S_, y * S_) for x, y in P]
+        d.polygon(P, fill=(250, 250, 255), outline=INK); d.line(P + [P[0]], fill=INK, width=L)
+        tc = col or (120, 180, 240)
+        for sx in (-1, 1):
+            x0 = 100 + sx * 62 * k
+            d.rounded_rectangle(((min(x0, x0 + sx * 26)) * S_, 52 * S_, (max(x0, x0 + sx * 26)) * S_, 74 * S_), 6 * S_, fill=tc, outline=INK, width=4 * S_)
+        d.arc((70 * S_, 60 * S_, 130 * S_, 100 * S_), 20, 160, fill=tc, width=5 * S_)
+    elif kind == 'pad':
+        d.rounded_rectangle((70 * S_, 30 * S_, 130 * S_, 170 * S_), 30 * S_, fill=(255, 236, 244), outline=INK, width=L)
+        d.rounded_rectangle((40 * S_, 80 * S_, 160 * S_, 120 * S_), 14 * S_, fill=(255, 236, 244), outline=INK, width=L)
+        d.rounded_rectangle((76 * S_, 40 * S_, 124 * S_, 160 * S_), 24 * S_, fill=PINK)
+    elif kind == 'tyre':
+        d.ellipse((20 * S_, 20 * S_, 180 * S_, 180 * S_), fill=(40, 38, 36), outline=INK, width=L)
+        for a in range(0, 360, 20):
+            r0, r1 = 72, 80
+            x0, y0 = 100 + r0 * math.cos(math.radians(a)), 100 + r0 * math.sin(math.radians(a))
+            x1, y1 = 100 + r1 * math.cos(math.radians(a + 6)), 100 + r1 * math.sin(math.radians(a + 6))
+            d.line((x0 * S_, y0 * S_, x1 * S_, y1 * S_), fill=(110, 104, 98), width=4 * S_)
+        d.ellipse((62 * S_, 62 * S_, 138 * S_, 138 * S_), fill=(200, 196, 190), outline=INK, width=L)
+        d.ellipse((90 * S_, 90 * S_, 110 * S_, 110 * S_), fill=INK)
+    elif kind == 'tube':
+        d.ellipse((20 * S_, 20 * S_, 180 * S_, 180 * S_), fill=(180, 40, 40), outline=INK, width=L)
+        d.ellipse((52 * S_, 52 * S_, 148 * S_, 148 * S_), fill=(0, 0, 0, 0), outline=INK, width=L)
+        d.arc((30 * S_, 30 * S_, 170 * S_, 170 * S_), 200, 260, fill=(240, 120, 110), width=6 * S_)
+        d.rectangle((96 * S_, 150 * S_, 106 * S_, 186 * S_), fill=(150, 150, 150), outline=INK, width=3 * S_)
+    elif kind == 'flap':
+        d.arc((20 * S_, 20 * S_, 180 * S_, 180 * S_), 0, 360, fill=(230, 120, 30), width=30 * S_)
+        d.ellipse((20 * S_, 20 * S_, 180 * S_, 180 * S_), outline=INK, width=L)
+        d.ellipse((50 * S_, 50 * S_, 150 * S_, 150 * S_), outline=INK, width=L)
+    elif kind == 'gear':
+        cx = cy = 100
+        for a in range(0, 360, 45):
+            x, y = cx + 72 * math.cos(math.radians(a)), cy + 72 * math.sin(math.radians(a))
+            d.ellipse(((x - 18) * S_, (y - 18) * S_, (x + 18) * S_, (y + 18) * S_), fill=(140, 150, 160), outline=INK, width=4 * S_)
+        d.ellipse((36 * S_, 36 * S_, 164 * S_, 164 * S_), fill=(140, 150, 160), outline=INK, width=L)
+        d.ellipse((76 * S_, 76 * S_, 124 * S_, 124 * S_), fill=SOFT, outline=INK, width=L)
+    elif kind == 'wrench':
+        d.line((50 * S_, 150 * S_, 135 * S_, 65 * S_), fill=(150, 156, 165), width=26 * S_)
+        d.ellipse((110 * S_, 30 * S_, 175 * S_, 95 * S_), fill=(150, 156, 165), outline=INK, width=L)
+        d.polygon([(150 * S_, 30 * S_), (175 * S_, 55 * S_), (160 * S_, 62 * S_), (138 * S_, 42 * S_)], fill=SOFT)
+        d.ellipse((38 * S_, 138 * S_, 64 * S_, 164 * S_), fill=INK)
+    elif kind == 'beam':
+        P = [(30, 40), (170, 40), (170, 64), (112, 64), (112, 136), (170, 136), (170, 160), (30, 160), (30, 136), (88, 136), (88, 64), (30, 64)]
+        P = [(x * S_, y * S_) for x, y in P]
+        d.polygon(P, fill=(120, 130, 145)); d.line(P + [P[0]], fill=INK, width=L)
+    elif kind == 'factory':
+        d.polygon([(20 * S_, 170 * S_), (20 * S_, 90 * S_), (70 * S_, 120 * S_), (70 * S_, 90 * S_), (120 * S_, 120 * S_), (120 * S_, 60 * S_), (150 * S_, 60 * S_), (150 * S_, 30 * S_), (172 * S_, 30 * S_), (180 * S_, 170 * S_)],
+                  fill=(200, 190, 175), outline=INK, width=L)
+        for x in (40, 85, 135):
+            d.rectangle((x * S_, 135 * S_, (x + 20) * S_, 155 * S_), fill=YEL, outline=INK, width=3 * S_)
+    return im.resize((200, 200), Image.LANCZOS)
+
+
+def icon_row(c, t, items, y, size=0.9, gap=260):
+    """items: [(kind, caption, t_k)]"""
+    n = len(items); x0 = 540 - gap * (n - 1) / 2
+    for k, (kind, cap, tk) in enumerate(items):
+        if t < tk: continue
+        q = pp(t, tk, 0.35); bob = 6 * math.sin((t - tk) * 3 + k)
+        x = x0 + k * gap
+        place(c, SS._card(220, 270), x, y + 20, q, (-2, 1.5, -1)[k % 3])
+        place(c, icon(kind), x, y - 10 + bob, size * q, math.sin((t + k) * 1.3) * 3)
+        if q > 0.6: place(c, text_img(cap, 'osw5', 32, INK), x, y + 118)
+
+
+def fact_card(c, t, t0, key, rows, y=640, w=900):
+    """IPO receipt: rows [(left, right, colour, t_k)]"""
+    if t < t0: return
+    q = pp(t, t0, 0.4, 1.2)
+    h = 90 + 84 * len(rows)
+    place(c, SS._card(w, h), 540, y + h / 2, q, -0.6)
+    if q < 0.6: return
+    d = ImageDraw.Draw(c)
+    for k, (l, r, col, tk) in enumerate(rows):
+        if t < tk: continue
+        yy = y + 50 + 84 * k; a = clamp((t - tk) / 0.2)
+        c.alpha_composite(text_img(l, 'osw5', 40, GREY), (540 - w // 2 + 50, int(yy)))
+        rt = r(t) if callable(r) else r
+        v = text_img(rt, 'anton', 56, col); place(c, v, 540 + w // 2 - 50 - v.size[0] / 2, yy + 26, 0.8 + 0.2 * eback(a))
+        if k < len(rows) - 1: d.line((540 - w // 2 + 50, yy + 74, 540 + w // 2 - 50, yy + 74), fill=(220, 214, 200), width=2)
+
+
+def counter(t, t0, v1, dur=1.0, fmt='₹{:,.0f} CR'):
+    return lambda tt: fmt.format(v1 * eo(prog(tt, t0, dur)))
+
+def send_frame(c, t, t0, who, y):
+    if t < t0: return
+    p = eback(prog(t, t0, 0.4), 1.3)
+    place(c, SS._card(940, 230, YEL), 540, y, p, -1.5)
+    if p > 0.6:
+        place(c, text_img('SEND THIS TO', 'anton', 60, INK), 540, y - 50)
+        place(c, text_img(who, 'mark', 44, NAVY), 540, y + 35, 1, -1)
+    q = prog(t, t0 + 0.3, 1.1)
+    if 0 < q < 1:
+        x = 80 + 920 * eio(q); yy = y - 200 - 160 * math.sin(math.pi * q)
+        place(c, SS.plane_icon(110), x, yy, 1, 15 - 30 * q)
+
+
+
+def lot_tag(c, t, t0, key, y=1110):
+    if t < t0: return
+    I = IPOS[key]; q = pp(t, t0, 0.4)
+    place(c, label('MIN. LOT: ' + I['lot'].replace(' sh', ' SHARES').upper(), INK), 540, y, q, -1.5)
+    place(c, label('LISTS ' + I['lists'] + ' (TENTATIVE)', I['col']), 540, y + 120, pp(t, t0 + 0.4), 1.5)
+
+
+@functools.lru_cache(None)
+def icon2(kind):
+    S_ = 2; w = h = 200 * S_; im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    L = 6 * S_
+    def R(*v): return tuple(x * S_ for x in v)
+    if kind == 'wallet':
+        d.rounded_rectangle(R(25, 55, 175, 160), 16 * S_, fill=(150, 90, 50), outline=INK, width=L)
+        d.rounded_rectangle(R(40, 35, 160, 75), 8 * S_, fill=(120, 200, 140), outline=INK, width=4 * S_)
+        d.rounded_rectangle(R(120, 90, 182, 128), 10 * S_, fill=(190, 120, 70), outline=INK, width=L)
+        d.ellipse(R(138, 102, 152, 116), fill=YEL)
+    elif kind == 'cap':
+        d.polygon([R(100, 40), R(185, 80), R(100, 120), R(15, 80)], fill=(40, 40, 60), outline=INK)
+        d.line([R(100, 40), R(185, 80), R(100, 120), R(15, 80), R(100, 40)], fill=INK, width=L)
+        d.rounded_rectangle(R(55, 100, 145, 150), 10 * S_, fill=(40, 40, 60), outline=INK, width=L)
+        d.line([R(160, 88), R(160, 150)], fill=YEL, width=5 * S_); d.ellipse(R(150, 145, 170, 165), fill=YEL, outline=INK, width=3 * S_)
+    elif kind == 'shop':
+        d.rectangle(R(30, 80, 170, 175), fill=(240, 226, 200), outline=INK, width=L)
+        for k in range(5):
+            d.rectangle(R(20 + k * 32, 45, 52 + k * 32, 85), fill=RED if k % 2 == 0 else CREAM, outline=INK, width=4 * S_)
+        d.rectangle(R(80, 115, 120, 175), fill=(120, 80, 50), outline=INK, width=4 * S_)
+        d.rectangle(R(40, 100, 70, 130), fill=(170, 210, 240), outline=INK, width=3 * S_)
+        d.rectangle(R(130, 100, 160, 130), fill=(170, 210, 240), outline=INK, width=3 * S_)
+    elif kind == 'truck':
+        d.rectangle(R(15, 60, 125, 140), fill=(230, 160, 40), outline=INK, width=L)
+        d.polygon([R(125, 85), R(165, 85), R(185, 115), R(185, 140), R(125, 140)], fill=(70, 120, 200), outline=INK)
+        d.line([R(125, 85), R(165, 85), R(185, 115), R(185, 140), R(125, 140), R(125, 85)], fill=INK, width=L)
+        d.polygon([R(135, 93), R(160, 93), R(172, 112), R(135, 112)], fill=(200, 230, 250))
+        for x in (45, 150):
+            d.ellipse(R(x - 20, 125, x + 20, 165), fill=(40, 38, 36), outline=INK, width=4 * S_); d.ellipse(R(x - 7, 138, x + 7, 152), fill=(200, 196, 190))
+    elif kind == 'tractor':
+        d.ellipse(R(15, 85, 105, 175), fill=(40, 38, 36), outline=INK, width=L); d.ellipse(R(45, 115, 75, 145), fill=YEL, outline=INK, width=4 * S_)
+        d.ellipse(R(140, 130, 185, 175), fill=(40, 38, 36), outline=INK, width=L); d.ellipse(R(155, 145, 170, 160), fill=YEL)
+        d.rectangle(R(60, 75, 175, 135), fill=(40, 150, 70), outline=INK, width=L)
+        d.rectangle(R(65, 25, 115, 80), fill=(200, 230, 250), outline=INK, width=L)
+        d.rectangle(R(150, 40, 160, 75), fill=(80, 80, 80), outline=INK, width=3 * S_)
+    elif kind == 'bolt':
+        d.rounded_rectangle(R(50, 30, 150, 175), 14 * S_, fill=(80, 200, 120), outline=INK, width=L)
+        d.rectangle(R(80, 15, 120, 32), fill=INK)
+        d.polygon([R(108, 50), R(70, 110), R(98, 110), R(88, 160), R(130, 95), R(102, 95)], fill=YEL, outline=INK)
+    elif kind == 'digger':
+        d.rectangle(R(20, 120, 120, 160), fill=(60, 60, 60), outline=INK, width=L)
+        d.rectangle(R(30, 70, 100, 122), fill=(240, 180, 30), outline=INK, width=L)
+        d.line([R(95, 85), R(150, 40), R(180, 110)], fill=(240, 180, 30), width=14 * S_)
+        d.polygon([R(165, 105), R(195, 105), R(185, 140), R(160, 130)], fill=(120, 120, 120), outline=INK)
+    elif kind == 'bank':
+        d.polygon([R(100, 20), R(185, 65), R(15, 65)], fill=(220, 210, 190), outline=INK)
+        d.line([R(100, 20), R(185, 65), R(15, 65), R(100, 20)], fill=INK, width=L)
+        for x in (35, 75, 115, 155):
+            d.rectangle(R(x - 8, 72, x + 18, 150), fill=CREAM, outline=INK, width=4 * S_)
+        d.rectangle(R(15, 150, 185, 175), fill=(220, 210, 190), outline=INK, width=L)
+        ti = text_img('₹', 'anton', 60 * S_, GOLD); im.alpha_composite(ti, (100 * S_ - ti.size[0] // 2, 22 * S_))
+    return im.resize((200, 200), Image.LANCZOS)
+
+
+def ic(kind):
+    try: return icon2(kind)
+    except Exception: return icon(kind)
+
+
+def icon_row2(c, t, items, y, size=0.9, gap=260):
+    n = len(items); x0 = 540 - gap * (n - 1) / 2
+    for k, (kind, cap, tk) in enumerate(items):
+        if t < tk: continue
+        q = pp(t, tk, 0.35); bob = 6 * math.sin((t - tk) * 3 + k)
+        x = x0 + k * gap
+        place(c, SS._card(220, 270), x, y + 20, q, (-2, 1.5, -1)[k % 3])
+        place(c, icon2(kind) if kind != 'gear' else icon('gear'), x, y - 10 + bob, size * q, math.sin((t + k) * 1.3) * 3)
+        if q > 0.6: place(c, text_img(cap, 'osw5', 32, INK), x, y + 118)
+
+
+def gear_img(r_out=260, teeth=18, col=(150, 158, 168)):
+    S_ = 2; R0 = r_out * S_; sz = 2 * R0 + 20
+    im = Image.new('RGBA', (sz, sz), (0, 0, 0, 0)); d = ImageDraw.Draw(im); cx = cy = sz / 2
+    P = []
+    for k in range(teeth * 4):
+        a = 2 * math.pi * k / (teeth * 4); rr = R0 if (k % 4) in (1, 2) else R0 * 0.86
+        P.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    d.polygon(P, fill=col); d.line(P + [P[0]], fill=INK, width=8 * S_)
+    d.ellipse((cx - R0 * 0.62, cy - R0 * 0.62, cx + R0 * 0.62, cy + R0 * 0.62), outline=(110, 116, 124), width=6 * S_)
+    d.ellipse((cx - R0 * 0.22, cy - R0 * 0.22, cx + R0 * 0.22, cy + R0 * 0.22), fill=(60, 60, 64), outline=INK, width=6 * S_)
+    return im.resize((sz // S_, sz // S_), Image.LANCZOS)
+
+
+_GEAR = None
+
+
+def big_gear():
+    global _GEAR
+    if _GEAR is None: _GEAR = gear_img()
+    return _GEAR
+
+
+def split_bar(c, t, tf, to, fresh, ofs, y0=420, y1=600, lf='FRESH: COMPANY GETS IT', lo='OFS: SELLERS GET IT'):
+    d = ImageDraw.Draw(c); x0, x1 = 90, 990; split = x0 + (x1 - x0) * fresh / (fresh + ofs)
+    if t > tf:
+        q = eo(prog(t, tf, 0.7)); d.rounded_rectangle((x0, y0, x0 + (split - x0) * q, y1), 14, fill=GRN, outline=INK, width=5)
+        if q > 0.5:
+            place(c, text_img(f'₹{fresh:,} CR', 'anton', 72, CREAM), (x0 + split) / 2, (y0 + y1) / 2)
+            place(c, text_img(lf, 'osw5', 30, INK), (x0 + split) / 2, y1 + 40)
+    if t > to:
+        q = eo(prog(t, to, 0.7)); d.rounded_rectangle((split, y0, split + (x1 - split) * q, y1), 14, fill=RED, outline=INK, width=5)
+        if q > 0.5:
+            place(c, text_img(f'₹{ofs:,} CR', 'anton', 72, CREAM), (split + x1) / 2, (y0 + y1) / 2)
+            place(c, text_img(lo, 'osw5', 30, INK), (split + x1) / 2, y1 + 85)
+
+
+
+# ---------------- data ----------------
+# Sources: Chittorgarh IPO pages (updated 11-12 Dec 2026), Business Standard/PTI 13 Dec 2026, Outlook Money 13 Dec 2026,
+# ipoji 11 Dec 2026 (Svatantra states), Carlsberg India RHP via The Next Read 13 Dec 2026 + Chittorgarh,
+# Anjali Labtech DRHP/abridged prospectus on SEBI (Sep 2026), IPO Guru 12 Dec 2026, Indian Opinion 13 Dec 2026 (Carlsberg dates)
+IPOS = {
+    'SM': dict(name='SVATANTRA MICROFIN', size=2116, band='₹104–110', dates='16–18 DEC', lot='136 sh · ₹14,960', lists='23 DEC', col=PUR),
+    'CB': dict(name='CARLSBERG INDIA', size=None, band='NOT OUT YET', dates='17–21 DEC', lot='TBA', lists='24 DEC', col=GRN),
+    'AL': dict(name='ANJALI LABTECH', size=1225, band='NOT OUT YET', dates='18–22 DEC', lot='TBA', lists='28 DEC', col=BLUE),
+}
+AMBER = (240, 170, 40)
+
+
+@functools.lru_cache(None)
+def icon3(kind):
+    S_ = 2; w = h = 200 * S_; im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    L = 6 * S_
+    def R(*v): return tuple(x * S_ for x in v)
+    if kind == 'mug':
+        d.rounded_rectangle(R(40, 55, 135, 180), 14 * S_, fill=AMBER, outline=INK, width=L)
+        d.arc(R(110, 80, 175, 150), 270, 90, fill=INK, width=14 * S_)
+        d.arc(R(110, 80, 175, 150), 270, 90, fill=(250, 245, 230), width=6 * S_)
+        for x, y, r in ((50, 50, 22), (80, 40, 26), (115, 48, 22), (98, 60, 18)):
+            d.ellipse(R(x - r, y - r, x + r, y + r), fill=(255, 252, 240), outline=INK, width=4 * S_)
+        for x in (65, 95):
+            d.line([R(x, 95), R(x, 160)], fill=(255, 210, 110), width=6 * S_)
+    elif kind == 'bottle':
+        d.rounded_rectangle(R(80, 15, 120, 70), 8 * S_, fill=(40, 120, 60), outline=INK, width=L)
+        d.rounded_rectangle(R(55, 60, 145, 185), 22 * S_, fill=(40, 120, 60), outline=INK, width=L)
+        d.rounded_rectangle(R(65, 100, 135, 150), 6 * S_, fill=CREAM, outline=INK, width=4 * S_)
+        d.rectangle(R(76, 8, 124, 22), fill=GOLD, outline=INK, width=4 * S_)
+    elif kind == 'glass':
+        d.polygon([R(50, 30), R(150, 30), R(130, 175), R(70, 175)], fill=(250, 236, 180))
+        d.polygon([R(56, 70), R(144, 70), R(130, 175), R(70, 175)], fill=(250, 220, 120))
+        d.line([R(50, 30), R(150, 30), R(130, 175), R(70, 175), R(50, 30)], fill=INK, width=L)
+        d.ellipse(R(80, 110, 92, 122), fill=(255, 250, 230)); d.ellipse(R(105, 140, 115, 150), fill=(255, 250, 230))
+    elif kind == 'brewery':
+        d.rectangle(R(20, 90, 120, 180), fill=(200, 190, 175), outline=INK, width=L)
+        for x in (130, 160):
+            d.rounded_rectangle(R(x - 14, 50, x + 14, 180), 14 * S_, fill=(190, 196, 205), outline=INK, width=4 * S_)
+        d.rectangle(R(40, 40, 60, 92), fill=(150, 90, 60), outline=INK, width=4 * S_)
+        for x in (35, 75):
+            d.rectangle(R(x, 120, x + 25, 145), fill=YEL, outline=INK, width=3 * S_)
+    elif kind == 'women':
+        for k, (x, col) in enumerate(((60, PINK), (140, ORG), (100, PUR))):
+            y = 70 if k < 2 else 85
+            d.ellipse(R(x - 22, y - 40, x + 22, y + 4), fill=(200, 150, 110), outline=INK, width=4 * S_)
+            d.pieslice(R(x - 40, y + 10, x + 40, y + 110), 180, 360, fill=col, outline=INK, width=4 * S_)
+            d.rectangle(R(x - 40, y + 58, x + 40, y + 100), fill=col)
+            d.line([R(x - 40, y + 60), R(x - 40, y + 100)], fill=INK, width=4 * S_); d.line([R(x + 40, y + 60), R(x + 40, y + 100)], fill=INK, width=4 * S_)
+    elif kind == 'house':
+        d.polygon([R(100, 25), R(180, 95), R(20, 95)], fill=RED, outline=INK)
+        d.line([R(100, 25), R(180, 95), R(20, 95), R(100, 25)], fill=INK, width=L)
+        d.rectangle(R(40, 95, 160, 175), fill=CREAM, outline=INK, width=L)
+        d.rectangle(R(85, 120, 115, 175), fill=(120, 80, 50), outline=INK, width=4 * S_)
+        d.rectangle(R(130, 110, 152, 132), fill=(170, 210, 240), outline=INK, width=3 * S_)
+    elif kind == 'diamond':
+        P = [R(40, 70), R(70, 35), R(130, 35), R(160, 70), R(100, 170)]
+        d.polygon(P, fill=(190, 230, 250)); d.line(P + [P[0]], fill=INK, width=L)
+        d.line([R(40, 70), R(160, 70)], fill=INK, width=4 * S_)
+        for a, b in (((70, 35), (85, 70)), ((130, 35), (115, 70)), ((85, 70), (100, 170)), ((115, 70), (100, 170)), ((100, 35), (85, 70)), ((100, 35), (115, 70))):
+            d.line([R(*a), R(*b)], fill=(90, 150, 190), width=3 * S_)
+        d.polygon([R(72, 40), R(90, 40), R(80, 62)], fill=(255, 255, 255))
+    elif kind == 'reactor':
+        d.rounded_rectangle(R(30, 140, 170, 185), 8 * S_, fill=(120, 130, 145), outline=INK, width=L)
+        d.chord(R(50, 20, 150, 200), 180, 360, fill=(220, 235, 245), outline=INK, width=L)
+        d.rectangle(R(50, 108, 150, 142), fill=(220, 235, 245)); d.line([R(50, 110), R(50, 142)], fill=INK, width=L); d.line([R(150, 110), R(150, 142)], fill=INK, width=L)
+        d.ellipse(R(75, 80, 125, 125), fill=(200, 120, 255))
+        P = [R(88, 100), R(100, 88), R(112, 100), R(100, 120)]; d.polygon(P, fill=(190, 230, 250), outline=INK)
+        for x in (50, 100, 150): d.ellipse(R(x - 6, 155, x + 6, 167), fill=YEL)
+    elif kind == 'ring':
+        d.ellipse(R(35, 70, 165, 185), outline=GOLD, width=16 * S_)
+        d.ellipse(R(35, 70, 165, 185), outline=INK, width=3 * S_); d.ellipse(R(51, 86, 149, 169), outline=INK, width=3 * S_)
+        P = [R(70, 45), R(85, 25), R(115, 25), R(130, 45), R(100, 80)]
+        d.polygon(P, fill=(190, 230, 250)); d.line(P + [P[0]], fill=INK, width=4 * S_)
+    return im.resize((200, 200), Image.LANCZOS)
+
+
+def icon_row3(c, t, items, y, size=0.9, gap=300):
+    n = len(items); x0 = 540 - gap * (n - 1) / 2
+    for k, (kind, cap, tk) in enumerate(items):
+        if t < tk: continue
+        q = pp(t, tk, 0.35); bob = 6 * math.sin((t - tk) * 3 + k)
+        x = x0 + k * gap
+        place(c, SS._card(250, 280), x, y + 20, q, (-2, 1.5, -1)[k % 3])
+        place(c, icon3(kind), x, y - 10 + bob, size * q, math.sin((t + k) * 1.3) * 3)
+        if q > 0.6: place(c, text_img(cap, 'osw5', 32, INK), x, y + 122)
+
+
+# ---- world map (Anjali: 23 countries) ----
+WL0, WL1, WA0, WA1 = -170.0, 180.0, -56.0, 78.0
+WW = 960; WH = int(WW * (WA1 - WA0) / (WL1 - WL0))
+
+
+def wproj(lon, lat):
+    return (lon - WL0) / (WL1 - WL0) * WW, (WA1 - lat) / (WA1 - WA0) * WH
+
+
+@functools.lru_cache(maxsize=2)
+def wmap():
+    d = json.load(open(ROOT + 'tvs/world.geojson'))
+    S_ = 2; im = Image.new('RGBA', (WW * S_, WH * S_), (226, 236, 240, 255)); dr = ImageDraw.Draw(im)
+    for f in d['features']:
+        nm = f['properties']['NAME']; g = f['geometry']
+        polys = g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]
+        for poly in polys:
+            P = [tuple(v * S_ for v in wproj(x, y)) for x, y in poly[0]]
+            if len(P) < 3: continue
+            dr.polygon(P, fill=(255, 176, 90) if nm == 'India' else (222, 215, 200))
+            dr.line(P + [P[0]], fill=INK if nm == 'India' else (170, 160, 146), width=3 if nm == 'India' else 1)
+    im = im.resize((WW, WH), Image.LANCZOS)
+    return cutout(im, border=10, shadow=0.32)
+
+
+def world_scene(c, t, t0, cy=820):
+    if t < t0: return
+    p = prog(t, t0, 0.45); oy = cy + (1 - eo(p)) * 400
+    place(c, wmap(), 540, oy, 1.0, 0.6, clamp(p * 3))
+    if p < 0.7: return
+    x, y = wproj(72.83, 21.17); x += 540 - WW / 2; y += oy - WH / 2
+    d = ImageDraw.Draw(c)
+    for k in range(3):
+        ph = ((t - t0) * 0.8 + k / 3) % 1
+        rr = 20 + 260 * ph
+        d.ellipse((x - rr, y - rr, x + rr, y + rr), outline=BLUE + (int(255 * (1 - ph)),), width=5)
+    d.ellipse((x - 14, y - 14, x + 14, y + 14), fill=RED, outline=INK, width=4)
+    place(c, label('SURAT', RED), x - 30, y - 70, 0.7, -2)
+
+
+def oneliner(c, t, t0, txt, y, col=INK, size=50):
+    if t > t0: place_text(c, txt, 'mark', size, col, 540, y, t, None, t0, 'slide', rot=-2)
+
+
+def hbar(c, t, t0, y, lab, fresh, ofs, col):
+    """one IPO's fresh vs OFS bar (dark scene)"""
+    if t < t0: return
+    d = ImageDraw.Draw(c); x0, x1 = 90, 990; tot = fresh + ofs; q = eo(prog(t, t0, 0.8))
+    c.alpha_composite(text_img(lab, 'anton', 46, col), (x0, int(y - 70)))
+    split = x0 + (x1 - x0) * fresh / tot
+    if fresh > 0:
+        d.rounded_rectangle((x0, y, x0 + (split - x0) * q, y + 90), 12, fill=GRN, outline=CREAM, width=4)
+    d.rounded_rectangle((split, y, split + (x1 - split) * q, y + 90), 12, fill=RED, outline=CREAM, width=4)
+    if q > 0.6:
+        if fresh > 0: place(c, text_img(f'FRESH ₹{fresh:,} CR', 'anton', 40, CREAM), (x0 + split) / 2, y + 45)
+        place(c, text_img('OFS 100%' if fresh == 0 else f'OFS ₹{ofs:,} CR', 'anton', 40, CREAM), (split + x1) / 2, y + 45)
+
+
+# ---------------- scenes ----------------
+def s1(c, t):
+    i = 0
+    sc = 1.0 + 0.3 * math.exp(-t * 5)
+    place(c, text_img('₹0', 'anton', 300, RED), 540, 330, sc * (1 + 0.03 * math.sin(t * 7)), -3 + 2 * math.sin(t * 3))
+    if t > 1.0: place(c, text_img('TO THE COMPANY', 'anton', 64, INK), 540, 500, pp(t, 1.0))
+    place(c, icon3('mug'), 230, 1130 + 10 * math.sin(t * 3), 1.9, -8 + 4 * math.sin(t * 2))
+    dy, a = drop(t, 0.2, 380)
+    if a > 0: place(c, clip(eo(prog(t, 0.8, 0.5)), 'CARLSBERG INDIA', 'IPO THIS WEEK', 'BEER · BSE/NSE · OPENS 17 DEC'), 540, 790 + dy, 0.85, 3, a)
+    tz = at(i, 'zero rupees', -0.2)
+    if t > tz:
+        s_, a_ = slam(t, tz); place(c, stamp_c('COMPANY GETS ₹0', RED, 92, -6, 3), 640, 1200, s_, 0, a_)
+    tn = at(i, 'Nobody', 0.0)
+    place_text(c, 'nobody tells you this', 'mark', 52, NAVY, 540, 1460, t, 'nb', tn, 'slide', rot=-2)
+    src(c, t, 'Carlsberg India RHP: 100% offer for sale (via Chittorgarh, 12 Dec 2026)', 1.2, 1720)
+
+
+def s2(c, t):
+    i = 1; T0 = STARTS[i]; I = IPOS['SM']
+    tf = at(i, 'First', -0.2)
+    if t < tf:
+        place_text(c, '3 BIG IPOs', 'anton', 170, PUR, 540, 600, t, '3b', T0 + 0.05, 'pop')
+        place_text(c, 'open this week · 14–18 Dec', 'mark', 56, INK, 540, 780, t, '3w', T0 + 0.3, 'slide', rot=-2)
+        for k, nm in enumerate(('MICROLOANS', 'BEER', 'LAB DIAMONDS')):
+            place(c, label(nm, (PUR, GRN, BLUE)[k]), 540, 1000 + 130 * k, pp(t, T0 + 0.4 + 0.2 * k), (-2, 2, -1)[k])
+        return
+    place(c, label('1/3', PUR), 540, 200, pp(t, tf), -2)
+    dy, a = drop(t, tf + 0.05, 300)
+    if a > 0: place(c, clip(eo(prog(t, tf + 0.5, 0.5)), 'SVATANTRA MICROFIN', 'IPO THIS WEEK', 'MICROFINANCE · BSE/NSE'), 540, 400 + dy, 0.9, -2, a)
+    t1 = at(i, 'Twenty one', -0.3); tb = at(i, 'price band', -0.2); td = at(i, 'sixteenth', -0.3)
+    rows = [('ISSUE SIZE', counter(t, t1, 2116), PUR, t1), ('FRESH / OFS', '₹1,366 CR / ₹750 CR', INK, t1 + 0.8),
+            ('PRICE BAND', I['band'], INK, tb), ('OPEN', 'WED 16 – FRI 18 DEC', INK, td)]
+    fact_card(c, t, t1 - 0.1, 'sm', rows, y=620)
+    lot_tag(c, t, td + 0.6, 'SM', y=1150)
+    src(c, t, 'Chittorgarh (updated 12 Dec 2026) · Business Standard/PTI 13 Dec 2026', T0 + 1.0, 1720)
+
+
+def s3(c, t):
+    i = 2; T0 = STARTS[i]
+    place_text(c, 'WHAT IT DOES', 'anton', 96, INK, 540, 230, t, 'wd', T0 + 0.05, 'pop')
+    tb = at(i, 'forty four lakh', -0.3)
+    icon_row3(c, t, [('women', 'SMALL LOANS', T0 + 0.1), ('house', 'HOME LOANS*', T0 + 0.4)], 470, gap=320)
+    if t > tb:
+        v = 44 * eo(prog(t, tb, 0.9))
+        place(c, text_img(f'{v:.0f} LAKH BORROWERS', 'anton', 78, PUR), 540, 700, pp(t, tb))
+        place(c, text_img('mostly women · rural & small-town India', 'mark', 40, NAVY), 540, 780, pp(t, tb + 0.4), -1)
+    tm = at(i, 'two thousand four', -0.3)
+    pins = [('BIHAR', 85.5, 25.8, PUR, (60, -60), tm + 0.5), ('UTTAR PRADESH', 80.6, 27.0, PUR, (-150, -60), tm + 0.7),
+            ('WEST BENGAL', 87.9, 23.2, PUR, (40, 60), tm + 0.9), ('MAHARASHTRA', 75.5, 19.4, PUR, (-150, 0), tm + 1.1),
+            ('KARNATAKA', 75.9, 14.6, PUR, (-150, 10), tm + 1.3)]
+    map_scene(c, t, tm, pins, cy=1220)
+    if t > tm + 0.3: place(c, label('2,410 BRANCHES · 23 STATES/UTs', INK), 540, 1560, pp(t, tm + 0.3), 1)
+    if t > tm + 1.6: place(c, text_img('top 5 states = 67.24% of loans (Sep 2026)', 'type', 26, INK, 1), 540, 1640, pp(t, tm + 1.6))
+    src(c, t, 'Chittorgarh (RHP data) · ipoji 11 Dec 2026 · *via subsidiary', T0 + 1.0, 1720)
+
+
+def s4(c, t):
+    i = 3; T0 = STARTS[i]
+    place_text(c, 'BUT…', 'anton', 170, RED, 540, 300, t, 'bw', T0 + 0.05, 'pop')
+    tl = at(i, 'beer IPO', -0.3)
+    if t > tl:
+        place(c, icon3('mug'), 540, 680, 2.0 * pp(t, tl, 0.35), -6 + 3 * math.sin(t * 4))
+    tq = at(i, 'who gets the money', -0.2)
+    if t > tq:
+        sc, a = slam(t, tq); place(c, stamp_c('WHO GETS THE MONEY?', RED, 84, 4, 9), 540, 1010, sc, 0, a)
+        place(c, text_img('?', 'anton', 200, PUR), 880, 560, 1 + 0.08 * math.sin(t * 9), 12)
+    tn = at(i, 'gets nothing', -0.3)
+    if t > tn:
+        place_text(c, 'if the company gets nothing', 'mark', 56, NAVY, 540, 1170, t, 'gn', tn, 'slide', rot=-2)
+        SS.countdown_ring(c, t, tn + 0.2, 2, 540, 1420, 100)
+
+
+def s5(c, t):
+    i = 4; T0 = STARTS[i]
+    place(c, label('2/3', PUR), 540, 200, pp(t, T0 + 0.05), -2)
+    dy, a = drop(t, T0 + 0.1, 300)
+    if a > 0: place(c, clip(eo(prog(t, T0 + 0.6, 0.5)), 'CARLSBERG INDIA', 'IPO THIS WEEK', 'BREWER · BSE/NSE'), 540, 400 + dy, 0.9, 2, a)
+    tbr = at(i, 'seven breweries', -0.3); to = at(i, 'Opens', -0.3)
+    if t < tbr:
+        icon_row3(c, t, [('bottle', 'TUBORG', at(i, 'Tuborg', -0.2)), ('mug', 'CARLSBERG', at(i, 'Carlsberg and', -0.1)),
+                         ('glass', '1664 BLANC', at(i, '1664', -0.2))], 840, gap=300)
+        if t > at(i, 'Tuborg', 0.3): place(c, text_img('brand names only · no logos', 'type', 24, GREY, 1), 540, 1080)
+    elif t < to:
+        pins = [('SAMBHAJINAGAR', 75.3, 19.9, GRN, (-170, 10), tbr + 0.4), ('ALWAR', 76.6, 27.55, GRN, (-120, 20), tbr + 0.55),
+                ('DHARUHERA', 76.8, 28.2, GRN, (150, 30), tbr + 0.7), ('PAONTA SAHIB', 77.6, 30.44, GRN, (170, -30), tbr + 0.85),
+                ('KOLKATA', 88.36, 22.57, GRN, (0, 60), tbr + 1.0), ('HYDERABAD', 78.47, 17.38, GRN, (160, 0), tbr + 1.15),
+                ('MYSURU', 76.64, 12.3, GRN, (-140, 10), tbr + 1.3)]
+        map_scene(c, t, tbr, pins, cy=1080)
+        ts = at(i, 'seventeen states', -0.3)
+        if t > ts: place(c, label('7 BREWERIES · SOLD IN 17 STATES + 4 UTs', INK), 540, 1560, pp(t, ts), 1)
+    else:
+        rows = [('OPEN', 'THU 17 – MON 21 DEC', INK, to), ('ON SALE', '8.64 CR SHARES', GRN, to + 0.4),
+                ('FRESH ISSUE', '₹0 · 100% OFS', RED, to + 0.8), ('PRICE BAND', 'NOT OUT YET', RED, at(i, 'price band', -0.2))]
+        fact_card(c, t, to - 0.1, 'cb', rows, y=640)
+        if t > to + 1.4: place(c, label('LISTS 24 DEC (TENTATIVE)', GRN), 540, 1150, pp(t, to + 1.4), 1.5)
+        if t > to + 1.8: place(c, text_img('FY26 profit ₹534.51 Cr · ~80,000 licensed outlets', 'mark', 40, NAVY), 540, 1290, pp(t, to + 1.8), -1)
+    src(c, t, 'Carlsberg India RHP via Chittorgarh (12 Dec) + The Next Read (13 Dec 2026)', T0 + 1.0, 1720)
+
+
+def s6(c, t):
+    i = 5; T0 = STARTS[i]
+    place(c, label('3/3', PUR), 540, 200, pp(t, T0 + 0.05), -2)
+    dy, a = drop(t, T0 + 0.1, 300)
+    if a > 0: place(c, clip(eo(prog(t, T0 + 0.6, 0.5)), 'ANJALI LABTECH', 'IPO THIS WEEK', 'SURAT · BSE/NSE'), 540, 400 + dy, 0.9, -2, a)
+    t1 = at(i, 'Twelve', -0.3); td = at(i, 'eighteenth', -0.3); tl = at(i, 'lab grown', -0.3)
+    if t < tl:
+        rows = [('ISSUE SIZE', counter(t, t1, 1225), BLUE, t1), ('FRESH / OFS', '₹925 CR / ₹300 CR', INK, t1 + 0.7),
+                ('OPEN', 'FRI 18 – TUE 22 DEC', INK, td)]
+        fact_card(c, t, t1 - 0.1, 'al', rows, y=640)
+    else:
+        icon_row3(c, t, [('diamond', 'LAB DIAMONDS', tl), ('reactor', 'MACHINES', at(i, 'machines', -0.2)),
+                         ('ring', 'JEWELLERY', at(i, 'machines', 0.4))], 820, gap=320, size=0.85)
+        tm = at(i, 'machines', 0.9)
+        if t > tm:
+            sc_, a_ = slam(t, tm); place(c, stamp_c('7 PLANTS · ALL IN SURAT', BLUE, 72, -4, 17), 540, 1200, sc_, 0, a_)
+        if t > tm + 0.4:
+            place(c, text_img('FY26 sales: polished 39.8% · machines 31.8% · jewellery 18.0%', 'type', 26, INK, 1), 540, 1340, pp(t, tm + 0.4))
+    src(c, t, 'Anjali Labtech DRHP (SEBI) · IPO Guru 12 Dec 2026', T0 + 1.0, 1720)
+
+
+def s7(c, t):
+    i = 6; T0 = STARTS[i]
+    place_text(c, 'WHERE IT SELLS', 'anton', 96, INK, 540, 240, t, 'wi', T0 + 0.05, 'pop')
+    t36 = at(i, 'A report', -0.2)
+    if t < t36:
+        world_scene(c, t, T0 + 0.1, cy=700)
+        tc = at(i, 'twenty three', -0.3)
+        if t > tc:
+            sc_, a_ = slam(t, tc); place(c, stamp_c('SOLD IN 23 COUNTRIES', RED, 84, -4, 21), 540, 1130, sc_, 0, a_)
+            place_text(c, 'exports = 34.11% of FY26 revenue', 'mark', 48, NAVY, 540, 1280, t, 'ex', tc + 0.5, 'slide', rot=-2)
+        src(c, t, 'Anjali Labtech DRHP on SEBI, FY26 (no country-wise split disclosed)', T0 + 0.8, 1720)
+    else:
+        cx, cy, r = 540, 760, 280; d = ImageDraw.Draw(c)
+        place(c, label('MPCVD DIAMOND-GROWING MACHINES', BLUE), 540, 400, pp(t, t36), -2)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(222, 215, 200), outline=INK, width=6)
+        v = 36 * eo(prog(t, at(i, 'thirty six', -0.3), 1.0)) if t > at(i, 'thirty six', -0.3) else 0
+        if v > 0: d.pieslice((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * v / 100, fill=BLUE, outline=INK, width=6)
+        d.ellipse((cx - 140, cy - 140, cx + 140, cy + 140), fill=SOFT, outline=INK, width=6)
+        place(c, text_img(f'{v:.0f}%', 'anton', 100, BLUE), cx, cy - 16)
+        place(c, text_img('GLOBAL SHARE, BY VOLUME', 'osw5', 34, INK), cx, cy + r + 50)
+        place(c, text_img('estimate: Wazir report in its filing, Mar 2026', 'type', 24, INK, 1), 540, 1130, pp(t, t36 + 0.5))
+        tb = at(i, 'Price band', -0.2)
+        if t > tb:
+            sc_, a_ = slam(t, tb); place(c, stamp_c('PRICE BAND: NOT OUT YET', RED, 76, -5, 13), 540, 1260, sc_, 0, a_)
+            place_text(c, 'lot size too · check before 18 Dec', 'mark', 44, INK, 540, 1400, t, 'lb', tb + 0.4, 'slide', rot=-2)
+        src(c, t, 'Anjali Labtech DRHP on SEBI · Chittorgarh (updated 11 Dec 2026)', T0 + 0.8, 1720)
+
+
+def s8(c, t):
+    i = 7; T0 = STARTS[i]
+    if t > T0 + 0.1:
+        p = prog(t, T0 + 0.1, 0.3)
+        place(c, text_img('THE ANSWER', 'osw', 64, YEL, 2), 540, 220, 0.6 + 0.4 * eback(p), 0, clamp(p * 3))
+    t100 = at(i, 'a hundred percent', -0.3)
+    if t > t100:
+        sc_, a_ = slam(t, t100); place(c, text_img('100% OFS', 'anton', 170, CREAM), 540, 380, sc_, -2, a_)
+    tp = at(i, 'The parent', -0.3)
+    if t > tp:
+        place_text(c, 'promoter sells 15% · the seller gets the money', 'mark', 36, YEL, 540, 520, t, 'ps', tp, 'slide', rot=-2)
+        hbar(c, t, tp + 0.3, 700, 'CARLSBERG INDIA', 0, 1, GRN)
+    ts = at(i, 'Svatantra keeps', -0.3)
+    hbar(c, t, ts, 920, 'SVATANTRA MICROFIN', 1366, 750, (200, 160, 255))
+    hbar(c, t, ts + 0.6, 1140, 'ANJALI LABTECH', 925, 300, (140, 190, 255))
+    tk = at(i, 'Always check', -0.2)
+    if t > tk:
+        sc_, a_ = slam(t, tk); place(c, stamp_c('CHECK: FRESH vs OFS', YEL, 90, -4, 31), 540, 1400, sc_, 0, a_)
+        place(c, text_img('FRESH = company gets it · OFS = selling shareholders get it', 'type', 26, (200, 194, 182), 1), 540, 1530, pp(t, tk + 0.4))
+    typed(c, 'RHP / DRHP via Chittorgarh, 11-12 Dec 2026 · Not investment advice.', 'type', 24, (200, 194, 182), 1640, t, T0 + 1.5, T0 + 3.0)
+
+
+def s9(c, t):
+    i = 8; T0 = STARTS[i]
+    q = pp(t, T0, 0.45, 1.2)
+    place(c, SS._card(980, 960), 540, 650, q, -0.4)
+    if q > 0.6:
+        place(c, text_img('IPOs THIS WEEK · CHEAT SHEET', 'anton', 54, INK), 540, 240)
+        d = ImageDraw.Draw(c); d.line((80, 282, 1000, 282), fill=INK, width=4)
+        lines = {'SM': ('₹2,116 Cr (₹1,366 fresh) · band ₹104–110', 'open 16–18 Dec · lot 136 · lists 23 Dec', '44 lakh borrowers · 2,410 branches'),
+                 'CB': ('8.64 Cr shares · 100% OFS · band not out', 'open 17–21 Dec · lists 24 Dec (tent.)', 'Tuborg · 7 breweries · FY26 PAT ₹534.5 Cr'),
+                 'AL': ('₹1,225 Cr (₹925 fresh) · band not out', 'open 18–22 Dec · lists 28 Dec (tent.)', 'lab diamonds + machines · 23 countries')}
+        for k, key in enumerate(('SM', 'CB', 'AL')):
+            I = IPOS[key]; tk = T0 + 0.3 + 0.25 * k
+            if t < tk: continue
+            y = 300 + k * 268; a_, b_, n_ = lines[key]
+            c.alpha_composite(text_img(I['name'], 'anton', 50, I['col']), (90, y))
+            c.alpha_composite(text_img(a_, 'osw5', 38, INK), (90, y + 78))
+            c.alpha_composite(text_img(b_, 'osw5', 32, GREY), (90, y + 132))
+            c.alpha_composite(text_img(n_, 'mark', 38, RED), (90, y + 180))
+            if k < 2: d.line((90, y + 250, 990, y + 250), fill=(220, 214, 200), width=2)
+        SS.save_pulse(c, t, T0 + 1.2, 540, 1205, 'SAVE THIS')
+    send_frame(c, t, at(i, 'Send this', -0.2), 'the friend who applies to every IPO', y=1400)
+    tf = at(i, 'follow', -0.2)
+    if t > tf:
+        q2 = prog(t, tf, 0.35); place(c, follow_btn(), 540, 1590, 0.5 + 0.5 * eback(q2), 0, clamp(q2 * 3))
+    for k, ln in enumerate(['Sources: RHP/DRHP via Chittorgarh, SEBI; Business Standard, 11-13 Dec 2026',
+                            'Not a recommendation to apply for any IPO. Education only.']):
+        place_text(c, ln, 'type', 22, GREY, 540, 1690 + k * 34, t, None, T0 + 0.3, 'fade', track=1)
+
+
+SCENES = [s1, s2, s3, s4, s5, s6, s7, s8, s9]
+DARK_SCENES = {7}
+
+
+def slam_times():
+    return [0.02, at(0, 'zero rupees', -0.2), at(3, 'who gets the money', -0.2), at(5, 'machines', 0.9),
+            at(6, 'twenty three', -0.3), at(6, 'Price band', -0.2), at(7, 'a hundred percent', -0.3), at(7, 'Always check', -0.2)] + [STARTS[k] + 0.05 for k in range(1, 8)]
+
+
+
+def header(c, dark, t=0):
+    col = CREAM if dark else INK
+    c.alpha_composite(text_img('@moneyincloud', 'type', 30, col, 1), (52, 64))
+    b = text_img('IPO THIS WEEK · 14–18 DEC', 'type', 30, RED, 1); c.alpha_composite(b, (W - 52 - b.size[0], 64))
+    ImageDraw.Draw(c).line((60, 118, W - 60, 118), fill=col, width=2)
+    ImageDraw.Draw(c).line((60, 118, 60 + (W - 120) * clamp(t / DUR), 118), fill=RED if not dark else YEL, width=8)
+
+
+def scene_at(t):
+    k = 0
+    for i, s in enumerate(STARTS):
+        if t >= s: k = i
+    return k
+
+
+def _trans(c, t):
+    cols = [(PUR, YEL), (YEL, INK), (RED, YEL), (GRN, CREAM), (YEL, RED), (BLUE, INK), (RED, YEL), (PUR, YEL)]
+    for bi, b in enumerate(B):
+        d = 0.62
+        if abs(t - b) > d / 2 + 0.12: continue
+        for layer, delay in ((0, -0.07), (1, 0.0)):
+            p = (t - (b - d / 2) - delay) / d
+            if p <= 0 or p >= 1: continue
+            p = eio(p); SWd, skew = 2050, 320
+            xl = (W + 60) + p * (-(SWd + skew) - (W + 60) - 40)
+            r = random.Random(bi * 10 + layer + 999)
+            left = [(xl + r.uniform(-14, 14) - skew * (y / H), y) for y in range(0, H + 1, 40)]
+            right = [(xl + SWd + r.uniform(-14, 14) - skew * (y / H), y) for y in range(H, -1, -40)]
+            if layer == 0: left = [(x - 70, y) for x, y in left]; right = [(x + 70, y) for x, y in right]
+            poly_fill(c, left + right, cols[bi % len(cols)][layer], 255, S=1)
+
+
+def render(t):
+    LOOP = 0.6
+    if t > DUR - LOOP:
+        a = _render(t); b = _render(1.4, loop=True); q = eio((t - (DUR - LOOP)) / LOOP)
+        return (a * (1 - q) + b * q).astype(np.uint8)
+    return _render(t)
+
+
+def _render(t, loop=False):
+    pbg, dbg = bgs()
+    i = scene_at(t); dark = i in DARK_SCENES
+    c = (dbg if dark else pbg).copy()
+    st = STARTS[i]; en = STARTS[i + 1] if i + 1 < len(STARTS) else DUR
+    SCENES[i](c, t)
+    z = 1.0 + 0.04 * clamp((t - st) / (en - st))
+    sx = sy = 0
+    for ts in slam_times():
+        if 0 <= t - ts < 0.35:
+            k = math.exp(-(t - ts) * 14) * 9
+            sx += k * math.sin((t - ts) * 90); sy += k * math.cos((t - ts) * 77)
+    cw, ch = W / z, H / z
+    cx, cy = W / 2 + sx, H * 0.47 + sy
+    c = c.transform((W, H), Image.EXTENT, (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2), Image.BICUBIC)
+    header(c, dark, t if not loop else 0); _trans(c, t)
+    arr = np.asarray(c.convert('RGB')).astype(np.float32)
+    g = grain_frames()[int(t * FPS) % 6]
+    fl = 1 + 0.012 * math.sin(t * 37) * math.sin(t * 13)
+    return np.clip(arr * fl + g[..., None], 0, 255).astype(np.uint8)
