@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1762,6 +1762,25 @@
    "queue_id": "inflation30-2026-12-14",
    "comment_keyword": "PRICES",
    "files": "autopost/media/inflation-1-crore-in-2046-worth-28-lakh-prices-2006-vs-2026-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-14",
+   "slug": "kt6",
+   "tag": "kings-treasury",
+   "episode": 6,
+   "topic": "King's Treasury Ep 6 'The Shrinking Coin': inflation / idle money; story 100 coins, prices +6%/yr → double in ~12 yrs (1.06^12≈2.01) → 50 sacks; real: all-India CPI inflation 6.09% Oct 2026 vs Oct 2025, food (CFPI) 8.94% (MOSPI press release 12 Nov 2026, provisional, base 2024); our maths ₹1,000 food → ≈₹1,089",
+   "hook": "Never keep your gold idle. The King lost half of it without a thief.",
+   "hook_score": 93.8,
+   "voice": "af_heart",
+   "length_s": 83.3,
+   "style": "PCJ paper collage finish on the seeds/kt3-kt5 storybook engine (collage cards, stamps, receipt, scroll counter, slam text, whip transitions, pcj2 sound bed), no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "next": "Ep 7: One Basket Every Full Moon",
+   "status": "queued",
+   "scheduled": "2026-12-14 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
+   "queue_id": "kt6-2026-12-14",
+   "files": "autopost/media/kings-treasury-ep6-shrinking-coin-inflation-6-percent-idle-money*"
   }
  ],
  "next_ideas": [
