@@ -1753,6 +1753,14 @@
    "error": null,
    "api": "https://graph.facebook.com/v23.0",
    "at": "2026-12-14T15:48:24.535445+05:30"
+  },
+  "2026-12-14T17:48:33.799362+05:30": {
+   "ok": true,
+   "username": "moneyincloud",
+   "media_count": 201,
+   "error": null,
+   "api": "https://graph.facebook.com/v23.0",
+   "at": "2026-12-14T17:48:33.799362+05:30"
   }
  },
  "tax-gst-carousel-2026-11-13": {
@@ -3745,6 +3753,11 @@
   "youtube_thumb": {
    "ok": true,
    "at": "2026-12-14T14:11:41.907151+05:30"
+  },
+  "instagram": {
+   "media_id": "18112474610573002",
+   "permalink": "https://www.instagram.com/reel/Dg7dQyiqgVx/",
+   "at": "2026-12-14T18:01:21.290910+05:30"
   }
  }
 }
