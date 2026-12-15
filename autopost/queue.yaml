@@ -953,3 +953,19 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+
+- id: creditscore-2026-12-15
+  approved: true   # owner chat 30 Nov 2026 00:22 IST standing order: "create all the reels and schedule it till Dec end each day"; format update 1 Dec ("do it all")
+  publish_at: 2026-12-15 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: credit-score-cheat-sheet-cibil-750-13-lakh-home-loan-gap.mp4
+  yt_video: credit-score-cheat-sheet-cibil-750-13-lakh-home-loan-gap.mp4
+  cover: credit-score-cheat-sheet-cibil-750-13-lakh-home-loan-gap-cover.jpg
+  story: credit-score-cheat-sheet-cibil-750-13-lakh-home-loan-gap-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹13 lakh. That's the gap between one bank's cheapest and costliest home loan rate on ₹50 lakh, and your CIBIL score helps decide which one you get 💳\n\n🏠 Bank of Baroda floating home loan: 7.40% to 9.15%. On ₹50 lakh for 20 years: EMI ₹39,974 vs ₹45,470, total interest ₹45.9 lakh vs ₹59.1 lakh.\n\n📊 Credit score cheat sheet:\n• Range: 300 to 900\n• Good: above 750 (CIBIL). Each lender sets its own cut-off\n• NA / NH: no credit history yet, not a bad score\n• Updates: lenders report every 15 days or sooner\n• Defaults: records kept for 7 years\n• Free: 1 full CIBIL report every calendar year\n\n✅ Helps: paying on time, low card use, old accounts\n❌ Hurts: late payments, maxed cards, many loan applications at once\n\n📸 Screenshot this.\n📤 Send this to the friend who only pays the minimum due.\n💬 Comment SCORE and I'll DM you the sheet (EMI gap table + full checklist).\n\nThe ₹13 lakh is an illustration, not a quote. Your rate depends on lender, loan size, income and score.\nSources: Bank of Baroda retail loan rates (w.e.f. 5 Dec 2026); TransUnion CIBIL (score guide, free report); RBI fortnightly credit reporting rule (from 1 Jan 2025); Credit Information Companies Regulations, 2006.\nNot financial advice. Education only.\n\n#cibilscore #creditscore #homeloan #personalfinanceindia #moneyincloud"
+  first_comment: "What's your score band: below 700, 700-750, or 750+? No need to share the exact number 👇 (Comment SCORE for the sheet)"
+  yt_title: "Credit Score Cheat Sheet: The ₹13 Lakh Home Loan Gap #shorts"
+  yt_description: "Rs 13 lakh: the gap between one bank's cheapest and costliest home loan rate on Rs 50 lakh for 20 years, and your CIBIL score helps decide which one you get.\nBank of Baroda floating home loan 7.40% to 9.15% (w.e.f. 5 Dec 2026). EMI Rs 39,974 vs Rs 45,470; total interest Rs 45.9 lakh vs Rs 59.1 lakh.\nCheat sheet: score range 300 to 900; above 750 is good (CIBIL), each lender sets its own cut-off; NA/NH = no credit history yet; lenders report every 15 days or sooner (RBI, from 1 Jan 2025); defaults stay on record for 7 years; one free CIBIL report every calendar year.\nHelps: paying on time, low card use, old accounts. Hurts: late payments, maxed cards, many loan applications at once.\nSheet: https://github.com/moneyincloud/reels/blob/main/guides/credit-score-cheat-sheet.md\nIllustration, not a quote. Your rate depends on lender, loan size, income and score.\nSources: Bank of Baroda retail loan interest rates (5 Dec 2026); TransUnion CIBIL (cibil.com); RBI circular on fortnightly credit reporting (Aug 2024); Credit Information Companies Regulations, 2006.\nSend this to the friend who only pays the minimum due. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["cibil score", "credit score india", "how to improve cibil score", "cibil score range", "home loan interest rate", "credit score cheat sheet", "personal finance india", "moneyincloud"]

@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1781,6 +1781,23 @@
    "scheduled": "2026-12-14 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
    "queue_id": "kt6-2026-12-14",
    "files": "autopost/media/kings-treasury-ep6-shrinking-coin-inflation-6-percent-idle-money*"
+  },
+  {
+   "date": "2026-12-15",
+   "slug": "creditscore",
+   "topic": "Credit score cheat sheet: ₹13 lakh (₹13.2 L) extra interest at Bank of Baroda costliest vs cheapest floating home loan rate (9.15% vs 7.40%, ₹50 L, 20 yrs, EMI ₹45,470 vs ₹39,974; rate depends on loan size + CIBIL score); CIBIL 300-900, 750+ good, NA/NH = no history; helps/hurts; lenders report every 15 days (RBI from 1 Jan 2025); defaults kept 7 years; 1 free CIBIL report a year",
+   "angle": "number-first rate gap, screenshot cheat sheet",
+   "hook": "Thirteen lakh rupees. That's the gap between one bank's cheapest and costliest home loan rate on fifty lakh.",
+   "style": "PCJ paper collage (creditscore.py from inflation30), score bar, tick/cross rows, cheat sheet card, no subtitles",
+   "voice": "am_michael",
+   "length_s": 40.6,
+   "thumb_theme": "purple",
+   "data": "Bank of Baroda retail loan interest rates page (BRLLR-linked w.e.f. 05.12.2026: Baroda Home Loan floating 7.40%-9.15%); CIBIL report guide PDF (300-900, >750 good, NA/NH); cibil.com blog (factors, hard vs soft enquiry) and freecibilscore (1 free report per calendar year); cibil.com compensation framework (RBI/2023-24/72, ₹100/day after 30 days); RBI Aug 2024 fortnightly reporting circular (Business Standard); Credit Information Companies Regulations 2006, 7-year retention (CreditMantri)",
+   "status": "queued",
+   "scheduled": "2026-12-15 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "creditscore-2026-12-15",
+   "comment_keyword": "SCORE",
+   "files": "autopost/media/credit-score-cheat-sheet-cibil-750-13-lakh-home-loan-gap-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [

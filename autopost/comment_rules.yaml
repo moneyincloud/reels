@@ -144,3 +144,13 @@ rules:
       Illustration, not advice. Inflation is never fixed.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: credit-score-sheet
+    enabled: true
+    keywords: ["SCORE"]
+    reels: [creditscore-2026-12-15]   # 41-second credit score cheat sheet reel (₹13 lakh rate gap, CIBIL 300-900), 15 Dec 2026
+    dm: |
+      Hi! 👋 Here's the credit score cheat sheet (ranges, what helps and hurts, how long things stay, and the EMI gap table on a ₹50 lakh home loan):
+      https://github.com/moneyincloud/reels/blob/main/guides/credit-score-cheat-sheet.md
+      Illustration, not advice. Each lender sets its own rate and cut-off.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"
