@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "female",
  "history": [
   {
    "date": "2026-10-23",
@@ -1798,6 +1798,32 @@
    "queue_id": "creditscore-2026-12-15",
    "comment_keyword": "SCORE",
    "files": "autopost/media/credit-score-cheat-sheet-cibil-750-13-lakh-home-loan-gap-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-16",
+   "slug": "ipo1216",
+   "tag": "ipo-listing",
+   "ipos": [
+    "Encube Ethicals",
+    "TMC Transformers (India)",
+    "Travelstack Tech",
+    "Swara Baby Products"
+   ],
+   "topic": "IPO listing report (mainboard listings 9-11 Dec 2026, issue vs NSE open vs day-1 close vs 15 Dec close): Encube 85.96x (QIB 237.95x) ₹657 → ₹945 (+43.8%) → ₹996.75 (+51.7%) → ₹958.70 (+45.9%); TMC 3.50x ₹642 → ₹700 (+9.0%) → ₹770 (+19.9%) → ₹687.10 (+7.0%); Travelstack 0.95x ₹175 → ₹173.90 (-0.6%) → ₹169.09 (-3.4%) → ₹147.42 (-15.8%); Swara Baby 0.66x (QIB 1.60x, retail 0.28x; issue cut to ₹631.69 cr) ₹111 → ₹112.10 (+1.0%) → ₹107.27 (-3.4%) → ₹91.51 (-17.6%). Open buyers to 15 Dec: Encube +1.4%, TMC -1.8%. Skipped: Monomark (smallest), Integris Medtech (covered ipo1123), Milestone Gears (listed 15 Dec, no INDmoney candles), Gujarat Victory Forging (listed 14 Dec, ₹281 cr).",
+   "angle": "numbered countdown 4→1 / clue reveal (booked >1x up, <1x down; one week, not a rule)",
+   "hook": "Four new IPOs, two winners, two losers. Your clue was public before listing day.",
+   "hook_score": 78.7,
+   "voice": "af_heart",
+   "length_s": 88.1,
+   "style": "PCJ paper collage (ipo1216.py from ipo1209/pcj2): rank tags, scoreboards, quota meters, TMC hand chart from real NSE closes, cheat sheet, no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "NSE daily OHLC via INDmoney (retrieved 16 Dec 2026 06:57 IST); Chittorgarh (Encube 7 Dec, TMC 8 Dec subscription; Encube listing 10 Dec); IPO Guru (Travelstack 8 Dec); Groww + YourStory (Swara 4/9 Dec); Business Today (10-11 Dec listing opens)",
+   "status": "queued",
+   "scheduled": "2026-12-16 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "ipo-listing-2026-12-16",
+   "files": "autopost/media/ipo-listing-report-encube-tmc-travelstack-swara-baby-16-dec-2026*",
+   "carousel": "none (gold-today carousels already queued in Dec)"
   }
  ],
  "next_ideas": [
