@@ -154,3 +154,13 @@ rules:
       Illustration, not advice. Each lender sets its own rate and cut-off.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: gold-buying-checklist
+    enabled: true
+    keywords: ["HUID"]
+    reels: [goldguide-2026-12-16]   # 44-second gold buying guide reel (₹8,520 22K vs 24K gap on a sovereign, HUID, making, GST), 16 Dec 2026
+    dm: |
+      Hi! 👋 Here's the gold buying checklist (22K916 vs 24K, how to verify HUID in the BIS CARE app, making charges, 3% GST, a sample sovereign bill):
+      https://github.com/moneyincloud/reels/blob/main/guides/gold-buying-checklist.md
+      Ask the making charge % before you pick a design, and keep the bill.
+      — @moneyincloud
+    public_reply: "Sent you the checklist in DMs 📩"

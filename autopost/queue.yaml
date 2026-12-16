@@ -1004,3 +1004,19 @@
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
 
+
+- id: goldguide-2026-12-16
+  approved: true   # owner chat 30 Nov 2026 00:22 IST standing order: "create all the reels and schedule it till Dec end each day"; format update 1 Dec ("do it all")
+  publish_at: 2026-12-16 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: gold-buying-guide-22k-vs-24k-huid-making-gst-8520-gap.mp4
+  yt_video: gold-buying-guide-22k-vs-24k-huid-making-gst-8520-gap.mp4
+  cover: gold-buying-guide-22k-vs-24k-huid-making-gst-8520-gap-cover.jpg
+  story: gold-buying-guide-22k-vs-24k-huid-making-gst-8520-gap-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹8,520. That's the gap between 24K and 22K gold on one sovereign (8 g) in Chennai today. Know which one you're paying for 🪙\n\n📊 Chennai, 16 Dec 2026 (before GST and making):\n24K: ₹12,775/g → 8 g ₹1,02,200\n22K: ₹11,710/g → 8 g ₹93,680\n\n✅ Gold buying checklist:\n1️⃣ Purity: jewellery is 22K = 91.6% gold. The hallmark must say 22K916\n2️⃣ HUID: a 6-character code in the hallmark. Check it in the free BIS CARE app (Verify HUID): it shows purity, article and jeweller\n3️⃣ Ask the making charge % BEFORE you pick a design\n4️⃣ GST is 3% on the whole bill, making included\n5️⃣ Short on purity? BIS rules give you 2x the shortfall value + testing charges\n\n🧾 Example sovereign bill: ₹93,680 gold + ₹11,242 making (12%, example) + ₹3,148 GST = ₹1,08,069\n\n📤 Send this to the friend buying wedding gold.\n💬 Comment HUID and I'll DM you the checklist.\n\nRates change daily; the 12% making charge is an illustration, not a quote.\nSources: Goodreturns Chennai gold rate (16 Dec 2026); BIS hallmarking FAQ and consumer protection pages; HUID mandatory for sale after 31 Mar 2023 (Ministry of Consumer Affairs); 3% GST on gold jewellery incl. making charges.\nNot financial advice. Education only.\n\n#goldrate #huid #hallmark #goldjewellery #moneyincloud"
+  first_comment: "What making charge % did your jeweller quote last time? 👇 (Comment HUID for the checklist)"
+  yt_title: "Gold Buying Guide: ₹8,520 Gap on One Sovereign (22K vs 24K, HUID) #shorts"
+  yt_description: "Rs 8,520: the gap between 24K and 22K gold on one sovereign (8 g) in Chennai on 16 Dec 2026. 24K Rs 12,775/g (8 g Rs 1,02,200), 22K Rs 11,710/g (8 g Rs 93,680), before GST and making charges.\nChecklist: 1) jewellery is 22K = 91.6% gold, the hallmark must say 22K916. 2) Find the 6-character HUID and check it in the free BIS CARE app (Verify HUID): purity, article and jeweller. 3) Ask the making charge % before you pick a design. 4) GST is 3% on the whole bill, making included. 5) If hallmarked gold is short on purity, BIS rules give 2x the shortfall value plus testing charges.\nExample sovereign bill: Rs 93,680 gold + Rs 11,242 making (12%, example) + Rs 3,148 GST = Rs 1,08,069.\nChecklist: https://github.com/moneyincloud/reels/blob/main/guides/gold-buying-checklist.md\nRates change daily. The 12% making charge is an illustration, not a quote.\nSources: Goodreturns Chennai gold rate (16 Dec 2026); BIS hallmarking FAQ and consumer protection pages (bis.gov.in); sale without HUID prohibited after 31 Mar 2023; 3% GST on gold jewellery including making charges.\nSend this to the friend buying wedding gold. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["gold buying guide", "22k vs 24k gold", "huid hallmark", "how to check huid", "bis care app", "gold making charges", "gst on gold jewellery", "gold rate chennai", "moneyincloud"]

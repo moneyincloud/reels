@@ -1,5 +1,5 @@
 {
- "last_voice": "female",
+ "last_voice": "male",
  "history": [
   {
    "date": "2026-10-23",
@@ -1825,6 +1825,23 @@
    "files": "autopost/media/ipo-listing-report-encube-tmc-travelstack-swara-baby-16-dec-2026*",
    "carousel": "none (gold-today carousels already queued in Dec)",
    "youtube": "https://youtube.com/shorts/iHjcxks0yTo"
+  },
+  {
+   "date": "2026-12-16",
+   "slug": "goldguide",
+   "topic": "Gold buying guide: ₹8,520 gap between 24K and 22K on one sovereign (Chennai 16 Dec 2026: 24K ₹12,775/g, 22K ₹11,710/g); 22K916 hallmark; 6-digit HUID verified in BIS CARE app; ask making % first; 3% GST on whole bill (example bill ₹93,680 + 12% making ₹11,242 + GST ₹3,148 = ₹1,08,069); short purity = 2x shortfall + testing charges",
+   "angle": "number-first purity gap, 3-check checklist, screenshot card",
+   "hook": "Eight thousand five hundred rupees. That's the gap between twenty four carat and twenty two carat on one sovereign in Chennai today.",
+   "style": "PCJ paper collage (goldguide.py from creditscore), rate tags, purity bars, hallmark drawing, Verify HUID phone, bill card, checklist, no subtitles",
+   "voice": "am_michael",
+   "length_s": 43.8,
+   "thumb_theme": "maroon",
+   "data": "Goodreturns Chennai gold rate 16 Dec 2026 (indicative, excl. GST/TCS/levies); BIS hallmarking FAQ (3 marks since 1 Jul 2021, IS 1417:2016 grades, keep bill); BIS consumer protection page (Verify HUID in BIS CARE, testing at A&H centres, 2x shortfall compensation); Vikaspedia/Consumer Affairs (no sale without HUID after 31 Mar 2023); BlueStone blog citing CBIC (3% GST on total incl. making); MCX Gold Feb fut via INDmoney ₹1,25,994/10 g at 11:42 IST (context only)",
+   "status": "queued",
+   "scheduled": "2026-12-16 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "goldguide-2026-12-16",
+   "comment_keyword": "HUID",
+   "files": "autopost/media/gold-buying-guide-22k-vs-24k-huid-making-gst-8520-gap-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [
