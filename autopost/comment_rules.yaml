@@ -164,3 +164,13 @@ rules:
       Ask the making charge % before you pick a design, and keep the bill.
       — @moneyincloud
     public_reply: "Sent you the checklist in DMs 📩"
+  - id: insurance-decoder-list
+    enabled: true
+    keywords: ["DECODE"]
+    reels: [insdecode-2026-12-17]   # 39-second "₹60 lakh for ₹3,000 a month" policy decoder reel, 17 Dec 2026
+    dm: |
+      Hi! 👋 Here's the policy decoder: 5 questions to ask before any insurance policy + the maths:
+      https://github.com/moneyincloud/reels/blob/main/guides/insurance-policy-decoder.md
+      Ask the agent to put the answers in writing. You have 30 days to return a new policy.
+      — @moneyincloud
+    public_reply: "Sent you the list in DMs 📩"

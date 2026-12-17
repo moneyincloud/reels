@@ -1041,3 +1041,19 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+
+- id: insdecode-2026-12-17
+  approved: true   # owner chat 30 Nov 2026 00:22 IST standing order: "create all the reels and schedule it till Dec end each day"; format update 1 Dec ("do it all")
+  publish_at: 2026-12-17 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: insurance-decoder-60-lakh-for-3000-5-questions-before-any-policy.mp4
+  yt_video: insurance-decoder-60-lakh-for-3000-5-questions-before-any-policy.mp4
+  cover: insurance-decoder-60-lakh-for-3000-5-questions-before-any-policy-cover.jpg
+  story: insurance-decoder-60-lakh-for-3000-5-questions-before-any-policy-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹60 lakh for ₹3,000 a month? If you live, that's closer to ₹12.5 lakh. Ask these 5 questions before any insurance policy 🧾\n\n1️⃣ Is the ₹60 lakh paid on death, or what I get back?\n2️⃣ Any death, or only an accident?\n3️⃣ What do I get if I live? At 5% (typical endowment: 4-6%), ₹3,000 a month for 20 years = ₹7.2 lakh paid → about ₹12.5 lakh back\n4️⃣ Is my money locked? ULIPs: 5-year lock-in\n5️⃣ Can I return it? 30-day free-look period\n\n🛡️ Pure cover: ₹1 crore term ≈ ₹1,057 a month (male, 30, non-smoker, to age 60, example quote)\n⚠️ Accident-only ≠ life cover. Example: PMSBY, ₹20 a year for ₹2 lakh on accidental death\n\n📤 Send this to the friend whose agent just called.\n💬 Comment DECODE and I'll DM you the list + the maths.\n\nThe pitch is an example, not a real product. ₹12.5 lakh is an illustration, not guaranteed. Premiums depend on age, health and insurer.\nSources: CNBCTV18 via GoCredit (endowment returns 4-6%, Jun 2026); Ditto (ICICI Pru iProtect Smart Plus ₹12,683/yr, Oct 2026); Dept of Financial Services (PMSBY); IRDAI policyholder.gov.in (ULIP 5-year lock-in); IRDAI master circular Jun 2024 via Business Today (30-day free look); our calculation.\nNot financial advice. Education only.\n\n#lifeinsurance #terminsurance #endowment #personalfinanceindia #moneyincloud"
+  first_comment: "Has an agent ever pitched you a 'big number' policy? Which question would you ask first? 👇 (Comment DECODE for the list)"
+  yt_title: "₹60 Lakh for ₹3,000 a Month? Ask These 5 Questions Before Any Policy #shorts"
+  yt_description: "Rs 60 lakh for Rs 3,000 a month? Ask these 5 questions before you sign any life insurance policy (term, accident, ULIP or endowment).\n1) Is the Rs 60 lakh paid on death, or what I get back? 2) Any death, or only an accident? 3) What do I get if I live? At 5% (typical endowment return 4-6%), Rs 3,000 a month for 20 years = Rs 7.2 lakh paid, about Rs 12.5 lakh back. 4) Is my money locked? ULIPs have a 5-year lock-in. 5) Can I return it? 30-day free-look period.\nPure cover: Rs 1 crore term about Rs 1,057 a month (male, 30, non-smoker, to 60; example quote). Accident-only cover is not life cover: PMSBY costs Rs 20 a year for Rs 2 lakh on accidental death.\nList: https://github.com/moneyincloud/reels/blob/main/guides/insurance-policy-decoder.md\nThe pitch is an example, not a real product. Rs 12.5 lakh is an illustration, not guaranteed.\nSources: CNBCTV18 via GoCredit (Jun 2026); Ditto (Oct 2026); Department of Financial Services (PMSBY); IRDAI policyholder.gov.in; IRDAI master circular Jun 2024 (Business Today); our calculation.\nSend this to the friend whose agent just called. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["insurance policy", "term insurance", "endowment plan", "ulip lock in period", "free look period", "pmsby", "lic policy returns", "personal finance india", "moneyincloud"]

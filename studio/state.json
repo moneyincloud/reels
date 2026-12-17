@@ -1,5 +1,5 @@
 {
- "last_voice": "male",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -1842,6 +1842,23 @@
    "queue_id": "goldguide-2026-12-16",
    "comment_keyword": "HUID",
    "files": "autopost/media/gold-buying-guide-22k-vs-24k-huid-making-gst-8520-gap-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-17",
+   "slug": "insdecode",
+   "topic": "Insurance decoder: \"₹60 lakh for ₹3,000 a month\" (example pitch) - 5 questions before any policy: paid on death or paid back; any death or only accident (PMSBY ₹20/yr for ₹2 L accidental); if I live: ₹36k/yr x 20 yrs at 5% (typical endowment 4-6%) = ₹12.5 L vs ₹7.2 L paid; ULIP 5-yr lock-in; 30-day free look; ₹1 Cr term ≈ ₹1,057/month",
+   "angle": "number-first quiz/decoder, 5 numbered question cards, screenshot checklist",
+   "hook": "Sixty lakh rupees for three thousand a month. Before you sign that policy, ask five questions.",
+   "style": "PCJ paper collage (insdecode.py from goldguide), question cards with answer chips, padlock, free-look calendar, checklist card, no subtitles",
+   "voice": "af_heart",
+   "length_s": 39.0,
+   "thumb_theme": "navy",
+   "data": "CNBCTV18 via GoCredit 23 Jun 2026 (endowment IRR 4-6%); Ditto Oct 2026 (ICICI Pru iProtect Smart Plus ₹12,683/yr, ₹1 Cr to 60, male 30 NS); DFS financialservices.gov.in (PMSBY ₹20/yr, ₹2 L, age 18-70); IRDAI policyholder.gov.in (ULIP 5-yr lock-in); Business Today 12 Jun 2024 (IRDAI master circular: free look 30 days, up from 15); our calculation",
+   "status": "queued",
+   "scheduled": "2026-12-17 19:30 IST (autopost queue, standing order 30 Nov 2026)",
+   "queue_id": "insdecode-2026-12-17",
+   "comment_keyword": "DECODE",
+   "files": "autopost/media/insurance-decoder-60-lakh-for-3000-5-questions-before-any-policy-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [
