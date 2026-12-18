@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -1889,6 +1889,29 @@
    "queue_id": "citysplit-2026-12-18",
    "comment_keyword": "CITY",
    "files": "autopost/media/same-1-lakh-salary-bangalore-vs-chennai-vs-coimbatore-rent-21000-gap-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "kaadu5",
+   "tag": "animal-friday",
+   "topic": "Kaadu Bank Ep 5: Mani's Margin Call - F&O leverage and margin calls (SEBI FY26 equity derivatives study via Business Today 21 Aug 2026: 87.7% lost, net loss ₹91,685 Cr, futures ~2 in 3 lost, traders with <₹1 lakh in stocks = 70% of losses; 10 nuts -> 100 nuts 10x leverage illustration)",
+   "series": "Kaadu Bank",
+   "episode": 5,
+   "angle": "story",
+   "style": "paper Vox v2 light + camera moves, Kaadu Bank cast (vox/kaadu_cast.py), stall sign/falling chart/margin-call alarm props",
+   "voice": "af_heart",
+   "length_s": 82.7,
+   "hook": "Never borrow to bet. One small dip wiped out Mani the monkey.",
+   "hook_score": 81.8,
+   "thumb_theme": "maroon",
+   "follow_overlay": true,
+   "callback": "Ep4: Aandhai taught Mani to read the label; now Mani wants his nuts to grow faster",
+   "next": "Ep 6: The Peacock's EMI Feathers",
+   "data": "SEBI study on individual traders in equity derivatives FY26 (Aug 2026), figures as reported by Business Today 21 Aug 2026; leverage maths illustrative",
+   "status": "queued",
+   "scheduled": "2026-12-18 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
+   "queue_id": "kaadu-bank-ep5-2026-12-18",
+   "files": "autopost/media/kaadu-bank-ep5-manis-margin-call-fno-leverage-margin-call-animal-friday-18-dec-2026*"
   }
  ],
  "next_ideas": [
