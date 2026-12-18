@@ -5,7 +5,7 @@ W = '/home/claude/reels/studio/weekmov/'
 IDX = json.load(open(W + 'indices.json'))
 SAY = json.load(open(H + '/say.json')) if os.path.exists(H + '/say.json') else {}   # pronunciation fixes: display -> spoken
 
-NAMES = {'Apollo Hospitals Enterprise': 'Apollo Hospitals', 'Indian Renewable Energy Development Agency': 'IREDA',
+NAMES = {'Minda': 'Minda Corp', 'BLS International Services': 'BLS International', 'Sun Pharmaceutical Industries': 'Sun Pharma', 'Shipping Corporation of India': 'Shipping Corp of India', 'Emmvee Photovoltaic Power': 'Emmvee Photovoltaic', 'Apollo Hospitals Enterprise': 'Apollo Hospitals', 'Indian Renewable Energy Development Agency': 'IREDA',
          'Aptus Value Housing Finance India': 'Aptus Value Housing', 'Motherson Sumi Wiring India': 'Motherson Sumi Wiring',
          'Krishna Institute of Medical Sciences': 'KIMS', 'Tata Motors Passenger Vehicles': 'Tata Motors PV',
          'Caplin Point Laboratories': 'Caplin Point Labs', 'Kaynes Technology India': 'Kaynes Technology',
