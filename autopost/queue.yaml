@@ -1121,3 +1121,24 @@
   yt_title: "Dhoni ₹6 Crore = ₹17 Crore Today? IPL's Costliest Buys Adjusted for Inflation #shorts"
   yt_description: "Dhoni was sold for Rs 6 crore in 2008; in today's money that is about Rs 17 crore. We adjusted every IPL auction's record buy for inflation (2024 prices): Gambhir 2011 Rs 10.9 cr -> Rs 23 cr; Yuvraj 2015 Rs 16 cr -> Rs 25 cr; Stokes 2017 Rs 14.5 cr -> Rs 21 cr; Starc 2024 Rs 24.75 cr -> Rs 26 cr; Pant 2025 Rs 27 cr; Pathirana 2027 Rs 28 cr (record).\nTwist: by auction bid, Pathirana is the costliest ever even after inflation; by actual pay he gets Rs 18 cr (overseas cap). The biggest real paycheck is Rishabh Pant, Rs 27 cr in full.\nMethod: India CPI (OECD series of MoSPI data, 2015=100, latest full year 2024), index of the auction year; 2008-2013 USD bids converted at RBI financial-year average rates. Estimates.\nSources: CricTracker, CricketAddictor, ESPNcricinfo, Gulf News; RBI Handbook of Statistics; FRED/OECD.\nSend this to a cricket-fan friend. Subscribe for more cricket money maths. Education only."
   yt_tags: ["ipl most expensive player", "ipl auction history", "dhoni 6 crore", "inflation adjusted", "pathirana 28 crore", "rishabh pant 27 crore", "yuvraj singh 16 crore", "ipl money", "moneyincloud"]
+
+- id: gold-today-2026-12-18
+  approved: true   # standing order: owner chat 25 Nov 2026 – daily gold carousel
+  publish_at: 2026-12-18 08:00
+  platforms: [instagram]
+  images: [gold-today-2026-12-18-slide1.jpg, gold-today-2026-12-18-slide2.jpg, gold-today-2026-12-18-slide3.jpg, gold-today-2026-12-18-slide4.jpg, gold-today-2026-12-18-slide5.jpg, gold-today-2026-12-18-slide6.jpg]
+  ig_caption: |
+    Gold today (18 Dec): 22K ₹11,652/g · 8 g ₹93,219 (formula estimate, before GST)
+
+    How we got it (3 inputs):
+    1) Comex gold futures (front month): $3,728.4/oz, settle 17 Dec, +2.46% (+$89.50) vs previous settle (SquawkNews / Dow Jones metals settlement prices)
+    2) USD/INR: ₹92.28, close 17 Dec, provisional (PTI via ThePrint)
+    3) MCX Gold Feb futures: ₹1,27,137/10 g, close 17 Dec (INDmoney)
+
+    Formula: Comex $/oz × USD/INR ÷ 3.11035 × 1.15 (15% duty) = ₹1,27,209 per 10 g (24K). ÷ 10 × 0.916 = 22K per gram. With 3% GST, 8 g ≈ ₹96,016; shops add making charges.
+
+    Yesterday's check (17 Dec): formula ₹11,351/g vs MCX open ₹11,574/g, 1.9% apart.
+
+    Estimate, not a forecast. Not a buy/sell call. Education only.
+
+    #goldrate #goldpricetoday #mcx #comex #moneyincloud
