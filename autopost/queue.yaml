@@ -1142,3 +1142,41 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+
+- id: weekly-recap-2026-12-18
+  approved: true   # standing order: Friday weekly recap task
+  publish_at: 2026-12-18 16:00
+  platforms: [youtube]
+  yt_long: true
+  video: this-week-in-indian-market-weekly-recap-12-18-dec-2026.mp4
+  cover: this-week-in-indian-market-weekly-recap-12-18-dec-2026-thumbnail.jpg
+  yt_title: "This Week in the Indian Market (12-18 Dec 2026): Encube IPO +45.9% Since Listing & more"
+  yt_description: |
+    Eight stories from this week's @moneyincloud Shorts in one video: how four new IPOs moved after listing (Encube +45.9%, Swara Baby -17.6%), three IPOs opening this week (Svatantra Microfin, Carlsberg India, Anjali Labtech), last week's top gainers and losers, a 6-check multibagger screen, 6 dividend payers, the credit score home loan gap and what inflation does to Rs 1 crore.
+    Every number comes from the source and date listed below and on screen in each part.
+
+    Chapters:
+    0:00 Intro
+    0:43 IPO listings: Encube +45.9%, Swara -17.6%
+    2:11 IPOs this week: Svatantra, Carlsberg, Anjali
+    3:38 Top gainers: Swiggy +22.5%
+    4:19 Top losers: PI Industries -16.6%
+    4:59 Multibagger: 6 checks, 20 passed
+    6:25 Dividend payers up to 5.62%
+    7:20 Credit score: the 13 lakh loan gap
+    8:00 Inflation: 1 crore feels like 28 lakh
+    8:41 Wrap-up
+
+    Key numbers and sources:
+    - IPO listings (9-11 Dec 2026), issue price to NSE close on 15 Dec 2026: Encube Ethicals 85.96x subscribed, Rs 657 to Rs 958.70 (+45.9%); TMC Transformers 3.50x, Rs 642 to Rs 687.10 (+7.0%); Travelstack Tech 0.95x, Rs 175 to Rs 147.42 (-15.8%); Swara Baby Products 0.66x, Rs 111 to Rs 91.51 (-17.6%). Sources: NSE prices via INDmoney (to 15 Dec 2026); Groww (9 Dec 2026), Business Today (10-11 Dec 2026), Chittorgarh (7-10 Dec 2026), IPO Guru (8 Dec 2026).
+    - IPOs opening 16-18 Dec 2026: Svatantra Microfin Rs 2,116 Cr (band Rs 104-110); Carlsberg India 8.64 Cr shares, 100% offer for sale; Anjali Labtech Rs 1,225 Cr. Carlsberg and Anjali price bands not announced as of 13 Dec 2026. Sources: Chittorgarh (11-12 Dec 2026), Business Standard/PTI (13 Dec 2026), Outlook Money (13 Dec 2026), Anjali Labtech DRHP on SEBI.
+    - Weekly movers 7-11 Dec 2026 (Nifty 100/Midcap 150/Smallcap 250, 4 Dec close to 11 Dec close): Swiggy +22.5%, PI Industries -16.6%, Nifty 50 +0.9%. Source: NSE prices via INDmoney (11 Dec 2026).
+    - Multibagger screen: about 60 NSE small and mid caps checked, 20 passed all six checks; Shilchar 38% below its 52-week high. Sources: Screener.in (12-13 Dec 2026), INDmoney (11 Dec 2026).
+    - Dividends: no NSE mainboard stock above Rs 1,000 Cr ex-dividend 14-18 Dec 2026; 12-month yields on the 11 Dec 2026 close: Indian Oil 5.62%, CESC 4.81%, Indus Towers 3.73%, BPCL 3.28%, Great Eastern Shipping 3.13%, NTPC 2.91%. Sources: INDmoney, Rupeezy, Tapetide, Trendlyne (13 Dec 2026); INDmoney dividend pages (10-11 Dec 2026).
+    - Credit score: Bank of Baroda floating home loan 7.40% to 9.15% (w.e.f. 5 Dec 2026); Rs 50 lakh, 20 years: EMI Rs 39,974 vs Rs 45,470, interest gap about Rs 13 lakh (our maths, illustration). Sources: Bank of Baroda rates (5 Dec 2026), TransUnion CIBIL, RBI circular (Aug 2024).
+    - Inflation: CPI-IW rose 3.61x from 2006 to Oct 2026 (about 6.6% a year), so Rs 1 crore in 2046 is about Rs 27.7 lakh in today's money if prices rise at the same pace (illustration). Sources: RBI Handbook of Statistics (Jul 2026), Labour Bureau CPI-IW Oct 2026, PPAC (6 Jun 2006), HDFC Sky (11 Dec 2026), INDmoney MCX gold (14 Dec 2026).
+
+    Education only, not investment advice. Not a buy/sell call or a recommendation to apply for any IPO. Past prices do not predict future returns. I may hold some of the stocks named.
+
+    #StockMarketIndia #PersonalFinance #WeeklyRecap
+  yt_tags: ["indian stock market", "weekly market recap", "stock market this week", "ipo listing", "encube ethicals ipo", "svatantra microfin ipo", "carlsberg india ipo", "anjali labtech ipo", "top gainers this week", "multibagger stocks", "dividend stocks", "credit score", "inflation india", "personal finance india", "moneyincloud"]
