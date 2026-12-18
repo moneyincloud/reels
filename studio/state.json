@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -1872,6 +1872,23 @@
    "queue_id": "weekly-recap-2026-12-18",
    "youtube": "https://www.youtube.com/watch?v=vUGG85KnhkY",
    "publish_at": "2026-12-18 16:00 IST"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "citysplit",
+   "topic": "Same ₹1 lakh take-home: typical 2BHK rent Bangalore ₹39k vs Chennai ₹30k vs Coimbatore ₹18k (mid-points of 2026 ranges); left after rent ₹61k/₹70k/₹82k; ₹21,000/month gap; deposits 6-10 / 2-4 / 2-3 months; ₹21k SIP 10 yrs @12% ≈ ₹48.8 L (illustration)",
+   "angle": "number-first comparison, rent bars, leftover bars, deposit card, SIP payoff, screenshot card",
+   "hook": "Twenty one thousand rupees a month. That's how much more of a one lakh salary you keep in Coimbatore than in Bangalore, just on rent.",
+   "style": "PCJ paper collage (citysplit.py from insdecode), no subtitles",
+   "voice": "am_michael",
+   "length_s": 43.9,
+   "thumb_theme": "emerald",
+   "data": "Housewise India Rent Index 2026 (updated 13 Dec 2026): 2BHK semi-furnished Bengaluru ₹28-50k, Chennai ₹22-38k, Coimbatore ₹14-22k; deposits 6-10 / 2-4 / 2-3 months; Numbeo rent index Mar 2026 via Business Today (Bangalore 8.5, Chennai 4.4) cross-check; SIP our calculation",
+   "status": "held (approved: false) - 18 Dec IG already has gold carousel + owner-approved penny-nse-under1 at 19:30; owner to choose slot",
+   "scheduled": "not scheduled; queue entry citysplit-2026-12-18 waits for owner approval",
+   "queue_id": "citysplit-2026-12-18",
+   "comment_keyword": "CITY",
+   "files": "autopost/media/same-1-lakh-salary-bangalore-vs-chennai-vs-coimbatore-rent-21000-gap-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [

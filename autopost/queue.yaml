@@ -1180,3 +1180,19 @@
 
     #StockMarketIndia #PersonalFinance #WeeklyRecap
   yt_tags: ["indian stock market", "weekly market recap", "stock market this week", "ipo listing", "encube ethicals ipo", "svatantra microfin ipo", "carlsberg india ipo", "anjali labtech ipo", "top gainers this week", "multibagger stocks", "dividend stocks", "credit score", "inflation india", "personal finance india", "moneyincloud"]
+
+- id: citysplit-2026-12-18
+  approved: false   # HELD for owner: 18 Dec already has the gold carousel + owner-approved penny-nse-under1 reel at 19:30 (max 2 IG posts a day). Built under the 30 Nov 2026 standing order; owner to pick a slot.
+  publish_at: 2026-12-18 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: same-1-lakh-salary-bangalore-vs-chennai-vs-coimbatore-rent-21000-gap.mp4
+  yt_video: same-1-lakh-salary-bangalore-vs-chennai-vs-coimbatore-rent-21000-gap.mp4
+  cover: same-1-lakh-salary-bangalore-vs-chennai-vs-coimbatore-rent-21000-gap-cover.jpg
+  story: same-1-lakh-salary-bangalore-vs-chennai-vs-coimbatore-rent-21000-gap-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹21,000 a month. That's how much more of a ₹1 lakh salary you keep in Coimbatore than in Bangalore, just on rent 🏙️\n\n🏠 Typical 2BHK rent (mid-points of 2026 ranges):\nBangalore ₹39,000 (₹28-50k)\nChennai ₹30,000 (₹22-38k)\nCoimbatore ₹18,000 (₹14-22k)\n\n💰 Left from ₹1 lakh after rent: ₹61,000 · ₹70,000 · ₹82,000\n🔑 Deposit: Bangalore 6-10 months (up to ₹3.9 lakh), Chennai 2-4, Coimbatore 2-3\n📈 The ₹21,000 gap as a SIP for 10 years at 12% ≈ ₹48.8 lakh (you put in ₹25.2 lakh)\n\n📤 Send this to the friend moving back home.\n💬 Comment CITY and I'll DM you the sheet.\n\nSame ₹1 lakh take-home assumed in every city; your area and furnishing will change the rent. ₹48.8 lakh is an illustration, not guaranteed.\nSources: Housewise India Rent Index 2026 (2BHK rents and deposits, updated Dec 2026); Numbeo rent index via Business Today (Mar 2026); our calculation.\nNot financial advice. Education only.\n\n#costofliving #rent #bangalore #chennai #coimbatore #salary #personalfinanceindia #moneyincloud"
+  first_comment: "Which city would you pick for ₹1 lakh a month, and why? 👇 (Comment CITY for the sheet)"
+  yt_title: "Same ₹1 Lakh Salary: Bangalore vs Chennai vs Coimbatore (₹21,000 Rent Gap) #shorts"
+  yt_description: "Rs 21,000 a month: that's how much more of a Rs 1 lakh take-home salary you keep in Coimbatore than in Bangalore, just on rent.\nTypical semi-furnished 2BHK rent (mid-points of 2026 ranges): Bangalore Rs 39,000 (Rs 28-50k), Chennai Rs 30,000 (Rs 22-38k), Coimbatore Rs 18,000 (Rs 14-22k). Left from Rs 1 lakh after rent: Rs 61,000, Rs 70,000, Rs 82,000.\nDeposits: Bangalore 6-10 months of rent (up to Rs 3.9 lakh), Chennai 2-4 months, Coimbatore 2-3 months.\nThe Rs 21,000 gap as a SIP for 10 years at 12% a year: about Rs 48.8 lakh (illustration, not guaranteed; you put in Rs 25.2 lakh).\nSheet: https://github.com/moneyincloud/reels/blob/main/guides/city-salary-split.md\nSources: Housewise India Rent Index 2026 (updated Dec 2026); Numbeo rent index via Business Today (Mar 2026); our calculation.\nSend this to the friend moving back home. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["cost of living bangalore vs chennai", "coimbatore cost of living", "2bhk rent bangalore", "rent in chennai", "1 lakh salary", "salary split", "rental deposit bangalore", "sip calculator", "moneyincloud"]
