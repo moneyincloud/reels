@@ -174,6 +174,16 @@ rules:
       Ask the agent to put the answers in writing. You have 30 days to return a new policy.
       — @moneyincloud
     public_reply: "Sent you the list in DMs 📩"
+  - id: wedding-fund-sheet
+    enabled: true
+    keywords: ["WEDDING"]
+    reels: [weddingsip-2026-12-19]   # 39-second ₹20 lakh wedding fund vs investing it reel, 19 Dec 2026
+    dm: |
+      Hi! 👋 Here's the wedding fund sheet (SIP table to build ₹20 lakh, and what ₹20 lakh becomes if it stays invested):
+      https://github.com/moneyincloud/reels/blob/main/guides/wedding-fund-sip.md
+      Fix your number before the vendor calls start.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"
   - id: city-salary-split-sheet
     enabled: true
     keywords: ["CITY"]

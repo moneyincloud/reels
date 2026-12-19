@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -1950,6 +1950,23 @@
    "scheduled": "2026-12-19 12:00 IST IG reel + trial + story 13:00 + YT Short (own auto-poster)",
    "queue_id": "penny15-weekly-2026-12-19",
    "files": "autopost/media/15-penny-stocks-this-week-india-14-18-dec-2026*"
+  },
+  {
+   "date": "2026-12-19",
+   "slug": "weddingsip",
+   "topic": "₹20 lakh wedding fund left invested 20 yrs @12% ≈ ₹1.93 cr (illustration); avg Indian wedding ₹40.9 L, 81% savings / 9% bank loan; Priya (fictional) ₹24k SIP x 5 yrs ≈ ₹19.8 L; ₹62 L at 10 yrs",
+   "angle": "number-first story: ₹1.9 crore hook, average wedding card, Priya SIP bars, growth bars, send stamp + comment WEDDING card",
+   "hook": "One point nine crore rupees. That's what a twenty lakh rupee wedding fund could grow into, if it stayed invested for twenty years.",
+   "style": "PCJ paper collage (weddingsip.py from citysplit), no subtitles",
+   "voice": "af_heart",
+   "length_s": 38.7,
+   "thumb_theme": "maroon",
+   "data": "WedMeGood Annual Wedding Industry Report 2026-2027 (3 Dec 2026): avg ₹40.9 lakh, +4%, 81% savings, 9% bank loan; Business Today 10 Dec 2026 cross-check; SIP/lump-sum maths our calculation",
+   "status": "held (approved: false) - 19 Dec IG already has 4 posts incl. owner-approved penny-bse-paise at 19:30; owner to choose slot",
+   "scheduled": "not scheduled; queue entry weddingsip-2026-12-19 waits for owner approval",
+   "queue_id": "weddingsip-2026-12-19",
+   "comment_keyword": "WEDDING",
+   "files": "autopost/media/20-lakh-wedding-fund-vs-investing-it-1-9-crore-in-20-years-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [
