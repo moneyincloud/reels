@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -1931,6 +1931,25 @@
     "top-losers-this-week-nifty-large-mid-smallcap-2026-12-18"
    ],
    "files": "autopost/media/top-{gainers,losers}-this-week-nifty-large-mid-smallcap-2026-12-18*; data studio/weekmov/history/week_2026-12-18"
+  },
+  {
+   "date": "2026-12-19",
+   "slug": "penny15_1219",
+   "tag": "penny-weekly",
+   "topic": "15 Penny Stocks of the Week 14–18 Dec 2026 (Nifty 500 under ₹50): only 2 of 15 rose; top Yes Bank +2.88% (down for the week going into Friday, then +4.79% on Fri 18 Dec alone), IRB +0.44%; worst Ola Electric −10.19% (most of it Mon 14 Dec); Vedanta Power in, Suzlon out by 8 paise; all 15 below 1-yr high (Reliance Power −59.6%)",
+   "series": "15 Penny Stocks of the Week",
+   "angle": "result-first (late-week comeback mystery)",
+   "style": "doodle HyperFrames (motion/penny15) + camera moves, no subtitles",
+   "voice": "am_michael",
+   "length_s": 83.2,
+   "hook": "Nobody tells you this. The best penny stock this week was red going into Friday.",
+   "hook_score": 70.0,
+   "thumb_theme": "blue",
+   "data": "studio/weekmov CSVs (movers run 18 Dec, INDmoney 1week candles, 5 sessions 11 Dec close → 18 Dec close); 52w high + mcap from get_indian_stocks_details (18 Dec close, all 15 closes match); YESBANK/OLAELEC spot-checked vs 1day candles. Note: no penny reel was queued for 12 Dec.",
+   "status": "queued",
+   "scheduled": "2026-12-19 12:00 IST IG reel + trial + story 13:00 + YT Short (own auto-poster)",
+   "queue_id": "penny15-weekly-2026-12-19",
+   "files": "autopost/media/15-penny-stocks-this-week-india-14-18-dec-2026*"
   }
  ],
  "next_ideas": [
