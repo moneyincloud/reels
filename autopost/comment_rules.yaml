@@ -194,3 +194,13 @@ rules:
       Compare job offers on take-home pay, not CTC.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: lic-vs-sip-sheet
+    enabled: true
+    keywords: ["LIC"]
+    reels: [licvssip-2026-12-20]   # 41-second Dad's LIC vs son's SIP reel, 20 Dec 2026
+    dm: |
+      Hi! 👋 Here's the LIC vs SIP sheet (same yearly amount at 5% vs 12%, the term plan part, and what to check before stopping a policy):
+      https://github.com/moneyincloud/reels/blob/main/guides/lic-vs-sip.md
+      Get term cover first, then invest the rest.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"

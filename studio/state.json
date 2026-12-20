@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -1967,6 +1967,24 @@
    "queue_id": "weddingsip-2026-12-19",
    "comment_keyword": "WEDDING",
    "files": "autopost/media/20-lakh-wedding-fund-vs-investing-it-1-9-crore-in-20-years-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "licvssip",
+   "topic": "Dad's LIC vs son's SIP: same ₹1 L/yr x 20 yrs (₹20 L paid); endowment @5% (typical 4-6% IRR) ≈ ₹33.1 L vs Nifty 50 index SIP @12% illustration ≈ ₹72.1 L; gap ≈ ₹39 L; fair part: endowment has life cover, so term plan + invest the rest",
+   "angle": "number-first generational story: ₹72 L vs ₹33 L hook, Ravi (fictional) bars, son's SIP bars, term-plan fairness card, send stamp + comment LIC card",
+   "hook": "Seventy two lakh versus thirty three lakh. Same one lakh a year, for twenty years. Dad's LIC policy, versus his son's SIP.",
+   "style": "PCJ paper collage (licvssip.py from weddingsip), no subtitles",
+   "voice": "am_michael",
+   "length_s": 41.5,
+   "thumb_theme": "teal",
+   "data": "Dealplexus 'LIC endowment vs SIP' 30 Jun 2026 (traditional endowment IRR ~4-6%, LIC New Endowment ~4.1-4.3%, Nifty 50 TRI 20-yr ~12.4%); Business Today 14 Feb 2026 (Nifty 500 TRI 20-yr SIP 13.19%, context); end-of-year annuity maths our calculation",
+   "comment_keyword": "LIC",
+   "guide": "guides/lic-vs-sip.md",
+   "status": "held (approved: false) - 20 Dec 19:30 already holds owner-approved pervasive-redflag reel (owner chat 18 Dec); owner to choose slot",
+   "scheduled": "not scheduled; queue entry licvssip-2026-12-20 waits for owner approval",
+   "queue_id": "licvssip-2026-12-20",
+   "files": "autopost/media/dads-lic-vs-sons-sip-72-lakh-vs-33-lakh-same-1-lakh-a-year-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [
