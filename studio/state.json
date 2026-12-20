@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -1985,6 +1985,30 @@
    "scheduled": "not scheduled; queue entry licvssip-2026-12-20 waits for owner approval",
    "queue_id": "licvssip-2026-12-20",
    "files": "autopost/media/dads-lic-vs-sons-sip-72-lakh-vs-33-lakh-same-1-lakh-a-year-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "divwk_1220",
+   "tag": "dividend-weekly",
+   "topic": "Dividend Week Ahead 21–25 Dec 2026: only GAIL (₹5.00 interim, ex/record 22 Dec, 2.64% of ₹189.53 18 Dec close) goes ex-dividend above ₹1,000 Cr on NSE mainboard (Bambino Agro ₹1.60 ex 23 Dec excluded: BSE-only, ~₹185 Cr; INDmoney/Trade Brains/Zee Business 20 Dec) → fallback 'Dividend payers to know': INDmoney 12-month ₹/share ÷ 18 Dec close: RITES 4.47% (₹7.95), Wipro 4.28% (₹8.00), Petronet LNG 2.94% (₹10.00), Bank of India 2.70% (₹4.65), Mahanagar Gas 2.68% (₹30.00), Sun TV 2.13% (₹12.50); ex-date rule + tax/not-guaranteed catch",
+   "stocks": [
+    "GAIL",
+    "RITES",
+    "Wipro",
+    "Petronet LNG",
+    "Bank of India",
+    "Mahanagar Gas",
+    "Sun TV Network"
+   ],
+   "angle": "result-first",
+   "hook": "Only one big stock goes ex-dividend this week. These six paid you over the last year.",
+   "hook_score": 70.9,
+   "style": "HyperFrames divi6ta template (motion/divwk_1220) + camera moves, no subtitles",
+   "voice": "af_heart",
+   "length_s": 59.1,
+   "thumb_theme": "green",
+   "queue_id": "dividend-week-ahead-21-25-dec-2026",
+   "scheduled": "2026-12-20 18:00 IST IG reel + trial + story + YT Short"
   }
  ],
  "next_ideas": [
