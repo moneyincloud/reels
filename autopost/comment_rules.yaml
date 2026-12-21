@@ -204,3 +204,13 @@ rules:
       Get term cover first, then invest the rest.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: bank-charges-checklist
+    enabled: true
+    keywords: ["FEES"]
+    reels: [bankfees-2026-12-21]   # 38-second "5 bank charges you pay without knowing" reel (₹6,000/yr min-balance fine), 21 Dec 2026
+    dm: |
+      Hi! 👋 Here's the bank charges checklist (all 5 charges, worst case a year, and how to stop paying them):
+      https://github.com/moneyincloud/reels/blob/main/guides/bank-charges-checklist.md
+      Check your own bank's service-charges page. Ask for a zero-balance (BSBD) account if the minimum balance is hard.
+      — @moneyincloud
+    public_reply: "Sent you the checklist in DMs 📩"
