@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2053,6 +2053,25 @@
    "scheduled": "2026-12-21 19:30 IST (autopost queue, standing order 30 Nov 2026)",
    "queue_id": "bankfees-2026-12-21",
    "files": "autopost/media/5-bank-charges-you-pay-without-knowing-6000-min-balance-fine-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "kt7",
+   "tag": "kings-treasury",
+   "episode": 7,
+   "topic": "King's Treasury Ep 7 'One Basket Every Full Moon': SIP / rupee cost averaging; story 12 coins each full moon, prices 4,2,3,6 -> 3,6,4,2 baskets = 15 baskets for 48 coins (3.20 each vs 3.75 average); Veeran waits for the perfect day, 0 baskets; real: SIP contribution ₹31,965 crore in Nov 2026, 9.99 crore contributing SIP accounts (AMFI Monthly Note, Nov 2026; May-Oct 2026 bars from same note)",
+   "hook": "Never wait for the perfect price. Prince Arun paid less, Veeran got nothing.",
+   "hook_score": 86.8,
+   "voice": "am_michael",
+   "length_s": 85.4,
+   "style": "PCJ paper collage finish on the seeds/kt3-kt6 storybook engine (collage cards, stamps, receipt, counters, slam text, whip transitions, pcj2 sound bed), no subtitles",
+   "thumb_theme": "green",
+   "follow_overlay": true,
+   "next": "Ep 8: The Wizard's Promise",
+   "status": "queued",
+   "scheduled": "2026-12-21 18:00 IST IG reel + trial + story 19:00 + YT Short (autopost kt7-2026-12-21)",
+   "queue_id": "kt7-2026-12-21",
+   "files": "autopost/media/kings-treasury-ep7-one-basket-every-full-moon-sip-rupee-cost-averaging*"
   }
  ],
  "next_ideas": [
