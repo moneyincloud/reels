@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2009,6 +2009,32 @@
    "thumb_theme": "green",
    "queue_id": "dividend-week-ahead-21-25-dec-2026",
    "scheduled": "2026-12-20 18:00 IST IG reel + trial + story + YT Short"
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "ipo1221",
+   "tag": "ipo-upcoming",
+   "ipos": [
+    "Sagar Defence Engineering",
+    "Supreet Chemicals",
+    "Krishna Buildspace"
+   ],
+   "topic": "IPOs this week 22-24 Dec 2026 (all 3 mainboard): Sagar Defence Engineering (Pune; unmanned boats, underwater vehicles, drones, ground robots; ₹3,409.29 cr = ₹1,199.79 cr fresh + ₹2,209.50 cr OFS; band ₹93-98; lot 153; top customer Government of India 96.83% of FY26 revenue; outside-India ~0.5%; order book ₹890 cr Sep 2026), Supreet Chemicals (Vapi; chemical intermediates, 168 products; ₹400 cr all fresh; band ₹134-142; lot 105; customers in 14 countries; exports 21.65% FY26, China 31.49% of exports), Krishna Buildspace (Ahmedabad EPC; ₹134.64 cr = ₹122.40 fresh + ₹12.24 OFS; band ₹129-136; lot 110; UP 41.81% + Gujarat 36.37% of H1 FY27 revenue; order book ₹703.83 cr 31 Oct 2026; largest customer 55.67%). All list 30 Dec (tentative). SME skipped: Neptune Holidays, Ecofuel Systems, Maharaja Polyfab.",
+   "angle": "result-first / customer-concentration reveal (who is the one buyer?)",
+   "hook": "One buyer, ninety seven percent of revenue. Nobody warns you about this IPO risk.",
+   "hook_score": 82.3,
+   "voice": "am_michael",
+   "length_s": 87.8,
+   "style": "PCJ paper collage (ipo1221.py from ipo1214/pcj2): drawn USV/sub/drone/robot, flask/textile/pill/lotion, factory/hospital/home icons; India maps (Pune+Nellore, UP+Gujarat), world map Vapi→China, 97% donut, top-customer bars, cheat sheet, no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "Chittorgarh IPO pages (RHP data, updated 20 Dec 2026); Outlook Money 20 Dec 2026; Kotak Neo 18 Dec 2026; Sagar Defence abridged prospectus on SEBI (Dec 2026); multibagg.ai RHP notes 16 Dec 2026 (Supreet, Krishna)",
+   "status": "queued",
+   "scheduled": "2026-12-21 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "ipo-upcoming-2026-12-21",
+   "files": "autopost/media/ipos-this-week-sagar-defence-supreet-chemicals-krishna-buildspace-price-band-21-dec-2026*",
+   "carousel": "none (December carousels already queued)",
+   "youtube": "https://youtube.com/shorts/dCx0bZzp-gQ"
   }
  ],
  "next_ideas": [
