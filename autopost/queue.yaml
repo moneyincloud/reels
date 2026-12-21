@@ -1422,3 +1422,24 @@
     Sources: RHPs / abridged prospectus (SEBI), Chittorgarh IPO pages (20 Dec 2026), Outlook Money (20 Dec 2026), Kotak Neo (18 Dec 2026), multibagg.ai RHP notes (16 Dec 2026).
     Not a recommendation to apply for any IPO. Not a buy/sell call. Education only. I may hold some of the stocks named.
   yt_tags: ["upcoming ipo", "ipo this week", "sagar defence ipo", "supreet chemicals ipo", "krishna buildspace ipo", "customer concentration", "ipo december 2026", "moneyincloud"]
+
+- id: gold-today-2026-12-21
+  approved: true   # standing order: owner chat 25 Nov 2026 – daily gold carousel
+  publish_at: 2026-12-21 08:00
+  platforms: [instagram]
+  images: [gold-today-2026-12-21-slide1.jpg, gold-today-2026-12-21-slide2.jpg, gold-today-2026-12-21-slide3.jpg, gold-today-2026-12-21-slide4.jpg, gold-today-2026-12-21-slide5.jpg, gold-today-2026-12-21-slide6.jpg]
+  ig_caption: |
+    Gold today (21 Dec): 22K ₹11,560/g · 8 g ₹92,476 (formula estimate, before GST)
+
+    How we got it (3 inputs):
+    1) Comex gold futures (Feb): $3,694.7/oz at 00:19 GMT 21 Dec, +0.46% (+$16.80) vs settle 18 Dec of $3,677.9 (Reuters via New Straits Times; settle: Guardian Gold overnight summary)
+    2) USD/INR: ₹92.38, close 18 Dec (PTI via The Week)
+    3) MCX Gold Feb futures: ₹1,25,725/10 g, close 18 Dec (INDmoney)
+
+    Formula: Comex $/oz × USD/INR ÷ 3.11035 × 1.15 (15% duty) = ₹1,26,196 per 10 g (24K). ÷ 10 × 0.916 = 22K per gram. With 3% GST, 8 g ≈ ₹95,251; shops add making charges.
+
+    Yesterday's check (18 Dec): formula ₹11,652/g vs MCX open ₹11,553/g, 0.9% apart.
+
+    Estimate, not a forecast. Not a buy/sell call. Education only.
+
+    #goldrate #goldpricetoday #mcx #comex #moneyincloud

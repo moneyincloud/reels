@@ -11,7 +11,7 @@ import defence as DF
 
 SH = ROOT + 'antipo/'
 SCRIPT = json.load(open(SH + 'script.json'))
-DURS = json.load(open(SH + 'vo/durs.json'))
+DURS = json.load(open(SH + 'vo/durs.json')) if _os.path.exists(SH + 'vo/durs.json') else []  # vo/ not in git; empty lets other scripts import helpers
 LEAD, TAIL = 0.15, 0.3
 STARTS, VO = [], []
 _t = 0.0
