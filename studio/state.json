@@ -2090,6 +2090,46 @@
    "scheduled": "not scheduled; queue entry quiz10l-2026-12-22 waits for owner approval",
    "queue_id": "quiz10l-2026-12-22",
    "files": "autopost/media/10-lakh-now-or-1-lakh-a-year-for-15-years-money-quiz-*; video on release media-2026-12"
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "triple20",
+   "topic": "20 Indian stocks that tripled in 2026 (31 Dec 2025 to 22 Dec 2026 close, INDmoney); catch: Sterlite Tech -49% from Oct peak",
+   "style": "PCJ paper collage, shared engine vox/d22.py, no subtitles",
+   "voice": "am_michael",
+   "length_s": 56.0,
+   "thumb_theme": "emerald",
+   "queue_id": "triple20-2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "plan2027",
+   "topic": "2027 money plan: 12 months, 12 money jobs; step-up SIP maths at 12% (illustration)",
+   "style": "PCJ paper collage, shared engine vox/d22.py, no subtitles",
+   "voice": "af_heart",
+   "length_s": 55.9,
+   "thumb_theme": "orange",
+   "queue_id": "plan2027-2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "panicsip",
+   "topic": "Mutual fund story: Meena sells at 8 Oct 2026 low (-7,597), Priya keeps SIP (+6,443); real Nifty 50 closes; AMFI Nov 2026",
+   "style": "PCJ paper collage, shared engine vox/d22.py, no subtitles",
+   "voice": "am_michael",
+   "length_s": 61.4,
+   "thumb_theme": "purple",
+   "queue_id": "panicsip-2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "us15",
+   "topic": "15 US stocks: business, price, 1-year change to 21 Dec 2026; LRS and TCS rules",
+   "style": "PCJ paper collage, shared engine vox/d22.py, no subtitles",
+   "voice": "af_heart",
+   "length_s": 50.3,
+   "thumb_theme": "navy",
+   "queue_id": "us15-2026-12-22"
   }
  ],
  "next_ideas": [
