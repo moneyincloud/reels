@@ -214,3 +214,13 @@ rules:
       Check your own bank's service-charges page. Ask for a zero-balance (BSBD) account if the minimum balance is hard.
       — @moneyincloud
     public_reply: "Sent you the checklist in DMs 📩"
+  - id: lump-sum-vs-yearly-sheet
+    enabled: true
+    keywords: ["QUIZ"]
+    reels: [quiz10l-2026-12-22]   # 35-second quiz reel "₹10 lakh now or ₹1 lakh a year for 15 years?", 22 Dec 2026
+    dm: |
+      Hi! 👋 Here's the lump sum vs yearly money sheet (both options at 4%, 5.6%, 7.1% and 8%, the formulas, and what to check before you choose):
+      https://github.com/moneyincloud/reels/blob/main/guides/lump-sum-vs-yearly.md
+      Compare both at the same rate and the same date.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"

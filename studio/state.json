@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2072,6 +2072,24 @@
    "scheduled": "2026-12-21 18:00 IST IG reel + trial + story 19:00 + YT Short (autopost kt7-2026-12-21)",
    "queue_id": "kt7-2026-12-21",
    "files": "autopost/media/kings-treasury-ep7-one-basket-every-full-moon-sip-rupee-cost-averaging*"
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "quiz10l",
+   "topic": "Quiz: ₹10 lakh today vs ₹1 lakh a year for 15 years (₹15 L total), end-of-year payments. At 8%: A ≈ ₹31.7 L vs B ≈ ₹27.2 L after 15 yrs; B's PV ≈ ₹8.6 L; break-even ≈ 5.6% (6.5% if paid at start of year); at 4% B wins (₹20.0 L vs ₹18.0 L)",
+   "angle": "quiz with 3-second countdown, answer then twist; send stamp + comment QUIZ",
+   "hook": "Ten lakh rupees today, or one lakh a year for fifteen years? Fifteen lakh sounds bigger. Pick one. Three, two, one.",
+   "style": "PCJ paper collage (quiz10l.py from licvssip), no subtitles",
+   "voice": "af_heart",
+   "length_s": 34.8,
+   "thumb_theme": "blue",
+   "data": "RBI Floating Rate Savings Bond 8.05% Jul-Dec 2026, NSC 7.7% + 0.35% (Angel One, 2 Jul 2026); small savings rates Oct-Dec 2026: PPF 7.1%, NSC 7.7%, post office savings 4% (Business Today, 30 Sep 2026); PV/FV maths our calculation",
+   "comment_keyword": "QUIZ",
+   "guide": "guides/lump-sum-vs-yearly.md",
+   "status": "held (approved: false) - 22 Dec already has Gold Today carousel + owner-approved two-families EMI vs SIP reel at 19:30 (owner chat 21 Dec); owner to choose slot",
+   "scheduled": "not scheduled; queue entry quiz10l-2026-12-22 waits for owner approval",
+   "queue_id": "quiz10l-2026-12-22",
+   "files": "autopost/media/10-lakh-now-or-1-lakh-a-year-for-15-years-money-quiz-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [

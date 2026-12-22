@@ -1509,3 +1509,18 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+- id: quiz10l-2026-12-22
+  approved: false   # HELD for owner: 22 Dec already has the Gold Today carousel (08:00) + the owner-approved two-families EMI vs SIP reel at 19:30 (owner chat 21 Dec 2026 19:08 IST); max 2 IG posts a day (1 Dec rule). Built under the 30 Nov 2026 standing order; owner to pick a slot.
+  publish_at: 2026-12-22 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: 10-lakh-now-or-1-lakh-a-year-for-15-years-money-quiz.mp4
+  yt_video: 10-lakh-now-or-1-lakh-a-year-for-15-years-money-quiz.mp4
+  cover: 10-lakh-now-or-1-lakh-a-year-for-15-years-money-quiz-cover.jpg
+  story: 10-lakh-now-or-1-lakh-a-year-for-15-years-money-quiz-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹10 lakh today, or ₹1 lakh a year for 15 years? ₹15 lakh sounds bigger. Pick one before the answer 🤔\n\n🅰️ ₹10 lakh today, invested at 8% a year → about ₹31.7 lakh after 15 years\n🅱️ ₹1 lakh a year, each one invested at the same 8% → about ₹27.2 lakh\nIn today's money, those 15 payments are worth only about ₹8.6 lakh. So A wins.\n\n🔄 The twist: if your money earns less than about 5.6% a year, B wins. At 4% (post office savings rate): A ₹18.0 lakh vs B ₹20.0 lakh.\n\n📤 Send this to the friend who always picks the bigger number.\n💬 Comment QUIZ and I'll DM you the sheet.\n\nYearly money paid at the end of each year. 8% is close to the RBI Floating Rate Savings Bond rate (8.05%, Jul-Dec 2026). Our calculation; returns are an illustration, not guaranteed.\nSources: RBI FRSB rate 8.05% for Jul-Dec 2026 (NSC 7.7% + 0.35%; Angel One, 2 Jul 2026); small savings rates Oct-Dec 2026, post office savings 4% (Business Today, 30 Sep 2026).\nNot financial advice. Education only.\n\n#moneyquiz #timevalueofmoney #personalfinanceindia #investing #moneyincloud"
+  first_comment: "Be honest: A or B before the answer? 👇 (Comment QUIZ for the sheet)"
+  yt_title: "₹10 Lakh Now or ₹1 Lakh a Year for 15 Years? Money Quiz #shorts"
+  yt_description: "Rs 10 lakh today, or Rs 1 lakh a year for 15 years (Rs 15 lakh in total)?\nA: Rs 10 lakh invested at 8% a year becomes about Rs 31.7 lakh in 15 years.\nB: Rs 1 lakh a year, each invested at the same 8%, becomes about Rs 27.2 lakh. In today's money the 15 payments are worth about Rs 8.6 lakh. So A wins.\nThe twist: below about 5.6% a year, B wins. At 4%: A Rs 18.0 lakh vs B Rs 20.0 lakh.\nSheet: https://github.com/moneyincloud/reels/blob/main/guides/lump-sum-vs-yearly.md\nYearly money paid at the end of each year. Our calculation, illustration, not guaranteed.\nSources: RBI Floating Rate Savings Bond 8.05% for Jul-Dec 2026 (NSC 7.7% + 0.35%, Angel One 2 Jul 2026); small savings rates Oct-Dec 2026, post office savings 4% (Business Today 30 Sep 2026).\nSend this to the friend who always picks the bigger number. Subscribe for daily money maths.\nNot financial advice. Education only."
+  yt_tags: ["money quiz", "time value of money", "lump sum vs annuity", "10 lakh now or later", "present value", "rbi floating rate bond", "personal finance india", "moneyincloud"]
