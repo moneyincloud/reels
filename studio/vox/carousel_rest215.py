@@ -30,7 +30,7 @@ for k in range(TOT - 2):
     m = q + (k < r); rows = S[i:i + m]; c = base(k + 2); lo, hi = rows[-1]['ret'], rows[0]['ret']
     f = lambda v: f'{int(v):,}%'
     C(c, f'UP {f(hi)} TO {f(lo)}', 'anton', 74, INK, 162)
-    c.alpha_composite(card(960, 1035), (540 - card(960, 1035).size[0] // 2, 184)); d = ImageDraw.Draw(c); h = 1010 / 15; y0 = 234
+    c.alpha_composite(card(960, 1026), (540 - card(960, 1026).size[0] // 2, 184)); d = ImageDraw.Draw(c); h = 1010 / 15; y0 = 234
     for j, s in enumerate(rows):
         y = y0 + j * h + h / 2
         if j: d.line((95, y - h / 2, 985, y - h / 2), fill=(226, 220, 208), width=2)
@@ -38,8 +38,8 @@ for k in range(TOT - 2):
         a = fit(s['name'], 'osw5', 42, INK, 540); c.alpha_composite(a, (172, int(y - a.size[1] / 2)))
         if s['thin']: b = text_img('THIN', 'type', 22, RED); c.alpha_composite(b, (172 + a.size[0] + 14, int(y - b.size[1] / 2)))
         a = text_img(f"+{int(s['ret']):,}%", 'anton', 42, GRN2); c.alpha_composite(a, (975 - a.size[0], int(y - a.size[1] / 2)))
-    C(c, 'THIN = usually under Rs 50 lakh traded a day. Hard to sell fast.', 'type', 24, GREY, 1286)
-    C(c, 'Close 31 Dec 2025 to 22 Dec 2026. Not a buy/sell call.', 'type', 24, GREY, 1318)
+    C(c, 'THIN = usually under Rs 50 lakh traded a day. Hard to sell fast.', 'type', 24, GREY, 1295)
+    C(c, 'Close 31 Dec 2025 to 22 Dec 2026. Not a buy/sell call.', 'type', 24, GREY, 1326)
     save(c, k + 2); i += m
 nt = sum(s['thin'] for s in S)
 c = base(TOT)
