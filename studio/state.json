@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2130,6 +2130,16 @@
    "length_s": 50.3,
    "thumb_theme": "navy",
    "queue_id": "us15-2026-12-22"
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "count215",
+   "topic": "4,289 Indian stocks: 64% down, 215 more than doubled in 2026; the 21 Nifty 500 names",
+   "style": "PCJ paper collage, vox/d22.py engine, 4,289-dot field",
+   "voice": "am_michael",
+   "length_s": 58.3,
+   "thumb_theme": "red",
+   "queue_id": "count215-2026-12-23"
   }
  ],
  "next_ideas": [
