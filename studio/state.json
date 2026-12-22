@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2140,6 +2140,28 @@
    "length_s": 58.3,
    "thumb_theme": "red",
    "queue_id": "count215-2026-12-25"
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "top10env",
+   "topic": "Top 10 one-year gainers (19 Dec 2025 to 18 Dec 2026, mcap >= Rs 500 cr): Rs 1 lakh became; #1 Mrugesh Trading Rs 35.3 L shown as a warning",
+   "style": "PCJ paper collage, ten envelopes, no subtitles",
+   "voice": "am_michael",
+   "length_s": 67.5,
+   "thumb_theme": "red",
+   "data": "SectorAlpha table 18 Dec 2026; INDmoney 22 Dec 2026; Groww",
+   "status": "queued 23 Dec 19:30"
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "top10next",
+   "topic": "Ranks 11-20 of the same list; Kuber Udyog (about Rs 15 lakh quarterly sales, small loss) vs Bliss GVS (Rs 53 cr profit), same gain",
+   "style": "PCJ paper collage, ten envelopes part 2, no subtitles",
+   "voice": "af_heart",
+   "length_s": 65.6,
+   "thumb_theme": "emerald",
+   "data": "SectorAlpha 18 Dec 2026; Groww; Screener; INDmoney",
+   "status": "held (approved: false), proposed 24 Dec 19:30"
   }
  ],
  "next_ideas": [
