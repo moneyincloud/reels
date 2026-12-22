@@ -1601,8 +1601,8 @@
   yt_description: "What ₹1 lakh became in India's 10 biggest one-year gainers, 19 Dec 2025 to 18 Dec 2026 (companies above ₹500 crore). Number one turned it into ₹35.3 lakh, and its numbers are a red flag.\nSources: SectorAlpha, INDmoney, Groww, IndustryWired.\nPast returns are not a promise. Not a buy/sell call. Education only."
   yt_tags: ["top 10 stocks 2026", "multibagger stocks", "1 lakh to 35 lakh", "highest return stocks india", "one year return stocks", "penny stock warning", "stock market india", "moneyincloud"]
 - id: count215-2026-12-23
-  approved: true   # owner chat 22 Dec 2026 21:53 IST: "create reels", reply to "build this reel and schedule it on Instagram and YouTube for 23 December at 19:30?"
-  publish_at: 2026-12-23 19:30
+  approved: false   # held: owner moved it to Friday 25 Dec (chat 22 Dec 22:03 IST), slot being picked
+  publish_at: 2026-12-25 19:30
   platforms: [youtube, instagram, instagram_story]
   media_release: media-2026-12
   video: only-215-of-4289-indian-stocks-doubled-in-2026-nifty-500-list.mp4
