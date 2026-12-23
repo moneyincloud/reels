@@ -2641,6 +2641,14 @@
    "error": null,
    "api": "https://graph.facebook.com/v23.0",
    "at": "2026-12-23T17:10:51.490891+05:30"
+  },
+  "2026-12-23T17:17:18.404718+05:30": {
+   "ok": true,
+   "username": "moneyincloud",
+   "media_count": 238,
+   "error": null,
+   "api": "https://graph.facebook.com/v23.0",
+   "at": "2026-12-23T17:17:18.404718+05:30"
   }
  },
  "tax-gst-carousel-2026-11-13": {
@@ -5248,6 +5256,10 @@
    "url": "https://youtube.com/shorts/h3jCSb_cSNY",
    "publish_at": "2026-12-26T05:00:00Z",
    "at": "2026-12-23T17:10:56.157202+05:30"
+  },
+  "youtube_thumb": {
+   "ok": true,
+   "at": "2026-12-23T17:17:25.203532+05:30"
   }
  },
  "swingexit-2026-12-26": {
@@ -5256,6 +5268,10 @@
    "url": "https://youtube.com/shorts/xpzmeAoyrVc",
    "publish_at": "2026-12-26T10:30:00Z",
    "at": "2026-12-23T17:10:59.947441+05:30"
+  },
+  "youtube_thumb": {
+   "ok": true,
+   "at": "2026-12-23T17:17:30.320754+05:30"
   }
  },
  "split10k-2026-12-26": {
@@ -5264,6 +5280,10 @@
    "url": "https://youtube.com/shorts/YPCr2kz_FLk",
    "publish_at": "2026-12-26T14:00:00Z",
    "at": "2026-12-23T17:11:03.399278+05:30"
+  },
+  "youtube_thumb": {
+   "ok": true,
+   "at": "2026-12-23T17:17:35.466712+05:30"
   }
  },
  "under20c-2026-12-27": {
@@ -5272,6 +5292,10 @@
    "url": "https://youtube.com/shorts/1jCe6_fhoHk",
    "publish_at": "2026-12-27T04:30:00Z",
    "at": "2026-12-23T17:11:07.046375+05:30"
+  },
+  "youtube_thumb": {
+   "ok": true,
+   "at": "2026-12-23T17:17:38.336905+05:30"
   }
  },
  "note100-2026-12-27": {
