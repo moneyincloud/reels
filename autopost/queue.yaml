@@ -1674,3 +1674,18 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+- id: goldnifty-2026-12-23
+  approved: false   # HELD for owner: 23 Dec already has the Gold Today carousel (08:00), the IPO listing reel (10:00) and the owner-approved top10env reel at 19:30 (owner chat 22 Dec 2026 16:29 IST); max 2 IG posts a day (1 Dec rule). Built under the 30 Nov 2026 standing order; owner to pick a slot (31 Dec 19:30 is free).
+  publish_at: 2026-12-23 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: 1-lakh-in-2016-gold-vs-nifty-vs-fd-10-years-later.mp4
+  yt_video: 1-lakh-in-2016-gold-vs-nifty-vs-fd-10-years-later.mp4
+  cover: 1-lakh-in-2016-gold-vs-nifty-vs-fd-10-years-later-cover.jpg
+  story: 1-lakh-in-2016-gold-vs-nifty-vs-fd-10-years-later-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹4.6 lakh. That's what ₹1 lakh of gold bought in Dec 2016 is worth today 🪙\n\nSame ₹1 lakh, 10 years (Dec 2016 to Dec 2026):\n🥇 Gold (24K): ₹4.60 lakh\n📈 Nifty 50 (price only): ₹3.19 lakh\n🏦 FD at 6.9%: ₹1.95 lakh before tax, about ₹1.60 lakh in the 30% slab\n\nWhat moved:\n• 24K gold, 10 g (Mumbai): ₹27,430 → ₹1,26,110\n• Nifty 50: 7,985.75 → 25,465.20\n\n⚠️ Last decade's winner is no promise for the next. Nifty dividends are not added, and gold here is the bullion rate (no making charges or GST).\n\n📤 Send this to the friend who still says gold is a waste of money.\n\nFD: SBI 1-year rate from Nov 2016 (6.9%) held for 10 years with yearly compounding, an illustration, not guaranteed. Tax: 30% slab on interest each year, cess not included. Our calculation.\nSources: gold 23 Dec 2016 PTI via Business Standard; gold 23 Dec 2026 HDFC Sky (Goodreturns rates); Nifty 23 Dec 2016 close domain-b; Nifty 22 Dec 2026 close INDmoney; SBI FD rate PTI via Business Standard (16 Nov 2016).\nPast returns, not a promise. Not financial advice. Education only.\n\n#gold #nifty50 #fixeddeposit #goldvsnifty #personalfinance #investing #stockmarketindia #moneyincloud"
+  first_comment: "If you had ₹1 lakh in 2016, where would you have put it? Gold, Nifty or FD? 👇"
+  yt_title: "₹1 Lakh in 2016: Gold vs Nifty vs FD, 10 Years Later #shorts"
+  yt_description: "Rs 1 lakh invested in Dec 2016, worth in Dec 2026:\nGold (24K, Mumbai bullion rate): Rs 4.60 lakh (Rs 27,430 to Rs 1,26,110 per 10 g)\nNifty 50 (price only, dividends not added): Rs 3.19 lakh (7,985.75 to 25,465.20)\nFD at 6.9% (SBI 1-year rate, Nov 2016, held 10 years): Rs 1.95 lakh before tax, about Rs 1.60 lakh in the 30% slab (illustration)\nLast decade's winner is no promise for the next.\nSources: PTI via Business Standard (gold 23 Dec 2016, SBI FD rate 16 Nov 2016), HDFC Sky / Goodreturns (gold 23 Dec 2026), domain-b (Nifty 23 Dec 2016), INDmoney (Nifty 22 Dec 2026).\nPast returns, not a promise. Not financial advice. Education only."
+  yt_tags: ["gold vs nifty", "gold vs fd", "gold vs nifty vs fd", "1 lakh in 2016", "gold return 10 years", "nifty 50 return", "fixed deposit after tax", "moneyincloud"]

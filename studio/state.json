@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2189,6 +2189,22 @@
    "files": "autopost/media/ipo-listing-report-oyo-fibe-incred-atomberg-23-dec-2026*",
    "carousel": "none (December carousels already queued)",
    "youtube": "https://youtube.com/shorts/OJZYhFnlzc4"
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "goldnifty",
+   "topic": "₹1 lakh in Dec 2016: gold 24K ₹4.60 L (₹27,430 to ₹1,26,110/10 g Mumbai) vs Nifty 50 price ₹3.19 L (7,985.75 to 25,465.20) vs FD 6.9% ₹1.95 L before tax (~₹1.60 L in 30% slab)",
+   "angle": "number-first comparison bars, price cards, tax catch, send ending",
+   "hook": "Four point six lakh rupees. That's what one lakh in gold, bought in December twenty sixteen, is worth today.",
+   "style": "PCJ paper collage (goldnifty.py from quiz10l), no subtitles",
+   "voice": "af_heart",
+   "length_s": 40.1,
+   "thumb_theme": "navy",
+   "data": "Gold 99.9 Mumbai ₹27,430/10 g 23 Dec 2016 (PTI via Business Standard); 24K Mumbai ₹1,26,110 23 Dec 2026 (HDFC Sky / Goodreturns); Nifty 50 7,985.75 close 23 Dec 2016 (domain-b); 25,465.20 close 22 Dec 2026 (INDmoney); SBI 1-yr FD 6.90% from Nov 2016 (PTI via Business Standard 16 Nov 2016); FD compounding and tax our calculation",
+   "status": "held (approved: false) - 23 Dec already has Gold Today carousel + IPO listing reel 10:00 + owner-approved top10env at 19:30; owner to choose slot (31 Dec 19:30 free)",
+   "scheduled": "not scheduled; queue entry goldnifty-2026-12-23 waits for owner approval",
+   "queue_id": "goldnifty-2026-12-23",
+   "files": "autopost/media/1-lakh-in-2016-gold-vs-nifty-vs-fd-10-years-later-*; video on release media-2026-12"
   }
  ],
  "next_ideas": [
