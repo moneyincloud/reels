@@ -1182,8 +1182,8 @@
   yt_tags: ["indian stock market", "weekly market recap", "stock market this week", "ipo listing", "encube ethicals ipo", "svatantra microfin ipo", "carlsberg india ipo", "anjali labtech ipo", "top gainers this week", "multibagger stocks", "dividend stocks", "credit score", "inflation india", "personal finance india", "moneyincloud"]
 
 - id: citysplit-2026-12-18
-  approved: false   # HELD for owner: 18 Dec already has the gold carousel + owner-approved penny-nse-under1 reel at 19:30 (max 2 IG posts a day). Built under the 30 Nov 2026 standing order; owner to pick a slot.
-  publish_at: 2026-12-18 19:30
+  approved: true   # owner chat 24 Dec 2026: "approve all post according"; slot 2026-12-29 19:30 IST
+  publish_at: 2026-12-29 19:30
   platforms: [youtube, instagram, instagram_story]
   media_release: media-2026-12
   video: same-1-lakh-salary-bangalore-vs-chennai-vs-coimbatore-rent-21000-gap.mp4
@@ -1339,8 +1339,8 @@
   yt_tags: ["penny stocks", "penny stocks india", "penny stocks under 50", "nifty 500", "stock market this week", "yes bank share", "ola electric share", "vodafone idea share", "reliance power share", "irb infra share", "moneyincloud"]
 
 - id: weddingsip-2026-12-19
-  approved: false   # HELD for owner: 19 Dec IG already has 4 posts queued incl. the owner-approved penny-bse-paise reel at 19:30 (max 2 IG posts a day). Built under the 30 Nov 2026 standing order; owner to pick a slot.
-  publish_at: 2026-12-19 19:30
+  approved: true   # owner chat 24 Dec 2026: "approve all post according"; slot 2026-12-30 19:30 IST
+  publish_at: 2026-12-30 19:30
   platforms: [youtube, instagram, instagram_story]
   media_release: media-2026-12
   video: 20-lakh-wedding-fund-vs-investing-it-1-9-crore-in-20-years.mp4
@@ -1355,8 +1355,8 @@
   yt_tags: ["wedding cost india", "indian wedding budget", "average wedding cost india 2026", "wedding vs sip", "sip calculator", "20 lakh investment", "compounding", "personal finance india", "moneyincloud"]
 
 - id: licvssip-2026-12-20
-  approved: false   # HELD for owner: 20 Dec 19:30 slot already holds the owner-approved pervasive-redflag reel (owner chat 18 Dec 2026 17:03 IST); max 2 IG posts a day. Built under the 30 Nov 2026 standing order; owner to pick a slot.
-  publish_at: 2026-12-20 19:30
+  approved: true   # owner chat 24 Dec 2026: "approve all post according"; slot 2026-12-31 19:30 IST
+  publish_at: 2026-12-31 19:30
   platforms: [youtube, instagram, instagram_story]
   media_release: media-2026-12
   video: dads-lic-vs-sons-sip-72-lakh-vs-33-lakh-same-1-lakh-a-year.mp4
@@ -1510,8 +1510,8 @@
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
 - id: quiz10l-2026-12-22
-  approved: false   # HELD for owner: 22 Dec already has the Gold Today carousel (08:00) + the owner-approved two-families EMI vs SIP reel at 19:30 (owner chat 21 Dec 2026 19:08 IST); max 2 IG posts a day (1 Dec rule). Built under the 30 Nov 2026 standing order; owner to pick a slot.
-  publish_at: 2026-12-22 19:30
+  approved: true   # owner chat 24 Dec 2026: "approve all post according"; slot 2026-12-30 13:00 IST
+  publish_at: 2026-12-30 13:00
   platforms: [youtube, instagram, instagram_story]
   media_release: media-2026-12
   video: 10-lakh-now-or-1-lakh-a-year-for-15-years-money-quiz.mp4
@@ -1617,7 +1617,7 @@
   yt_tags: ["stocks that doubled in 2026", "multibagger stocks 2026", "nifty 500 top gainers 2026", "sterlite technologies share", "divis labs share", "stock market india 2026", "moneyincloud"]
 
 - id: top10next-2026-12-24
-  approved: false   # HELD: built 22 Dec 2026 (owner chat 16:29 IST "next 10 also create it"); waiting for owner to confirm the 24 Dec 7:30 pm slot
+  approved: true   # owner chat 24 Dec 2026: "approve all post according"; slot 2026-12-24 19:30 IST
   publish_at: 2026-12-24 19:30
   platforms: [youtube, instagram, instagram_story]
   media_release: media-2026-12
@@ -1674,8 +1674,8 @@
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
 - id: goldnifty-2026-12-23
-  approved: false   # HELD for owner: 23 Dec already has the Gold Today carousel (08:00), the IPO listing reel (10:00) and the owner-approved top10env reel at 19:30 (owner chat 22 Dec 2026 16:29 IST); max 2 IG posts a day (1 Dec rule). Built under the 30 Nov 2026 standing order; owner to pick a slot (31 Dec 19:30 is free).
-  publish_at: 2026-12-23 19:30
+  approved: true   # owner chat 24 Dec 2026: "approve all post according"; slot 2026-12-28 19:30 IST
+  publish_at: 2026-12-28 19:30
   platforms: [youtube, instagram, instagram_story]
   media_release: media-2026-12
   video: 1-lakh-in-2016-gold-vs-nifty-vs-fd-10-years-later.mp4
