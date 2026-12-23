@@ -2259,6 +2259,24 @@
    "thumb_theme": "navy",
    "scheduled": "2026-12-27 19:30 IST",
    "queue_id": "term27-2026-12-27"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "smallq100",
+   "topic": "20 small caps entering Nifty Smallcap250 Momentum Quality 100 on 31 Dec 2026",
+   "voice": "am_michael",
+   "thumb_theme": "teal",
+   "scheduled": "2026-12-24 10:00 IST",
+   "queue_id": "smallq100-2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "niftynew",
+   "topic": "BSE, newest Nifty 50 stock, replaced Wipro 30 Sep 2026",
+   "voice": "af_heart",
+   "thumb_theme": "blue",
+   "scheduled": "2026-12-29 10:00 IST",
+   "queue_id": "niftynew-2026-12-29"
   }
  ],
  "next_ideas": [
