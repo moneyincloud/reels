@@ -2397,6 +2397,15 @@
    "voice": "am_michael",
    "scheduled": "2026-12-31 17:00 IST",
    "queue_id": "rockets-2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "sc250",
+   "topic": "Nifty Smallcap 250: 33 in (8 down from Midcap 150), 33 out (7 up); Dhoot in 31 Dec",
+   "voice": "am_michael",
+   "thumb_theme": "maroon",
+   "scheduled": "2026-12-31 10:00 IST",
+   "queue_id": "sc250-2026-12-31"
   }
  ],
  "next_ideas": [
