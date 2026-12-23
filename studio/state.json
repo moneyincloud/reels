@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2277,6 +2277,126 @@
    "thumb_theme": "blue",
    "scheduled": "2026-12-29 10:00 IST",
    "queue_id": "niftynew-2026-12-29"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "oyoatom",
+   "topic": "ATOMBERG vs OYO IPO",
+   "voice": "am_michael",
+   "scheduled": "2026-12-25 12:30 IST",
+   "queue_id": "oyoatom-2026-12-25"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "lakh2010",
+   "topic": "₹1 LAKH IN 2010, TODAY",
+   "voice": "af_heart",
+   "scheduled": "2026-12-25 17:00 IST",
+   "queue_id": "lakh2010-2026-12-25"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "sagar3",
+   "topic": "SAGAR DEFENCE IPO: 3 FLAGS",
+   "voice": "af_heart",
+   "scheduled": "2026-12-26 21:00 IST",
+   "queue_id": "sagar3-2026-12-26"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "quota1",
+   "topic": "1 SHARE, SEPARATE IPO QUEUE",
+   "voice": "am_michael",
+   "scheduled": "2026-12-27 16:30 IST",
+   "queue_id": "quota1-2026-12-27"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "inoxsun",
+   "topic": "1 COMPANY, ROCKETS TO SUN",
+   "voice": "am_michael",
+   "scheduled": "2026-12-28 12:30 IST",
+   "queue_id": "inoxsun-2026-12-28"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "trap44",
+   "topic": "BARGAIN OR TRAP?",
+   "voice": "af_heart",
+   "scheduled": "2026-12-28 17:00 IST",
+   "queue_id": "trap44-2026-12-28"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "yearhigh",
+   "topic": "6 FAMOUS STOCKS, BIG FALLS",
+   "voice": "am_michael",
+   "scheduled": "2026-12-28 21:00 IST",
+   "queue_id": "yearhigh-2026-12-28"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "kohli175",
+   "topic": "₹12 LAKH TO ₹21 CRORE",
+   "voice": "af_heart",
+   "scheduled": "2026-12-29 12:30 IST",
+   "queue_id": "kohli175-2026-12-29"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "satyam",
+   "topic": "THE CASH THAT NEVER WAS",
+   "voice": "am_michael",
+   "scheduled": "2026-12-29 17:00 IST",
+   "queue_id": "satyam-2026-12-29"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "bigipo",
+   "topic": "INDIA'S BIGGEST IPOs NOW",
+   "voice": "af_heart",
+   "scheduled": "2026-12-29 21:00 IST",
+   "queue_id": "bigipo-2026-12-29"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "psu100",
+   "topic": "4 GOVT STOCKS UNDER ₹100",
+   "voice": "am_michael",
+   "scheduled": "2026-12-30 11:00 IST",
+   "queue_id": "psu100-2026-12-30"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "sancode",
+   "topic": "+1,148%, BUT LOOK INSIDE",
+   "voice": "af_heart",
+   "scheduled": "2026-12-30 17:00 IST",
+   "queue_id": "sancode-2026-12-30"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "div430",
+   "topic": "₹1 LAKH, 6 DIVIDEND STOCKS",
+   "voice": "am_michael",
+   "scheduled": "2026-12-30 21:00 IST",
+   "queue_id": "div430-2026-12-30"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "norival",
+   "topic": "5 COMPANIES, NO RIVAL",
+   "voice": "af_heart",
+   "scheduled": "2026-12-31 12:30 IST",
+   "queue_id": "norival-2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "rockets",
+   "topic": "LAST YEAR'S ROCKETS, NOW",
+   "voice": "am_michael",
+   "scheduled": "2026-12-31 17:00 IST",
+   "queue_id": "rockets-2026-12-31"
   }
  ],
  "next_ideas": [
