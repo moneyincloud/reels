@@ -2063,3 +2063,19 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+
+- id: onecrore-2026-12-24
+  approved: false   # HELD for owner: 24 Dec IG already has the Gold Today carousel (08:00), smallq100 (10:00), latertrain (13:00) and the owner-approved top10next reel at 19:30 (owner chat 24 Dec 2026); max 2 IG posts a day (1 Dec rule), and every 19:30 slot to 31 Dec is taken. Built under the 30 Nov 2026 standing order ("create all the reels and schedule it till Dec end each day"); owner to pick a slot.
+  publish_at: 2026-12-24 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: is-1-crore-enough-to-retire-33333-a-month-4-percent-rule.mp4
+  yt_video: is-1-crore-enough-to-retire-33333-a-month-4-percent-rule.mp4
+  cover: is-1-crore-enough-to-retire-33333-a-month-4-percent-rule-cover.jpg
+  story: is-1-crore-enough-to-retire-33333-a-month-4-percent-rule-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹33,333 a month. That's all ₹1 crore pays you in retirement by the 4% rule of thumb 👇\n\n₹1 crore × 4% = ₹4 lakh a year = ₹33,333 a month\n\n📉 Same lifestyle, 6% inflation:\n• Today: ₹33,333 a month\n• In 10 years: about ₹59,700\n• In 20 years: over ₹1 lakh\n\n🇮🇳 The 4% rule comes from a 1994 US study. India's prices have risen faster, so some planners say 3% is safer here:\n• At 3%, ₹1 crore pays ₹25,000 a month\n• Spend ₹50,000 a month? You need ₹1.5 crore at 4%, ₹2 crore at 3%\n\n💬 Comment CRORE and I'll DM you the sheet (your own spend → your number).\n📤 Send this to the friend who thinks ₹1 crore is the finish line.\n\nRules of thumb, before tax. Inflation figures are an illustration, not guaranteed.\nSources: William Bengen, Journal of Financial Planning (1994); Outlook Money, \"The 25X rule: why it might fail you in India\" (31 Jul 2026, India CPI ~6-7% over two decades, safer withdrawal 2.5-3%); Business Today (25 Mar 2026, RBI target 4% with 2-6% band). Our calculation.\nNot financial advice. Education only.\n\n#retirementplanning #4percentrule #1crore #financialfreedom #personalfinance #inflation #moneyincloud"
+  first_comment: "What monthly spend are you planning for in retirement? Comment CRORE and I'll DM you the sheet 👇"
+  yt_title: "Is ₹1 Crore Enough to Retire? The 4% Rule Says ₹33,333 a Month #shorts"
+  yt_description: "Rs 1 crore in retirement, by the 4% rule of thumb: Rs 4 lakh a year = Rs 33,333 a month.\nSame lifestyle at 6% inflation: about Rs 59,700 a month in 10 years, over Rs 1 lakh in 20 (illustration, not guaranteed).\nSome Indian planners say 3% is safer: then Rs 1 crore pays Rs 25,000 a month, and a Rs 50,000 monthly spend needs Rs 2 crore (Rs 1.5 crore at 4%).\nSources: William Bengen, Journal of Financial Planning (1994); Outlook Money (31 Jul 2026); Business Today (25 Mar 2026, RBI inflation target). Our calculation.\nRules of thumb, before tax. Not financial advice. Education only."
+  yt_tags: ["is 1 crore enough to retire", "4 percent rule", "4% rule india", "retirement planning india", "retirement corpus", "safe withdrawal rate", "inflation india", "financial freedom", "personal finance india", "moneyincloud"]

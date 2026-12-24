@@ -224,3 +224,13 @@ rules:
       Compare both at the same rate and the same date.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: one-crore-retirement-sheet
+    enabled: true
+    keywords: ["CRORE"]
+    reels: [onecrore-2026-12-24]   # 42-second "Is ₹1 crore enough to retire?" reel (₹33,333/month at 4%), 24 Dec 2026
+    dm: |
+      Hi! 👋 Here's the ₹1 crore retirement sheet (what it pays at 4%, 3.5% and 3%, the 6% inflation table, and how much you need for your monthly spend):
+      https://github.com/moneyincloud/reels/blob/main/guides/one-crore-retirement.md
+      Use your own spend in the year you stop working, and plan with the lower rate.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"

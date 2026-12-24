@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2406,6 +2406,21 @@
    "thumb_theme": "maroon",
    "scheduled": "2026-12-31 10:00 IST",
    "queue_id": "sc250-2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "onecrore",
+   "topic": "Is ₹1 crore enough to retire? 4% rule = ₹33,333/month; 6% inflation; 3% = ₹25,000/month; ₹50k/month needs ₹1.5-2 crore",
+   "voice": "af_heart",
+   "length_s": 42.0,
+   "data_sources": [
+    "William Bengen, Journal of Financial Planning 1994 (via Wikipedia 4% rule)",
+    "Outlook Money, The 25X rule: why it might fail you in India, 31 Jul 2026",
+    "Business Today, inflation target 4% with 2-6% band, 25 Mar 2026"
+   ],
+   "comment_keyword": "CRORE",
+   "queue_id": "onecrore-2026-12-24",
+   "status": "held for owner slot (approved: false)"
   }
  ],
  "next_ideas": [
