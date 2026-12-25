@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2420,6 +2420,20 @@
    ],
    "comment_keyword": "CRORE",
    "queue_id": "onecrore-2026-12-24",
+   "status": "held for owner slot (approved: false)"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "edu2040",
+   "topic": "Your child's college fee in 2040: ₹10 lakh IIT degree -> ₹38 lakh at 10% (₹49 lakh at 12%); SIP ₹8,700/month now vs ₹19,500 if 5 yrs late",
+   "voice": "am_michael",
+   "length_s": 43.1,
+   "data_sources": [
+    "News24, IIT fees in 2026 (21 Apr 2026): IIT Delhi ₹10,34,550 4-yr total",
+    "Kotak Mutual Fund blog, education inflation (12 Feb 2026): ~10-12%/yr vs CPI 5-6%"
+   ],
+   "comment_keyword": "COLLEGE",
+   "queue_id": "edu2040-2026-12-25",
    "status": "held for owner slot (approved: false)"
   }
  ],

@@ -234,3 +234,13 @@ rules:
       Use your own spend in the year you stop working, and plan with the lower rate.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: college-fee-2040-sheet
+    enabled: true
+    keywords: ["COLLEGE"]
+    reels: [edu2040-2026-12-25]   # 43-second "Your child's college fee in 2040" reel (₹10 lakh IIT degree -> ₹38 lakh at 10%), 25 Dec 2026
+    dm: |
+      Hi! 👋 Here's the college fee 2040 sheet (today's IIT fees, the 8/10/12% inflation table, and the monthly SIP for your target):
+      https://github.com/moneyincloud/reels/blob/main/guides/college-fee-2040.md
+      Use the fee of the course you have in mind, and start the SIP early.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"
