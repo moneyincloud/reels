@@ -5674,6 +5674,10 @@
    "url": "https://youtube.com/shorts/d4nKxcgv_BI",
    "publish_at": "2026-12-29T14:00:00Z",
    "at": "2026-12-24T00:56:28.552389+05:30"
+  },
+  "youtube_thumb": {
+   "ok": true,
+   "at": "2026-12-25T23:04:31.319973+05:30"
   }
  },
  "weddingsip-2026-12-19": {
@@ -5682,6 +5686,10 @@
    "url": "https://youtube.com/shorts/qF5TaJ6xsU4",
    "publish_at": "2026-12-30T14:00:00Z",
    "at": "2026-12-24T00:56:34.676504+05:30"
+  },
+  "youtube_thumb": {
+   "ok": true,
+   "at": "2026-12-25T23:04:33.630366+05:30"
   }
  },
  "licvssip-2026-12-20": {
@@ -5690,6 +5698,10 @@
    "url": "https://youtube.com/shorts/VdG-Pcv_GIQ",
    "publish_at": "2026-12-31T14:00:00Z",
    "at": "2026-12-24T00:56:39.104162+05:30"
+  },
+  "youtube_thumb": {
+   "ok": true,
+   "at": "2026-12-25T23:04:35.892319+05:30"
   }
  },
  "quiz10l-2026-12-22": {
@@ -5830,16 +5842,67 @@
    "at": "2026-12-24T22:06:16.751103+05:30"
   }
  },
- "sancode-2026-12-30": {},
- "div430-2026-12-30": {},
- "norival-2026-12-31": {},
- "rockets-2026-12-31": {},
- "sc250-2026-12-31": {},
+ "sancode-2026-12-30": {
+  "youtube": {
+   "video_id": "q_VZwdjuA_4",
+   "url": "https://youtube.com/shorts/q_VZwdjuA_4",
+   "publish_at": "2026-12-30T11:30:00Z",
+   "at": "2026-12-25T23:03:57.229572+05:30"
+  }
+ },
+ "div430-2026-12-30": {
+  "youtube": {
+   "video_id": "IIW0KoxJcvg",
+   "url": "https://youtube.com/shorts/IIW0KoxJcvg",
+   "publish_at": "2026-12-30T15:30:00Z",
+   "at": "2026-12-25T23:04:01.761421+05:30"
+  }
+ },
+ "norival-2026-12-31": {
+  "youtube": {
+   "video_id": "PIpIByfCvrI",
+   "url": "https://youtube.com/shorts/PIpIByfCvrI",
+   "publish_at": "2026-12-31T07:00:00Z",
+   "at": "2026-12-25T23:04:07.469423+05:30"
+  }
+ },
+ "rockets-2026-12-31": {
+  "youtube": {
+   "video_id": "hPEAElt9AXQ",
+   "url": "https://youtube.com/shorts/hPEAElt9AXQ",
+   "publish_at": "2026-12-31T11:30:00Z",
+   "at": "2026-12-25T23:04:12.547818+05:30"
+  }
+ },
+ "sc250-2026-12-31": {
+  "youtube": {
+   "video_id": "yDBQdy030pY",
+   "url": "https://youtube.com/shorts/yDBQdy030pY",
+   "publish_at": "2026-12-31T04:30:00Z",
+   "at": "2026-12-25T23:04:18.935830+05:30"
+  }
+ },
  "gold-today-2026-12-24": {
   "instagram": {
    "media_id": "18187348207432112",
    "permalink": "https://www.instagram.com/p/DhUIt54iWaE/",
    "at": "2026-12-24T08:01:59.325344+05:30"
+  }
+ },
+ "top-gainers-this-week-nifty-large-mid-smallcap-2026-12-24": {
+  "youtube": {
+   "video_id": "XduG5dgSXIw",
+   "url": "https://youtube.com/shorts/XduG5dgSXIw",
+   "publish_at": "2026-12-26T01:30:00Z",
+   "at": "2026-12-25T23:04:24.388475+05:30"
+  }
+ },
+ "top-losers-this-week-nifty-large-mid-smallcap-2026-12-24": {
+  "youtube": {
+   "video_id": "tB1opog3HsM",
+   "url": "https://youtube.com/shorts/tB1opog3HsM",
+   "publish_at": "2026-12-26T03:30:00Z",
+   "at": "2026-12-25T23:04:29.253900+05:30"
   }
  }
 }
