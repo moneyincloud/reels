@@ -2435,6 +2435,25 @@
    "comment_keyword": "COLLEGE",
    "queue_id": "edu2040-2026-12-25",
    "status": "held for owner slot (approved: false)"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "weekmov-2026-12-25",
+   "tag": "movers-weekly",
+   "topic": "Top 10 weekly gainers/losers 21–24 Dec 2026 (Nifty 100/Midcap 150/Smallcap 250): top gainer Belrise Industries +21.64%, top loser Capri Global Capital −16.16%; Nifty 50 −1.74%",
+   "voices": "gain=male(am_michael), loss=female(af_heart)",
+   "length_s": {
+    "gain": 41.2,
+    "loss": 38.8
+   },
+   "data": "INDmoney 1week candles (lookback 14d), 500/500 constituents, 4 sessions (18 Dec close → 24 Dec close; 25 Dec Christmas holiday); 6 extremes (Belrise, SJVN, Jubilant Ingrevia, Capri Global, Vedanta Oil and Gas, Doms) spot-checked vs 1day candles, all match; no move >40%. Pending: HEGAM→DHOOTTRANS in Smallcap 250 effective 31 Dec 2026 (HEGAM still in this run, #4 loser in smallcaps)",
+   "status": "queued",
+   "scheduled": "2026-12-26 07:00 IST gainers, 09:00 IST losers (autopost queue, standing order 16 Nov 2026)",
+   "queue_id": [
+    "top-gainers-this-week-nifty-large-mid-smallcap-2026-12-24",
+    "top-losers-this-week-nifty-large-mid-smallcap-2026-12-24"
+   ],
+   "files": "autopost/media/top-{gainers,losers}-this-week-nifty-large-mid-smallcap-2026-12-24*; data studio/weekmov/history/week_2026-12-25"
   }
  ],
  "next_ideas": [
