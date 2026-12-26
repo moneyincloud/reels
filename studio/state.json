@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2454,6 +2454,25 @@
     "top-losers-this-week-nifty-large-mid-smallcap-2026-12-24"
    ],
    "files": "autopost/media/top-{gainers,losers}-this-week-nifty-large-mid-smallcap-2026-12-24*; data studio/weekmov/history/week_2026-12-25"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "penny15_1226",
+   "tag": "penny-weekly",
+   "topic": "15 Penny Stocks of the Week 21–24 Dec 2026 (Nifty 500 under ₹50, 4 sessions, 25 Dec holiday): only 1 of 15 rose; Yes Bank +5.97% (slightly down going into Thursday, then +6.61% on Thu 24 Dec alone; same last-day pattern as last week); worst Vedanta Oil & Gas −11.84% (−7.68% on Mon 21 Dec); Suzlon back in, Central Bank out; all 15 below 1-yr high (Reliance Power −60.5%)",
+   "series": "15 Penny Stocks of the Week",
+   "angle": "numbered (1 of 15 / one-day mystery)",
+   "style": "doodle HyperFrames (motion/penny15) + camera moves, no subtitles",
+   "voice": "af_heart",
+   "length_s": 81.9,
+   "hook": "Only one of fifteen penny stocks rose this week. You won't guess when it moved.",
+   "hook_score": 76.6,
+   "thumb_theme": "blue",
+   "data": "studio/weekmov CSVs (movers run 25 Dec, INDmoney 1week candles, 4 sessions 18 Dec close → 24 Dec close); 52w high + mcap from get_indian_stocks_details (24 Dec close, all 15 closes match); YESBANK/VOGL spot-checked vs 1day candles",
+   "status": "queued",
+   "scheduled": "2026-12-26 12:00 IST IG reel + trial + story 13:00 + YT Short (own auto-poster)",
+   "queue_id": "penny15-weekly-2026-12-26",
+   "files": "autopost/media/15-penny-stocks-this-week-india-21-24-dec-2026*"
   }
  ],
  "next_ideas": [
