@@ -1,0 +1,167 @@
+[
+ {
+  "name": "Yes Bank",
+  "symbol": "YESBANK",
+  "ind_key": "INDS02937",
+  "prev": 18.58,
+  "close": 19.69,
+  "week_pct": 5.97,
+  "hi52": 25.78,
+  "mcap_cr": 61813.13,
+  "below_hi": -23.6
+ },
+ {
+  "name": "Bharat Coking Coal",
+  "symbol": "BHARATCOAL",
+  "ind_key": "INDS40658",
+  "prev": 28.67,
+  "close": 28.5,
+  "week_pct": -0.59,
+  "hi52": 45.09,
+  "mcap_cr": 13272.45,
+  "below_hi": -36.8
+ },
+ {
+  "name": "Vodafone Idea",
+  "symbol": "IDEA",
+  "ind_key": "INDS03017",
+  "prev": 11.05,
+  "close": 10.83,
+  "week_pct": -1.99,
+  "hi52": 15.79,
+  "mcap_cr": 117335.51,
+  "below_hi": -31.4
+ },
+ {
+  "name": "UCO Bank",
+  "symbol": "UCOBANK",
+  "ind_key": "INDS02381",
+  "prev": 23.23,
+  "close": 22.6,
+  "week_pct": -2.71,
+  "hi52": 31.25,
+  "mcap_cr": 28339.4,
+  "below_hi": -27.7
+ },
+ {
+  "name": "IRB Infra",
+  "symbol": "IRB",
+  "ind_key": "INDS03137",
+  "prev": 16.13,
+  "close": 15.63,
+  "week_pct": -3.1,
+  "hi52": 23.95,
+  "mcap_cr": 18877.91,
+  "below_hi": -34.7
+ },
+ {
+  "name": "Tata Teleservices",
+  "symbol": "TTML",
+  "ind_key": "INDS01930",
+  "prev": 30.58,
+  "close": 29.48,
+  "week_pct": -3.6,
+  "hi52": 53.14,
+  "mcap_cr": 5763.13,
+  "below_hi": -44.5
+ },
+ {
+  "name": "Vedanta Power",
+  "symbol": "VEDPOWER",
+  "ind_key": "INDS43055",
+  "prev": 32.48,
+  "close": 31.22,
+  "week_pct": -3.88,
+  "hi52": 49.88,
+  "mcap_cr": 12208.23,
+  "below_hi": -37.4
+ },
+ {
+  "name": "Reliance Power",
+  "symbol": "RPOWER",
+  "ind_key": "INDS01338",
+  "prev": 15.93,
+  "close": 15.28,
+  "week_pct": -4.08,
+  "hi52": 38.7,
+  "mcap_cr": 6319.46,
+  "below_hi": -60.5
+ },
+ {
+  "name": "Ola Electric",
+  "symbol": "OLAELEC",
+  "ind_key": "INDS32068",
+  "prev": 29.98,
+  "close": 28.56,
+  "week_pct": -4.74,
+  "hi52": 49.05,
+  "mcap_cr": 14276.23,
+  "below_hi": -41.8
+ },
+ {
+  "name": "Indian Overseas Bank",
+  "symbol": "IOB",
+  "ind_key": "INDS00229",
+  "prev": 29.35,
+  "close": 27.79,
+  "week_pct": -5.32,
+  "hi52": 38.02,
+  "mcap_cr": 53514.06,
+  "below_hi": -26.9
+ },
+ {
+  "name": "Trident",
+  "symbol": "TRIDENT",
+  "ind_key": "INDS00196",
+  "prev": 26.01,
+  "close": 24.46,
+  "week_pct": -5.96,
+  "hi52": 30.94,
+  "mcap_cr": 12464.71,
+  "below_hi": -20.9
+ },
+ {
+  "name": "JP Power",
+  "symbol": "JPPOWER",
+  "ind_key": "INDS02953",
+  "prev": 11.69,
+  "close": 10.92,
+  "week_pct": -6.59,
+  "hi52": 24.5,
+  "mcap_cr": 7483.98,
+  "below_hi": -55.4
+ },
+ {
+  "name": "Vedanta Iron & Steel",
+  "symbol": "VISL",
+  "ind_key": "INDS43035",
+  "prev": 22.23,
+  "close": 20.72,
+  "week_pct": -6.79,
+  "hi52": 44.78,
+  "mcap_cr": 8102.32,
+  "below_hi": -53.7
+ },
+ {
+  "name": "Suzlon Energy",
+  "symbol": "SUZLON",
+  "ind_key": "INDS02952",
+  "prev": 33.46,
+  "close": 31.0,
+  "week_pct": -7.35,
+  "hi52": 60.45,
+  "mcap_cr": 42274.41,
+  "below_hi": -48.7
+ },
+ {
+  "name": "Vedanta Oil & Gas",
+  "symbol": "VOGL",
+  "ind_key": "INDS43040",
+  "prev": 26.68,
+  "close": 23.52,
+  "week_pct": -11.84,
+  "hi52": 47.6,
+  "mcap_cr": 9197.23,
+  "below_hi": -50.6
+ }
+]
