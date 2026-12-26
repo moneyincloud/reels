@@ -2985,6 +2985,14 @@
    "error": null,
    "api": "https://graph.facebook.com/v23.0",
    "at": "2026-12-26T17:47:08.504225+05:30"
+  },
+  "2026-12-26T19:46:30.595495+05:30": {
+   "ok": true,
+   "username": "moneyincloud",
+   "media_count": 252,
+   "error": null,
+   "api": "https://graph.facebook.com/v23.0",
+   "at": "2026-12-26T19:46:30.595495+05:30"
   }
  },
  "tax-gst-carousel-2026-11-13": {
@@ -5656,6 +5664,15 @@
   "youtube_thumb": {
    "ok": true,
    "at": "2026-12-23T17:17:35.466712+05:30"
+  },
+  "instagram": {
+   "media_id": "17883019833636841",
+   "permalink": "https://www.instagram.com/reel/Dhard2Bzpoy/",
+   "at": "2026-12-26T21:01:50.906161+05:30"
+  },
+  "instagram_story": {
+   "media_id": "18099421736661082",
+   "at": "2026-12-26T21:02:09.380487+05:30"
   }
  },
  "under20c-2026-12-27": {
@@ -5850,6 +5867,11 @@
    "url": "https://youtube.com/shorts/HD4-Ls4tQZk",
    "publish_at": "2026-12-26T15:30:00Z",
    "at": "2026-12-24T22:05:11.490806+05:30"
+  },
+  "instagram": {
+   "media_id": "18243040948321663",
+   "permalink": "https://www.instagram.com/reel/Dharo20oePW/",
+   "at": "2026-12-26T21:03:26.026853+05:30"
   }
  },
  "quota1-2026-12-27": {
