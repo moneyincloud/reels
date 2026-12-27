@@ -244,3 +244,13 @@ rules:
       Use the fee of the course you have in mind, and start the SIP early.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: tax-regime-sheet
+    enabled: true
+    keywords: ["REGIME"]
+    reels: [regime-2026-12-27]   # 42-second "Old vs new tax regime at ₹10/15/20 lakh" reel (new ₹97,500 vs old ₹2.03 lakh at ₹15 lakh), 27 Dec 2026
+    dm: |
+      Hi! 👋 Here's the old vs new tax regime sheet (FY 2026-27 slabs, tax at 10 salaries, and a box to add up your own deductions):
+      https://github.com/moneyincloud/reels/blob/main/guides/old-vs-new-tax-regime.md
+      Add up your deductions and compare with the break-even number for your salary.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"

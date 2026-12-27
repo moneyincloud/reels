@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2473,6 +2473,21 @@
    "scheduled": "2026-12-26 12:00 IST IG reel + trial + story 13:00 + YT Short (own auto-poster)",
    "queue_id": "penny15-weekly-2026-12-26",
    "files": "autopost/media/15-penny-stocks-this-week-india-21-24-dec-2026*"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "regime",
+   "topic": "Old vs new tax regime FY 2026-27 at ₹10/15/20 lakh salary: new ₹0/₹97,500/₹1.92 L vs old (80C+80D) ₹70,200/₹2.03 L/₹3.59 L; old wins only above ₹4.5/5.4/7.1 L deductions",
+   "voice": "am_michael",
+   "length_s": 42.3,
+   "data_sources": [
+    "Business Today, Tax slabs FY 2026-27 after Budget 2026 (1 Feb 2026): slabs unchanged, new regime 87A to ₹12 L, std ded ₹75,000",
+    "ClearTax tax guide: old regime std ded ₹50,000, 87A ₹5 L, 4% cess",
+    "Own calculation"
+   ],
+   "comment_keyword": "REGIME",
+   "queue_id": "regime-2026-12-27",
+   "status": "held for owner slot (approved: false)"
   }
  ],
  "next_ideas": [
