@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2488,6 +2488,28 @@
    "comment_keyword": "REGIME",
    "queue_id": "regime-2026-12-27",
    "status": "held for owner slot (approved: false)"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "divwk_1227",
+   "tag": "dividend-weekly",
+   "topic": "Dividend Week Ahead 28 Dec 2026–1 Jan 2027: 4 NSE mainboard stocks >₹1,000 Cr go ex-dividend (interim FY27; this-payout yield on 24 Dec close, INDmoney; 25 Dec holiday): Indian Oil ₹3.00 ex 30 Dec 2.05% (₹146.69), Ircon ₹2.00 ex 31 Dec 1.88% (₹106.16), Can Fin Homes ₹8.50 ex 29 Dec 1.12% (₹755.85), RVNL ₹1.00 ex 31 Dec 0.54% (₹183.50); IRCTC board 28 Dec, record date 1 Jan if declared (amount unknown, not in table). Ex-dates: Upstox (BSE data) 27 Dec + The Hawk 26 Dec; amounts/record dates: Business Today, Angel One, HDFC Sky 23–25 Dec; Arthneeti (NSE list) confirms Can Fin + IOC",
+   "stocks": [
+    "Indian Oil",
+    "Ircon International",
+    "Can Fin Homes",
+    "RVNL"
+   ],
+   "angle": "result-first",
+   "hook": "Four dividends this week, and nobody tells you the best is just two percent.",
+   "hook_score": 81.6,
+   "style": "HyperFrames divi6ta template (motion/divwk_1227) + camera moves, no subtitles",
+   "voice": "af_heart",
+   "length_s": 62.2,
+   "thumb_theme": "green",
+   "queue_id": "dividend-week-ahead-28-dec-2026-1-jan-2027",
+   "scheduled": "2026-12-27 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
+   "files": "autopost/media/dividend-week-ahead-28-dec-1-jan-2027-indian-oil-ircon-can-fin-rvnl*"
   }
  ],
  "next_ideas": [
