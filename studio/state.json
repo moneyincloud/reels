@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2550,6 +2550,25 @@
    ],
    "queue_id": "sip10k-2026-12-28",
    "status": "held (approved: false) - 28 Dec already has 6 IG posts and 19:30 taken"
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "kt8",
+   "tag": "kings-treasury",
+   "episode": 8,
+   "topic": "King's Treasury Ep 8 'The Wizard's Promise': investment scams / guaranteed returns; story: wizard promises to double Veeran's gold in a month, 100-coin test pays 10 coins 'profit' (his own coins), friends rush into the secret group, Veeran hands over 1,000 coins, tent empty; Mathi: doubling monthly = +100%/month vs Selvan's shop ~15/100 a year; real: Indians lost ₹22,495 crore to cyber fraud in 2025, investment scams 76% of losses (MHA data via ThePrint, 21 Feb 2026); SEBI caution on invite-only WhatsApp tip groups (23 Oct 2026, YourStory)",
+   "hook": "Never trust a guaranteed double. The wizard's first payout was Veeran's own gold.",
+   "hook_score": 86.8,
+   "voice": "am_michael",
+   "length_s": 87.2,
+   "style": "PCJ paper collage finish on the seeds/kt3-kt7 storybook engine (collage cards, stamps, receipt, counter, donut, slam text, whip transitions, pcj2 sound bed), no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "next": "Ep 9: Rice on the Chessboard",
+   "status": "queued",
+   "scheduled": "2026-12-28 19:30 IST IG reel + trial + story 20:30 + YT Short (autopost kt8-2026-12-28; moved from 18:00 because trap44 IG reel is at 17:00; goldnifty also at 19:30)",
+   "queue_id": "kt8-2026-12-28",
+   "files": "autopost/media/kings-treasury-ep8-wizards-promise-investment-scams-guaranteed-returns*"
   }
  ],
  "next_ideas": [
