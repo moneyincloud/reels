@@ -254,3 +254,13 @@ rules:
       Add up your deductions and compare with the break-even number for your salary.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: sip-10k-sheet
+    enabled: true
+    keywords: ["SIP"]
+    reels: [sip10k-2026-12-28]   # 37-second "What ₹10,000 a month becomes in 5-25 years" reel (₹1.9 crore at an assumed 12%), 28 Dec 2026
+    dm: |
+      Hi! 👋 Here's the SIP sheet (₹10,000 a month at 8/10/12% for 5-30 years, other amounts, and today's-money values):
+      https://github.com/moneyincloud/reels/blob/main/guides/sip-10000-a-month.md
+      All returns are illustrations, not guaranteed.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"

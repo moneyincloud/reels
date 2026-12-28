@@ -2256,3 +2256,19 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+
+- id: sip10k-2026-12-28
+  approved: false   # HELD for owner: 28 Dec IG already has 6 posts (gold carousel 08:00, IPO reel 10:00, inoxsun 12:30, trap44 17:00, goldnifty 19:30, yearhigh 21:00; owner chats 24 Dec 2026) and the 19:30 slot is taken; max 2 IG posts a day (1 Dec rule). Built under the 30 Nov 2026 standing order ("create all the reels and schedule it till Dec end each day"); owner to pick a slot (evergreen SIP topic, fits early Jan).
+  publish_at: 2026-12-28 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: what-10000-a-month-sip-becomes-in-5-to-25-years.mp4
+  yt_video: what-10000-a-month-sip-becomes-in-5-to-25-years.mp4
+  cover: what-10000-a-month-sip-becomes-in-5-to-25-years-cover.jpg
+  story: what-10000-a-month-sip-becomes-in-5-to-25-years-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹1.9 crore. That's what ₹10,000 a month could become in 25 years, at an assumed 12% a year 📈\n\n🗓️ 5 years: ₹8.25 lakh (you put in ₹6 lakh)\n🗓️ 10 years: ₹23.2 lakh (₹12 lakh in)\n🗓️ 15 years: ₹50.5 lakh (₹18 lakh in)\n🗓️ 20 years: ₹99.9 lakh (₹24 lakh in)\n🗓️ 25 years: ₹1.90 crore (₹30 lakh in)\n\n💡 The last 5 years alone add about ₹90 lakh, more than the first 15 years built.\n\n⚠️ 12% is not guaranteed. And with prices rising 6% a year, ₹1.9 crore in 25 years is worth about ₹44 lakh in today's money.\n\n📤 Send this to the friend who keeps saying \"I'll start next year\".\n💬 Comment SIP and I'll DM you the sheet (8%, 10%, 12% and other amounts).\n\nIllustration, not guaranteed: 12% a year taken as 1% a month, ₹10,000 at the start of each month, before tax and fund costs. Our maths.\nWhy 12%? Nifty 500 TRI 20-year SIP return was 13.19% to 11 Feb 2026 (Business Today, 14 Feb 2026). Past returns are not a promise.\nMutual funds carry market risk. Not financial advice. Education only. AI-assisted voice and animation.\n\n#sip #mutualfunds #sipcalculator #personalfinance #moneyincloud"
+  first_comment: "When did you start your first SIP, or is it still \"next year\"? Comment SIP for the sheet 👇"
+  yt_title: "₹10,000 a Month SIP: What It Becomes in 5 to 25 Years #shorts"
+  yt_description: "Rs 10,000 a month SIP at an assumed 12% a year (illustration, not guaranteed):\n5 years: Rs 8.25 lakh (Rs 6 lakh invested)\n10 years: Rs 23.2 lakh (Rs 12 lakh)\n15 years: Rs 50.5 lakh (Rs 18 lakh)\n20 years: Rs 99.9 lakh (Rs 24 lakh)\n25 years: Rs 1.90 crore (Rs 30 lakh)\nThe last 5 years add about Rs 90 lakh, more than the first 15 years built. At 6% inflation, Rs 1.9 crore in 25 years is about Rs 44 lakh in today's money.\nMaths: 12% a year taken as 1% a month, invested at the start of each month, before tax and fund costs. Our calculation.\nWhy 12%? Nifty 500 TRI 20-year SIP return was 13.19% to 11 Feb 2026 (Business Today, 14 Feb 2026). Past returns are not a promise.\nFull sheet: https://github.com/moneyincloud/reels/blob/main/guides/sip-10000-a-month.md\nSend this to the friend who keeps saying they will start next year.\nMutual funds carry market risk. Not financial advice. Education only."
+  yt_tags: ["sip calculator", "10000 sip for 25 years", "sip returns", "mutual fund sip", "power of compounding", "sip 12 percent", "personal finance india", "moneyincloud"]

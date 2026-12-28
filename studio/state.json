@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2536,6 +2536,20 @@
    "files": "autopost/media/ipos-this-week-oswal-cables-shriram-food-transline-technologies-price-band-28-dec-2026*",
    "carousel": "none (December carousels already queued)",
    "youtube": "https://youtube.com/shorts/uUfe6tbWK1k"
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "sip10k",
+   "topic": "What ₹10,000 a month SIP becomes in 5-25 years at an assumed 12% (1%/month): ₹8.25 L / ₹23.2 L / ₹50.5 L / ₹99.9 L / ₹1.90 Cr on ₹6-30 L invested; last 5 yrs add ~₹90 L; ~₹44 L in today's money at 6% inflation. Comment SIP sheet.",
+   "voice": "af_heart",
+   "length_s": 36.6,
+   "data_sources": [
+    "SIP maths: our calculation (12%/yr = 1%/month, start of month)",
+    "Business Today, 'Do SIPs really work long term?' (14 Feb 2026): Nifty 500 TRI 20-yr SIP return 13.19% to 11 Feb 2026",
+    "Inflation 6%/yr: assumption, labelled"
+   ],
+   "queue_id": "sip10k-2026-12-28",
+   "status": "held (approved: false) - 28 Dec already has 6 IG posts and 19:30 taken"
   }
  ],
  "next_ideas": [
