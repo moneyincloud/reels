@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2510,6 +2510,31 @@
    "queue_id": "dividend-week-ahead-28-dec-2026-1-jan-2027",
    "scheduled": "2026-12-27 18:00 IST IG reel + trial + story 19:00 + YT Short (own auto-poster)",
    "files": "autopost/media/dividend-week-ahead-28-dec-1-jan-2027-indian-oil-ircon-can-fin-rvnl*"
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "ipo1228",
+   "tag": "ipo-upcoming",
+   "ipos": [
+    "Oswal Cables",
+    "Shriram Food Industry",
+    "Transline Technologies"
+   ],
+   "topic": "IPOs this week 28-30 Dec 2026 (all 3 mainboard, tentative listing 4 Jan 2027): Oswal Cables (Jaipur; conductors/cables up to 765 kV; ₹435 cr = ₹300 fresh + ₹135 OFS; band ₹100-106; lot 141; exports 67% of Apr-Sep 2026 sales, ~half to North America), Shriram Food Industry (Nagpur+Kachchh; B2B rice exporter; ₹150.43 cr = ₹120.79 fresh + ₹29.64 OFS; band ₹52-57; lot 260; exports 87% FY26, 21 countries; China 16.59% FY26, registration suspended Mar 2026), Transline Technologies (New Delhi; CCTV/biometrics/IT; ₹429.07 cr 100% OFS; band ₹252-265; lot 56; govt 93.34% of order book Jun 2026). Combined OFS ₹593.71 of ₹1,014.50 cr = 58.5%. SME skipped: Conceptia Technologies.",
+   "angle": "myth-busting (your IPO money funds the company?) / fresh vs OFS reveal",
+   "hook": "Three IPOs open today. You think your money funds them? Fifty nine percent doesn't.",
+   "hook_score": 78.7,
+   "voice": "am_michael",
+   "length_s": 89.2,
+   "style": "PCJ paper collage (ipo1228.py from ipo1221/pcj2): drawn cable drum/pylon/solar/train, rice bowl/sack/grain, CCTV/fingerprint/server icons; world maps Jaipur→N America/Middle East/Africa and Nagpur→Singapore/Dubai/Africa/Russia/China(X); India map New Delhi; fresh-vs-OFS bars; cheat sheet; no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "Business Today + 5paisa 22 Dec 2026; Univest 24 Dec 2026; Ventura 24 Dec 2026; Paytm Money 22 Dec 2026; news24 24 Dec 2026; multibagg.ai 22 Dec 2026; ipocentral RHP review; Chittorgarh DRHP pages; HDFC Sky; NiftyTrader 26 Dec 2026",
+   "status": "queued",
+   "scheduled": "2026-12-28 10:00 IST IG reel + trial + story 11:00 + YT Short (own auto-poster)",
+   "queue_id": "ipo-upcoming-2026-12-28",
+   "files": "autopost/media/ipos-this-week-oswal-cables-shriram-food-transline-technologies-price-band-28-dec-2026*",
+   "carousel": "none (December carousels already queued)"
   }
  ],
  "next_ideas": [
