@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2569,6 +2569,23 @@
    "scheduled": "2026-12-28 19:30 IST IG reel + trial + story 20:30 + YT Short (autopost kt8-2026-12-28; moved from 18:00 because trap44 IG reel is at 17:00; goldnifty also at 19:30)",
    "queue_id": "kt8-2026-12-28",
    "files": "autopost/media/kings-treasury-ep8-wizards-promise-investment-scams-guaranteed-returns*"
+  },
+  {
+   "date": "2026-12-29",
+   "slug": "mistakes20s",
+   "topic": "5 money mistakes in your 20s that cost lakhs (countdown): #5 card minimum due (₹50k bill -> ₹83,009 paid in 3 yrs, ₹24,161 still owed), #4 7-yr car loan (+₹1.44 L interest vs 4-yr, ₹8.98 L Swift), #3 endowment as investment (~₹10 L less than term + SIP), #2 bad credit score (up to ₹13.2 L more interest, ₹50 L home loan 7.40% vs 9.15%), #1 SIP at 30 not 25 (₹10k/month to 60 at 12% illustration: ₹3.53 Cr vs ₹6.50 Cr, gap ₹2.97 Cr). Comment TWENTIES sheet.",
+   "voice": "af_heart",
+   "length_s": 44.0,
+   "data_sources": [
+    "Upstox credit card interest rates (7 Dec 2026); Business Standard SBI Card minimum-due formula (17 Jun 2025)",
+    "Autocar India Swift ZXI Chennai on-road ₹8,98,083 (7 Dec 2026); Upstox car loan rates (4 Dec 2026)",
+    "CNBCTV18 via GoCredit typical endowment return 4-6% (23 Jun 2026); Ditto term premium ₹12,683/yr (13 Oct 2026)",
+    "Bank of Baroda floating home loan 7.40%-9.15% (w.e.f. 5 Dec 2026)",
+    "Business Today Nifty 500 TRI 20-yr SIP return 13.19% (14 Feb 2026)",
+    "EMI/SIP/card maths: our calculation"
+   ],
+   "queue_id": "mistakes20s-2026-12-29",
+   "status": "held (approved: false) - 29 Dec already has 6 IG posts and 19:30 taken (citysplit)"
   }
  ],
  "next_ideas": [

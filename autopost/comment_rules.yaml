@@ -264,3 +264,13 @@ rules:
       All returns are illustrations, not guaranteed.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: mistakes-20s-sheet
+    enabled: true
+    keywords: ["TWENTIES"]
+    reels: [mistakes20s-2026-12-29]   # 44-second "5 money mistakes in your 20s" countdown reel (₹2.97 crore SIP delay at an assumed 12%), 29 Dec 2026
+    dm: |
+      Hi! 👋 Here's the 5 mistakes sheet (the maths behind each ₹ number, plus the fix for each one):
+      https://github.com/moneyincloud/reels/blob/main/guides/money-mistakes-in-your-20s.md
+      Returns are illustrations, not guaranteed.
+      — @moneyincloud
+    public_reply: "Sent you the sheet in DMs 📩"
