@@ -274,3 +274,13 @@ rules:
       Returns are illustrations, not guaranteed.
       — @moneyincloud
     public_reply: "Sent you the sheet in DMs 📩"
+  - id: upi-scams-checklist
+    enabled: true
+    keywords: ["SAFE"]
+    reels: [upiscam-2026-12-30]   # 40-second "6 UPI scams in 2026" reel (₹1,701 crore UPI fraud Apr-Nov 2026), 30 Dec 2026
+    dm: |
+      Hi! 👋 Here's the UPI safety checklist (the 6 scams, the rule for each, and what to do in the first hour if you lose money):
+      https://github.com/moneyincloud/reels/blob/main/guides/upi-scams-2026-checklist.md
+      Lost money? Call 1930 or report at cybercrime.gov.in right away.
+      — @moneyincloud
+    public_reply: "Sent you the checklist in DMs 📩"

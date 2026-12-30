@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2612,6 +2612,22 @@
    "queue_id": "ipo-listing-2026-12-30",
    "files": "autopost/media/ipo-listing-report-carlsberg-svatantra-sillverton-hotel-polo-30-dec-2026*",
    "carousel": "none (December carousels already queued)"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "upiscam",
+   "topic": "6 UPI scams in 2026 and how to stay safe: hook ₹1,701.29 crore UPI fraud, 19.45 lakh cases Apr-Nov 2026 (FY27 till Nov). #1 PIN to receive (PIN only sends), #2 QR to get paid (QR only pays), #3 \"sent by mistake\" jumped deposit, #4 screen-sharing app, #5 fake helpline from Google search, #6 not checking the receiver name; lost money -> 1930 / cybercrime.gov.in. Comment SAFE checklist.",
+   "voice": "af_heart",
+   "length_s": 39.5,
+   "data_sources": [
+    "Ministry of Finance (MoS Pankaj Chaudhary) Lok Sabha written reply 21 Dec 2026, via IANS/Free Press Journal and Inc42: FY27 till Nov 19.45 lakh cases ₹1,701.29 cr; FY26 17.25 lakh ₹1,300.43 cr",
+    "NPCI UPI Safety Shield page",
+    "RBI BE(A)WARE booklet (modus operandi of financial fraudsters)",
+    "Outlook Money 12 Oct 2026: SBI jumped deposit warning",
+    "PIB/MHA 28 Jul 2026: CFCFRMS 2.0, helpline 1930, ₹11,158 cr saved to 30 Jun 2026"
+   ],
+   "queue_id": "upiscam-2026-12-30",
+   "status": "held (approved: false) - 30 Dec already has 7 IG posts and 19:30 taken (weddingsip)"
   }
  ],
  "next_ideas": [
