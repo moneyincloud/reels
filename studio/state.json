@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2586,6 +2586,32 @@
    ],
    "queue_id": "mistakes20s-2026-12-29",
    "status": "held (approved: false) - 29 Dec already has 6 IG posts and 19:30 taken (citysplit)"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "ipo1230",
+   "tag": "ipo-listing",
+   "ipos": [
+    "Carlsberg India",
+    "Svatantra Microfin",
+    "Sillverton Industries",
+    "Hotel Polo Towers"
+   ],
+   "topic": "IPO listing report (mainboard listings 23-24 Dec 2026, issue vs NSE open vs day-1 close vs 29 Dec close): Carlsberg 64.75x (QIB 178.00x) ₹425 → ₹509 (+19.8%) → ₹503.80 (+18.5%) → ₹505 (+18.8%); Svatantra 2.31x (QIB 5.06x) ₹110 → ₹112 (+1.8%) → ₹112.45 (+2.2%) → ₹108.01 (-1.8%); Sillverton 7.48x (QIB 3.23x, NII 16.18x) ₹72 → ₹71 (-1.4%) → ₹73.39 (+1.9%) → ₹68.71 (-4.6%); Hotel Polo Towers 1.09x (QIB 2.14x, retail 0.35x) ₹268 → ₹240 (-10.4%) → ₹242 (-9.7%) → ₹229.60 (-14.3%). QIB order = 29 Dec scoreboard order; total subscription did not match. Skipped (smaller): APPL Containers (₹306.72 cr), Ujin Pharma (₹293.02 cr), both listed 24 Dec. Sagar/Supreet/Krishna list 30 Dec (after build).",
+   "angle": "result-first ranking 4→1 / clue reveal (QIB column, one week, not a rule)",
+   "hook": "Booked seven times, still losing. You're watching the wrong IPO number.",
+   "hook_score": 93.8,
+   "voice": "am_michael",
+   "length_s": 89.0,
+   "style": "PCJ paper collage (ipo1230.py from ipo1223/pcj2): scoreboards, rank tags, drawn hotel/paper-box-bottle/bank/beer-mug icons, Carlsberg hand chart from real NSE closes, QIB vs total table, cheat sheet, no subtitles",
+   "thumb_theme": "purple",
+   "follow_overlay": true,
+   "data": "NSE daily OHLC via INDmoney (retrieved 30 Dec 2026 06:42 IST); listing opens + subscription: Groww (Carlsberg 24 Dec, Svatantra 23 Dec, Hotel Polo 24 Dec), 5paisa (Sillverton 23 Dec, Hotel Polo 24 Dec, APPL 22 Dec); HDFC Sky (Ujin); IPO Guru listings week 21-25 Dec",
+   "status": "queued",
+   "scheduled": "2026-12-30 09:00 IST IG reel + trial + story 10:00 + YT Short (own auto-poster); moved from 10:00 because psu100 at 11:00",
+   "queue_id": "ipo-listing-2026-12-30",
+   "files": "autopost/media/ipo-listing-report-carlsberg-svatantra-sillverton-hotel-polo-30-dec-2026*",
+   "carousel": "none (December carousels already queued)"
   }
  ],
  "next_ideas": [
