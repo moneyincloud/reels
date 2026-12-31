@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2628,6 +2628,22 @@
    ],
    "queue_id": "upiscam-2026-12-30",
    "status": "held (approved: false) - 30 Dec already has 7 IG posts and 19:30 taken (weddingsip)"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "year2026",
+   "topic": "2026 in 35 seconds: Rs 1 lakh on 1 Jan 2026 -> US dollar Rs 1,04,228 (+4.2%, USD/INR 89.88 -> 93.68), Nifty 50 Rs 95,978 (-4.0%, 26,129.60 -> 25,078.65; top 26,328.55 2 Jan, low 22,231.80 8 Oct), gold ETF GOLDBEES Rs 91,772 (-8.2%, 110.11 -> 101.05, peak 146.53 29 Jan = +33%); RBI repo 5.25% -> 5.50% (Oct) -> 6.00% (4 Dec): Rs 50 L 20-yr EMI Rs 40,280 -> Rs 42,603 (+Rs 2,324, example 7.50% -> 8.25%, illustration). No comment keyword.",
+   "voice": "am_michael",
+   "length_s": 35.3,
+   "data_sources": [
+    "NSE daily closes NIFTY 50 + GOLDBEES via INDmoney (retrieved 31 Dec 2026 11:42 IST)",
+    "USD/INR 89.88 close 31 Dec 2025 (PTI via Siasat); 93.68 provisional close 30 Dec 2026 (PTI via Shillong Times/Daily Excelsior)",
+    "Rupee record low 96.83 in May 2026 (Free Press Journal, 18 Dec 2026)",
+    "RBI MPC minutes press release 18 Dec 2026: repo 5.50% -> 6.00% (4 Dec), +25 bp in Oct",
+    "EMI maths: our calculation"
+   ],
+   "queue_id": "year2026-2026-12-31",
+   "status": "held (approved: false) - 31 Dec already has 5 IG posts and 19:30 taken (licvssip)"
   }
  ],
  "next_ideas": [

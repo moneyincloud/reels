@@ -2399,3 +2399,19 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+
+- id: year2026-2026-12-31
+  approved: false   # HELD for owner: 31 Dec IG already has 5 posts (gold carousel 08:00, sc250 10:00, norival 12:30, rockets 17:00, licvssip 19:30, all owner-approved 24 Dec) and the 19:30 slot is taken; max 2 IG posts a day (1 Dec rule). Built under the 30 Nov 2026 standing order ("create all the reels and schedule it till Dec end each day"); owner to pick a slot (year review, best posted 31 Dec or 1 Jan).
+  publish_at: 2026-12-31 19:30
+  platforms: [youtube, instagram, instagram_story]
+  media_release: media-2026-12
+  video: 2026-in-35-seconds-nifty-gold-dollar-repo-year-review.mp4
+  yt_video: 2026-in-35-seconds-nifty-gold-dollar-repo-year-review.mp4
+  cover: 2026-in-35-seconds-nifty-gold-dollar-repo-year-review-cover.jpg
+  story: 2026-in-35-seconds-nifty-gold-dollar-repo-year-review-story.jpg
+  story_delay_min: 60
+  ig_caption: "₹95,978. That's what ₹1 lakh put in the Nifty 50 on 1 Jan 2026 is worth today 📉\n\n2026 in 35 seconds, ₹1 lakh on 1 Jan:\n🥇 US dollar: ₹1,04,228 (+4.2%). The rupee slid from ₹89.88 to ₹93.68 per $ (record low ₹96.83 in May).\n🥈 Nifty 50: ₹95,978 (−4.0%). 26,130 to 25,079. Top 26,329 on 2 Jan, low 22,232 on 8 Oct.\n🥉 Gold ETF (GOLDBEES): ₹91,772 (−8.2%), after jumping 33% by 29 Jan.\n🏦 RBI repo: 5.25% to 6.00%. On a ₹50 lakh, 20-year home loan, about ₹2,324 more EMI a month if fully passed on (example 7.50% to 8.25%, illustration).\n\nOne bad year is normal for stocks.\n\n📤 Send this to the friend who checked their portfolio every day this year.\n\nSources: NSE daily closes via INDmoney (31 Dec 2025 to 30 Dec 2026; Nifty is a price index, dividends not included; ETF price includes its expense ratio); rupee closes PTI (31 Dec 2025: 89.88; 30 Dec 2026 provisional: 93.68); record low: Free Press Journal (18 Dec 2026); repo: RBI MPC (Oct and 4 Dec 2026). EMI maths: our calculation. Past returns don't guarantee future returns.\nNot financial advice. Education only. Not a buy/sell call.\n\n#nifty50 #gold #rupee #repo #yearinreview #2026 #stockmarketindia #personalfinance #moneytips #investing #moneyincloud"
+  first_comment: "What beat the dollar in your portfolio this year? 👇"
+  yt_title: "2026 in 35 Seconds: Rs 1 Lakh in Nifty, Gold or Dollars, Who Won? #shorts"
+  yt_description: "Rs 95,978: what Rs 1 lakh put in the Nifty 50 on 1 Jan 2026 is worth today.\nRs 1 lakh on 1 Jan 2026: US dollar Rs 1,04,228 (+4.2%, rupee 89.88 to 93.68 per dollar); Nifty 50 Rs 95,978 (-4.0%, 26,130 to 25,079); gold ETF (GOLDBEES) Rs 91,772 (-8.2%, after +33% by 29 Jan).\nRBI repo rate 5.25% to 6.00%: on a Rs 50 lakh, 20-year home loan about Rs 2,324 more EMI a month if fully passed on (example 7.50% to 8.25%, illustration).\nSources: NSE daily closes via INDmoney (31 Dec 2025 to 30 Dec 2026); rupee closes PTI; record low Free Press Journal; repo RBI MPC. EMI maths: our calculation. Nifty is a price index (dividends not included).\nSend this to the friend who checked their portfolio every day this year.\nNot financial advice. Education only."
+  yt_tags: ["2026 year review", "nifty 2026 return", "gold etf 2026", "rupee vs dollar 2026", "repo rate 2026", "goldbees", "stock market india 2026", "personal finance india", "moneyincloud"]
