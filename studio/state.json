@@ -1,5 +1,5 @@
 {
- "last_voice": "af_heart",
+ "last_voice": "am_michael",
  "history": [
   {
    "date": "2026-10-23",
@@ -2676,6 +2676,31 @@
     "top-losers-december-2026-nifty-large-mid-smallcap"
    ],
    "files": "autopost/media/top-{gainers,losers}-december-2026-nifty-large-mid-smallcap*; data studio/weekmov/history/month_2026-12-31"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "bankfacts1",
+   "tag": "bank-facts",
+   "number": 1,
+   "topic": "Bank unknown facts #1: DICGC deposit insurance is ₹5 lakh per depositor PER BANK (principal + interest), not per account or branch; all savings/FD/RD/current accounts at all branches of one bank added up; example ₹4 L FD + ₹3 L savings = ₹7 L, only ₹5 L insured; joint (different holders/order) and guardian accounts covered separately; check bank on DICGC list; payout within 90 days under All-Inclusive Directions",
+   "sources": [
+    "DICGC FAQs https://dicgc.org.in/FAQs (read 1 Jan 2027)",
+    "DICGC A Guide to Deposit Insurance https://www.dicgc.org.in/node/120",
+    "DICGC information booklet (2025-02)",
+    "Business Standard 4 Feb 2020: ₹5 lakh w.e.f. 4 Feb 2020",
+    "Business Today 31 Dec 2026: still ₹5 lakh, ₹7.5 lakh proposal pending (not notified)"
+   ],
+   "angle": "myth-busting, number-first",
+   "hook": "Five lakh rupees. That's all that's insured in one bank. Not per account, not per branch.",
+   "style": "PCJ paper collage (bankfacts1.py from bankfees), no subtitles",
+   "voice": "am_michael",
+   "length_s": 38.5,
+   "thumb_theme": "navy",
+   "queue_id": "bank-facts-1-2027-01-01",
+   "scheduled": "2027-01-01 18:00 IST",
+   "youtube": "https://youtube.com/shorts/pqSVNjuS0Lg",
+   "files": "autopost/media/bank-unknown-facts-1-deposit-insurance-5-lakh-per-bank*",
+   "status": "queued"
   }
  ],
  "next_ideas": [
