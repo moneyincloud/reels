@@ -215,7 +215,7 @@ def yt_service():
 
 YT_FOOTER = ("🔔 Subscribe for a new episode every week:\n"
              "MON · Upcoming IPOs explained\nWED · IPO listing report (issue price vs listing day)\n"
-             "FRI · Animal Friday money lesson + weekly market recap\nSAT · Top 10 gainers & losers (large, mid, small caps)")
+             "FRI · Bank unknown facts + weekly market recap\nSAT · Top 10 gainers & losers (large, mid, small caps)")
 
 
 def yt_post(entry, dry):

@@ -2554,3 +2554,50 @@
     Month change = 30 Nov close → 31 Dec close. Data: INDmoney.
     Not a buy/sell call. Education only. I may hold some of the stocks named.
   yt_tags: ["top losers december 2026", "stock market india", "nifty 100", "nifty midcap 150", "nifty smallcap 250", "monthly losers", "ambuja cements share", "patanjali foods share", "cupid share", "moneyincloud"]
+
+- id: bank-facts-1-2027-01-01
+  approved: true   # standing order: owner chat 24 Dec 2026 – Bank unknown facts weekly
+  publish_at: 2027-01-01 18:00
+  platforms: [youtube, instagram, instagram_story]
+  video: bank-unknown-facts-1-deposit-insurance-5-lakh-per-bank.mp4
+  yt_video: bank-unknown-facts-1-deposit-insurance-5-lakh-per-bank-yt.mp4
+  cover: bank-unknown-facts-1-deposit-insurance-5-lakh-per-bank-cover.jpg
+  story: bank-unknown-facts-1-deposit-insurance-5-lakh-per-bank-story.jpg
+  story_delay_min: 60
+  ig_caption: |
+    Bank deposit insurance in India is only ₹5 lakh per bank, not per account 🏦
+    Most people think 5 accounts = 5 covers. They don't.
+
+    ✅ DICGC insures up to ₹5,00,000 per depositor, per bank (principal + interest)
+    ✅ Savings, FD, RD and current accounts at ALL branches of one bank are added together
+    ✅ Example: ₹4 L FD in one branch + ₹3 L savings in another = ₹7 L, only ₹5 L insured
+    ✅ Joint accounts with a different set or order of holders, and money held as guardian, get separate cover
+    ✅ If RBI puts a bank under All-Inclusive Directions, DICGC pays within 90 days
+
+    What to do: add up what you hold in each bank, and check your bank is on the DICGC insured list (dicgc.org.in).
+
+    💾 Save this. Send it to someone with all their savings in one bank.
+
+    Source: DICGC FAQs and Guide to Deposit Insurance (dicgc.org.in), read 1 Jan 2027. ₹5 lakh limit since 4 Feb 2020; a higher limit has been proposed but not notified as of 31 Dec 2026.
+    Education only. Rules can change, check with your bank or RBI.
+
+    #DepositInsurance #DICGC #BankingTips #PersonalFinanceIndia #moneyincloud
+    Bank unknown facts #1 · follow for one every Friday
+  first_comment: "Did you know the ₹5 lakh cover was per bank and not per account? Yes or no 👇"
+  yt_title: "Bank Unknown Facts #1: Only ₹5 Lakh Is Insured Per Bank, Not Per Account #shorts"
+  yt_description: |
+    Your bank deposits are insured by DICGC only up to ₹5 lakh per depositor, per bank, principal plus interest.
+    All your savings, FD, RD and current accounts at every branch of one bank are added together.
+    Example: ₹4 lakh FD + ₹3 lakh savings in the same bank = ₹7 lakh, only ₹5 lakh insured.
+    Joint accounts with a different set or order of holders, and money held as guardian, are insured separately.
+    Check your bank is on the DICGC insured list.
+
+    Sources (read 1 Jan 2027):
+    DICGC FAQs: https://dicgc.org.in/FAQs
+    DICGC, A Guide to Deposit Insurance: https://www.dicgc.org.in/node/120
+    RBI FAQ on deposit insurance: https://rbi.org.in/scripts/FAQView.aspx?Id=64
+    ₹5 lakh limit w.e.f. 4 Feb 2020 (Business Standard): https://www.business-standard.com/amp/article/news-cm/dicgc-raise-insurance-coverage-for-depositors-in-all-insured-banks-to-rs-5-lakhs-120020401807_1.html
+
+    Education only. Rules can change, check with your bank or RBI.
+    Bank unknown facts #1 · a new one every Friday.
+  yt_tags: ["deposit insurance india", "dicgc", "5 lakh deposit insurance", "bank deposit insurance per bank", "is my fd safe", "bank facts india", "banking tips", "rbi rules", "bank unknown facts", "moneyincloud"]

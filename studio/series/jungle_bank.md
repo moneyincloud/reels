@@ -1,3 +1,5 @@
+> **REPLACED.** On the owner's order (chat, 24 Dec 2026: "replace kaadu bank with bank unknown facts") this series was replaced by Bank unknown facts (`studio/series/bank_unknown_facts.md`) in the Friday 18:00 slot from 1 Jan 2027. Do not build more Kaadu Bank / Animal Friday episodes.
+
 # Kaadu Bank: Animal Friday story series (Friday 18:00 IST)
 
 Owner's order (chat, 19 Nov 2026 21:24 IST): "create one series as story as animal". From 27 Nov the
