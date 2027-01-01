@@ -2437,3 +2437,40 @@
     Estimate, not a forecast. Not a buy/sell call. Education only.
 
     #goldrate #goldpricetoday #mcx #comex #moneyincloud
+- id: weekly-recap-2027-01-01
+  approved: true   # standing order: Friday weekly recap task (scheduled run 1 Jan 2027)
+  publish_at: 2027-01-01 16:00
+  platforms: [youtube]
+  yt_long: true
+  video: this-week-in-indian-market-weekly-recap-26-dec-2026-1-jan-2027.mp4
+  cover: this-week-in-indian-market-weekly-recap-26-dec-2026-1-jan-2027-thumbnail.jpg
+  yt_title: "This Week in the Indian Market (26 Dec – 1 Jan): Carlsberg IPO +19.8% & more"
+  yt_description: |
+    Eight stories from this week's @moneyincloud Shorts in one video: how Carlsberg India and three other IPOs listed, BSE replacing Wipro in the Nifty 50, the Nifty Smallcap 250 reshuffle, three IPOs that opened this week, IRFC/RVNL/Suzlon after big falls, 6 famous stocks far below their 52-week high, where 2025's multibaggers are now and 15 penny stocks of the week.
+    Every number comes from the source and date listed below and on screen in each part.
+
+    Chapters:
+    0:00 Intro
+    0:37 IPO listings: Carlsberg +19.8%
+    2:06 BSE in Nifty 50, Wipro out
+    3:22 Smallcap 250: 33 in, 33 out
+    4:46 IPOs: Oswal, Shriram, Transline
+    6:15 IRFC, RVNL, Suzlon: bargain or trap?
+    6:57 6 famous stocks down up to 50%
+    7:33 2025 multibaggers: 1 of 5 still up
+    8:13 15 penny stocks: only 1 rose
+    9:35 Wrap-up
+
+    Key numbers and sources:
+    - IPO listings (23-24 Dec 2026), issue price to NSE listing-day open to NSE close on 29 Dec 2026: Carlsberg India 64.75x subscribed, Rs 425 to Rs 509 (+19.8%) to Rs 505 (+18.8%); Svatantra Microfin Rs 110 to Rs 108.01 (-1.8%); Sillverton Industries Rs 72 to Rs 68.71 (-4.6%); Hotel Polo Towers Rs 268 to Rs 229.60 (-14.3%). Sources: NSE prices via INDmoney (29 Dec 2026 close); Groww and 5paisa (23-24 Dec 2026). % = our calculation vs issue price.
+    - Nifty 50: BSE joined and Wipro left on 30 Sep 2026. 29 Sep to 23 Dec 2026 (NSE close): BSE +34.8%, Wipro +19.3%, Nifty 50 +12.4%. Sources: NSE Indices (10 Aug 2026), NSE prices via INDmoney (23 Dec 2026), IIFL (5 Nov 2026).
+    - Nifty Smallcap 250: 33 stocks in (8 down from the Midcap 150, incl. Tata Elxsi, Apollo Tyres), 33 out (7 up to the Midcap 150) on 30 Sep 2026; Dhoot Transmission replaces HEG Advanced Materials on 31 Dec 2026. Source: NSE Indices press releases (10 Aug 2026, 11 Dec 2026).
+    - IPOs open 28-30 Dec 2026: Oswal Cables Rs 435 Cr (band Rs 100-106), Shriram Food Industry Rs 150.43 Cr (band Rs 52-57), Transline Technologies Rs 429.07 Cr, 100% offer for sale (band Rs 252-265); combined 58.5% OFS (our calculation). Sources: Business Today and 5paisa (22 Dec 2026), Univest and Ventura (24 Dec 2026), Paytm Money (22 Dec 2026), NiftyTrader (26 Dec 2026).
+    - From 1-year high to 23 Dec 2026 close: IRFC -44%, RVNL -54%, Suzlon -48% (Q2 FY27 company results, Oct-Nov 2026; prices INDmoney 23 Dec 2026). Swiggy -50%, NBCC -42%, Cochin Shipyard -41%, IRCTC -40%, PFC -37%, Jio Financial -33% (INDmoney, 23 Dec 2026).
+    - 2025 multibaggers, end Dec 2025 to 21-23 Dec 2026: ASM Technologies +110%, GHV Infra -2%, RRP Semiconductor -28%, NACL Industries -29%, Midwest Gold -46%. Sources: Angel One (Sep 2025), INDmoney closes (21-23 Dec 2026).
+    - 15 penny stocks (Nifty 500, under Rs 50), week 21-24 Dec 2026: only Yes Bank rose (+5.97%); Vedanta Oil & Gas -11.84%; Reliance Power -60.5% vs its 1-year high. Source: NSE prices via INDmoney (24 Dec 2026 close).
+
+    Education only, not investment advice. Not a buy/sell call or a recommendation to apply for any IPO. Past prices do not predict future returns. I may hold some of the stocks named.
+
+    #StockMarketIndia #PersonalFinance #WeeklyRecap
+  yt_tags: ["indian stock market", "weekly market recap", "stock market this week", "ipo listing", "carlsberg india ipo", "oswal cables ipo", "nifty 50 changes", "bse share", "nifty smallcap 250", "irfc rvnl suzlon", "52 week high stocks", "multibagger stocks", "penny stocks", "personal finance india", "moneyincloud"]

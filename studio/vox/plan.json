@@ -1,14 +1,11 @@
-{
-  "title": "THIS WEEK IN THE INDIAN MARKET",
-  "dates": "28 NOV - 4 DEC 2026",
-  "voice": "af_heart",
-  "out": "../out/weekly_2026-12-04.mp4",
-  "chapters": [
-    {"file": "/home/claude/reels/autopost/media/ipo-listing-report-crystal-crop-mahanadi-coalfields-2-dec-2026.mp4", "title": "IPO subscribed 17 times, now down 7%"},
-    {"file": "/home/claude/reels/studio/src/weekly_in/us-stocks-23-hours-a-day-nasdaq-night-session-ist-7-dec-2026.mp4", "title": "US stocks 23 hours a day"},
-    {"file": "/home/claude/reels/autopost/media/how-groww-makes-money-revenue-mix-fno-mtf-q2-fy27.mp4", "title": "How Groww makes its money"},
-    {"file": "/home/claude/reels/studio/src/weekly_in/no-cost-emi-hidden-charges-gst-processing-fee-send-to-a-friend.mp4", "title": "The hidden cost of no-cost EMI"},
-    {"file": "/home/claude/reels/studio/src/weekly_in/how-much-to-invest-for-1-lakh-monthly-dividend-income-nifty-50-top-payers.mp4", "title": "1 lakh a month from dividends?"},
-    {"file": "/home/claude/reels/studio/src/weekly_in/15-quality-small-caps-nse-quality-test-what-each-does.mp4", "title": "15 quality small caps explained"}
-  ]
-}
+{"title":"THIS WEEK IN THE INDIAN MARKET","dates":"26 DEC 2026 – 1 JAN 2027","voice":"af_heart","out":"../out/weekly_2027-01-01.mp4",
+"chapters":[
+{"file":"/home/claude/reels/autopost/media/ipo-listing-report-carlsberg-svatantra-sillverton-hotel-polo-30-dec-2026.mp4","title":"IPO listings: Carlsberg +19.8%"},
+{"file":"/home/claude/wk/newest-nifty-50-stock-bse-replaced-wipro-2026.mp4","title":"BSE in Nifty 50, Wipro out"},
+{"file":"/home/claude/wk/tata-elxsi-apollo-tyres-in-nifty-smallcap-250-33-in-33-out.mp4","title":"Smallcap 250: 33 in, 33 out"},
+{"file":"/home/claude/reels/autopost/media/ipos-this-week-oswal-cables-shriram-food-transline-technologies-price-band-28-dec-2026.mp4","title":"IPOs: Oswal, Shriram, Transline"},
+{"file":"/home/claude/wk/irfc-rvnl-suzlon-share-bargain-or-trap.mp4","title":"IRFC, RVNL, Suzlon: bargain or trap?"},
+{"file":"/home/claude/wk/6-famous-stocks-down-from-52-week-high.mp4","title":"6 famous stocks down up to 50%"},
+{"file":"/home/claude/wk/2025-multibagger-stocks-where-are-they-now.mp4","title":"2025 multibaggers: 1 of 5 still up"},
+{"file":"/home/claude/reels/autopost/media/15-penny-stocks-this-week-india-21-24-dec-2026.mp4","title":"15 penny stocks: only 1 rose"}
+]}
