@@ -2657,6 +2657,25 @@
    "queue_id": "weekly-recap-2027-01-01",
    "youtube": "https://www.youtube.com/watch?v=mWyoQawqUj8",
    "publish_at": "2027-01-01 16:00 IST"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "monthmov-2026-12",
+   "tag": "movers-monthly",
+   "topic": "Top 10 monthly gainers/losers December 2026 (Nifty 100/Midcap 150/Smallcap 250): top gainer Aegis Logistics +29.08%, top loser Cupid −52.82%; Nifty 50 −3.21%",
+   "voices": "gain=male(am_michael), loss=female(af_heart)",
+   "length_s": {
+    "gain": 41.7,
+    "loss": 37.2
+   },
+   "data": "INDmoney 1month candles (lookback 1y), 500/500 constituents, 22 sessions (30 Nov close → 31 Dec close); HEGAM→DHOOTTRANS applied in Smallcap 250 (NSE PR 11 Dec 2026, eff. 31 Dec). 6 extremes (Aegis, Force Motors, BLS, Waaree, Patanjali Foods, Cupid) spot-checked vs 1day candles, all match. Cupid −52.8% >40%: genuine, lower circuits 30-31 Dec after F&O debut (intraday falls, no gap = no corporate action). Patanjali −35.5%: buyback put on hold, −23% on 30 Dec. prep.py/make_queue.py: wording fixed for gainer reels when the Nifty fell.",
+   "status": "queued",
+   "scheduled": "2027-01-02 08:00 IST gainers, 12:00 IST losers (autopost queue, standing order 16 Nov 2026)",
+   "queue_id": [
+    "top-gainers-december-2026-nifty-large-mid-smallcap",
+    "top-losers-december-2026-nifty-large-mid-smallcap"
+   ],
+   "files": "autopost/media/top-{gainers,losers}-december-2026-nifty-large-mid-smallcap*; data studio/weekmov/history/month_2026-12-31"
   }
  ],
  "next_ideas": [

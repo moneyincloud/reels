@@ -17,7 +17,7 @@ NAMES = {'ICICI Prudential Asset Management': 'ICICI Prudential AMC', 'Power Gri
          'CG Power & Industrial Solutions': 'CG Power', 'Oil & Natural Gas Corpn': 'ONGC', 'Tata Consultancy Services': 'TCS',
          'Fertilizers & Chemicals Travancore': 'FACT', 'Deepak Fertilisers and Petrochemicals Corporation': 'Deepak Fertilisers',
          'Deepak Fertilisers and Petrochemicals Corpn': 'Deepak Fertilisers', 'One 97 Communications': 'Paytm (One 97)',
-         'Siemens Energy India': 'Siemens Energy', 'Cummins India': 'Cummins', 'Multi Commodity Exchange of India': 'MCX', 'Prestige Estates Projects': 'Prestige Estates', 'Action Construction Equipment': 'ACE (Action Constr.)', 'Oracle Financial Services Software': 'Oracle Fin. Services', 'Five-Star Business Finance': 'Five-Star Finance', 'Zee Entertainment Enterprises': 'Zee Entertainment', 'Sun Tv Network': 'Sun TV Network', 'Jammu and Kashmir Bank': 'J&K Bank', 'Brainbees Solutions': 'FirstCry (Brainbees)', 'Deepak Fertilisers and Petrochemicals Corp': 'Deepak Fertilisers', 'Billionbrains Garage Ventures Ltd (Groww)': 'Groww', 'International Gemological Institute': 'IGI India', 'Urban': 'Urban Company', 'Central Mine Planning & Design Institute': 'CMPDI', 'Techno Electric & Engineering': 'Techno Electric', 'Cholamandalam Investment & Finance': 'Cholamandalam Finance', 'Nippon Life India Asset Management': 'Nippon Life India AMC', 'Crompton Greaves Consumer Electricals': 'Crompton Greaves', 'Aditya Birla Sun Life AMC': 'Aditya Birla SL AMC'}
+         'Siemens Energy India': 'Siemens Energy', 'Cummins India': 'Cummins', 'Multi Commodity Exchange of India': 'MCX', 'Prestige Estates Projects': 'Prestige Estates', 'Action Construction Equipment': 'ACE (Action Constr.)', 'Oracle Financial Services Software': 'Oracle Fin. Services', 'Five-Star Business Finance': 'Five-Star Finance', 'Zee Entertainment Enterprises': 'Zee Entertainment', 'Sun Tv Network': 'Sun TV Network', 'Jammu and Kashmir Bank': 'J&K Bank', 'Brainbees Solutions': 'FirstCry (Brainbees)', 'Deepak Fertilisers and Petrochemicals Corp': 'Deepak Fertilisers', 'Billionbrains Garage Ventures Ltd (Groww)': 'Groww', 'International Gemological Institute': 'IGI India', 'Urban': 'Urban Company', 'Central Mine Planning & Design Institute': 'CMPDI', 'Techno Electric & Engineering': 'Techno Electric', 'Cholamandalam Investment & Finance': 'Cholamandalam Finance', 'Nippon Life India Asset Management': 'Nippon Life India AMC', 'Crompton Greaves Consumer Electricals': 'Crompton Greaves', 'Aditya Birla Sun Life AMC': 'Aditya Birla SL AMC', 'The India Cements': 'India Cements'}
 def clean(n):
     n = re.sub(r'\s+(Ltd\.?|Limited)$', '', n.strip(), flags=re.I).strip(' .,')
     n = re.sub(r'\s+(Corporation|Company|Co\.?)$', '', n, flags=re.I)
@@ -72,14 +72,19 @@ for mode in ('gain', 'loss'):
         spoken.append(f"{word}, {sub}: {n3[0]}, {n3[1]} and {n3[2]} {lead}.")
         tts.append(f"{word}, {sub.replace('Nifty', 'Nifty')}: {say(n3[0])}, {say(n3[1])} and {say(n3[2])} {lead}.")
     up = n50 >= 0
-    if gain:
+    if gain and not up:
+        line = f"And they did it while the Nifty 50 fell {abs(n50):.1f}% {THIS}."
+        tline = f"And they did it while the Nifty fifty fell {pct_words(n50)} {THIS}."
+        ctxl = f"Nifty 50: <b style='color:#D93A2B'>−{abs(n50):.1f}%</b>.<br>These stocks still rose."
+    elif gain:
         line = f"Meanwhile, the Nifty 50 moved just {abs(n50):.1f}% {THIS}."
         tline = f"Meanwhile, the Nifty fifty moved just {pct_words(n50)} {THIS}."
         ctxl = f"Nifty 50: just <b style='color:#1E8E4E'>{'+' if up else '−'}{abs(n50):.1f}%</b>.<br>These stocks did far more."
     else:
         line = f"And this was a {'week' if WK else 'month'} when the Nifty 50 {'rose' if up else 'fell'} {abs(n50):.1f}%."
         tline = f"And this was a {'week' if WK else 'month'} when the Nifty fifty {'rose' if up else 'fell'} {pct_words(n50)}."
-        ctxl = f"Index {'up' if up else 'down'}, these stocks <b style='color:#D93A2B'>down</b>.<br>That's stock risk."
+        ctxl = (f"Index up, these stocks <b style='color:#D93A2B'>down</b>.<br>That's stock risk." if up else
+                f"Nifty 50 <b style='color:#D93A2B'>−{abs(n50):.1f}%</b>.<br>These fell far more.")
     spoken.append(line); tts.append(tline)
     kw = 'GAIN' if gain else 'LOSS'
     q = 'Which one do you hold?' if gain else 'Did you hold any of these?'

@@ -1,3 +1,5 @@
 Constituents as of 13 Nov 2026 (after the 30 Sep 2026 NSE semi-annual review; Smallcap 250 checked against NSE notices, see small_sources.txt).
 
 Note 18 Dec 2026: NSE press release 11 Dec 2026 replaces HEG Advanced Materials (HEGAM) with Dhoot Transmission (DHOOTTRANS) in Nifty Smallcap 250 effective 31 Dec 2026. Not applied yet (weekly run 18 Dec still uses HEGAM); apply for runs ending on or after 31 Dec.
+
+Applied 1 Jan 2027 (monthly run, END 2026-12-31): HEGAM -> DHOOTTRANS (INDS44030) in small.csv per NSE press release 11 Dec 2026. Web check 1 Jan 2027: no other Nifty 100 / Midcap 150 / Smallcap 250 changes announced since (23 Dec 2026 release covers only thematic/Shariah indices).

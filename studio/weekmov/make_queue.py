@@ -36,8 +36,9 @@ for mode, at in (('gain', gain_at), ('loss', loss_at)):
         r3 = ', '.join(f"{r['spk']} {f1(r['pct'])}" for r in gr['rows'][:3])
         lines.append((EMO[mode][i], CAPN[i], SHORT[i], r3))
     n50 = D['context']['rows'][0][1]
-    ctx = (f"Meanwhile the Nifty 50 moved just {f1(n50)}." if g else
-           f"The Nifty 50 {'rose' if n50 >= 0 else 'fell'} {f1(n50)} over the same period." + (" Index up, these stocks down: that's single-stock risk." if n50 >= 0 else ''))
+    a50 = f"{abs(n50):.1f}%"
+    ctx = ((f"Meanwhile the Nifty 50 moved just {f1(n50)}." if n50 >= 0 else f"All this while the Nifty 50 fell {a50}.") if g else
+           f"The Nifty 50 {'rose' if n50 >= 0 else 'fell'} {a50} over the same period." + (" Index up, these stocks down: that's single-stock risk." if n50 >= 0 else ''))
     chg = f"{'Week' if WK else 'Month'} change = {P['prev_label']} close → {P['end_label']} close. Data: INDmoney."
     disc = f"A big {'weekly' if WK else 'monthly'} {'jump' if g else 'fall'} is not a reason to {'buy' if g else 'buy or sell'}. Not a buy/sell call. Education only. I may hold some of the stocks named."
     period_txt = f"({P['range_label'].title() if WK else P['month_name']})"
