@@ -1,13 +1,13 @@
 {
  "mode": "gain",
- "title": "Top 10 monthly gainers by market cap",
- "kw": "TOP GAINERS · DECEMBER 2026",
- "hook_ttl": "biggest jump in December",
+ "title": "Top 10 weekly gainers by market cap",
+ "kw": "TOP GAINERS THIS WEEK · 28 DEC – 1 JAN 2027",
+ "hook_ttl": "biggest jump this week",
  "hook2": "+ top 10 gainers in<br><b>large · mid · small</b> caps 👇",
  "top": {
-  "name": "Aegis Logistics",
-  "pct": 29.08,
-  "sub": "Nifty Smallcap 250 · ₹1,286.50 → ₹1,660.60"
+  "name": "Emami",
+  "pct": 13.3,
+  "sub": "Nifty Smallcap 250 · ₹397.05 → ₹449.85"
  },
  "groups": [
   {
@@ -15,84 +15,84 @@
    "sub": "Nifty 100",
    "rows": [
     {
-     "name": "Zydus Lifesciences",
-     "spk": "Zydus Lifesciences",
-     "pct": 10.07,
-     "full": "Zydus Lifesciences",
-     "prev": 1177.4,
-     "close": 1296.0
-    },
-    {
-     "name": "Eternal",
-     "spk": "Eternal",
-     "pct": 9.22,
-     "full": "Eternal",
-     "prev": 381.8,
-     "close": 417.0
-    },
-    {
-     "name": "Sun Pharma",
-     "spk": "Sun Pharma",
-     "pct": 8.43,
-     "full": "Sun Pharmaceutical Industries",
-     "prev": 1970.0,
-     "close": 2136.0
-    },
-    {
-     "name": "Divis Laboratories",
-     "spk": "Divis Laboratories",
-     "pct": 7.58,
-     "full": "Divis Laboratories",
-     "prev": 12158.5,
-     "close": 13080.0
-    },
-    {
-     "name": "Bosch",
-     "spk": "Bosch",
-     "pct": 7.53,
-     "full": "Bosch",
-     "prev": 2655.0,
-     "close": 2855.0
-    },
-    {
-     "name": "Apollo Hospitals",
-     "spk": "Apollo Hospitals",
-     "pct": 5.76,
-     "full": "Apollo Hospitals Enterprise",
-     "prev": 9094.0,
-     "close": 9618.0
-    },
-    {
-     "name": "Max Healthcare",
-     "spk": "Max Healthcare",
-     "pct": 5.21,
-     "full": "Max Healthcare Institute",
-     "prev": 1060.5,
-     "close": 1115.8
+     "name": "Trent",
+     "spk": "Trent",
+     "pct": 6.6,
+     "full": "Trent",
+     "prev": 3211.0,
+     "close": 3423.0
     },
     {
      "name": "Eicher Motors",
      "spk": "Eicher Motors",
-     "pct": 5.15,
+     "pct": 6.13,
      "full": "Eicher Motors",
-     "prev": 8070.0,
-     "close": 8485.5
+     "prev": 8335.0,
+     "close": 8846.0
     },
     {
-     "name": "ABB India",
-     "spk": "ABB India",
-     "pct": 3.91,
-     "full": "ABB India",
-     "prev": 7313.0,
-     "close": 7599.0
+     "name": "Solar Industries India",
+     "spk": "Solar Industries India",
+     "pct": 4.94,
+     "full": "Solar Industries India",
+     "prev": 19440.0,
+     "close": 20400.0
     },
     {
-     "name": "Cipla",
-     "spk": "Cipla",
-     "pct": 3.64,
-     "full": "Cipla",
-     "prev": 1455.3,
-     "close": 1508.3
+     "name": "Bajaj Auto",
+     "spk": "Bajaj Auto",
+     "pct": 4.43,
+     "full": "Bajaj Auto",
+     "prev": 10385.0,
+     "close": 10845.0
+    },
+    {
+     "name": "TVS Motor",
+     "spk": "TVS Motor",
+     "pct": 3.75,
+     "full": "TVS Motor",
+     "prev": 4240.0,
+     "close": 4399.0
+    },
+    {
+     "name": "Bajaj Holdings & Invest…",
+     "spk": "Bajaj Holdings & Investment",
+     "pct": 3.18,
+     "full": "Bajaj Holdings & Investment",
+     "prev": 11376.0,
+     "close": 11738.0
+    },
+    {
+     "name": "Tech Mahindra",
+     "spk": "Tech Mahindra",
+     "pct": 2.67,
+     "full": "Tech Mahindra",
+     "prev": 890.7,
+     "close": 914.5
+    },
+    {
+     "name": "Eternal",
+     "spk": "Eternal",
+     "pct": 2.65,
+     "full": "Eternal",
+     "prev": 407.15,
+     "close": 417.95
+    },
+    {
+     "name": "Bajaj Finance",
+     "spk": "Bajaj Finance",
+     "pct": 2.51,
+     "full": "Bajaj Finance",
+     "prev": 1075.0,
+     "close": 1102.0
+    },
+    {
+     "name": "Tata Power",
+     "spk": "Tata Power",
+     "pct": 2.48,
+     "full": "Tata Power",
+     "prev": 316.9,
+     "close": 324.75
     }
    ]
   },
@@ -101,84 +101,84 @@
    "sub": "Nifty Midcap 150",
    "rows": [
     {
-     "name": "Glenmark Pharmaceuticals",
-     "spk": "Glenmark Pharmaceuticals",
-     "pct": 20.95,
-     "full": "Glenmark Pharmaceuticals Ltd",
-     "prev": 2779.0,
-     "close": 3361.3
-    },
-    {
      "name": "Endurance Technologies",
      "spk": "Endurance Technologies",
-     "pct": 20.29,
+     "pct": 10.31,
      "full": "Endurance Technologies Ltd",
-     "prev": 2617.5,
-     "close": 3148.6
+     "prev": 2856.7,
+     "close": 3151.3
     },
     {
-     "name": "Biocon",
-     "spk": "Biocon",
-     "pct": 18.04,
-     "full": "Biocon Ltd",
-     "prev": 365.2,
-     "close": 431.1
-    },
-    {
-     "name": "Yes Bank",
-     "spk": "Yes Bank",
-     "pct": 17.36,
-     "full": "Yes Bank Ltd",
-     "prev": 17.91,
-     "close": 21.02
-    },
-    {
-     "name": "Swiggy",
-     "spk": "Swiggy",
-     "pct": 13.14,
-     "full": "Swiggy Ltd",
-     "prev": 178.54,
-     "close": 202.0
-    },
-    {
-     "name": "Gujarat Fluorochemicals",
-     "spk": "Gujarat Fluorochemicals",
-     "pct": 12.3,
-     "full": "Gujarat Fluorochemicals Ltd",
-     "prev": 4921.7,
-     "close": 5527.1
-    },
-    {
-     "name": "Aster DM Healthcare",
-     "spk": "Aster DM Healthcare",
-     "pct": 12.18,
-     "full": "Aster DM Healthcare Ltd",
-     "prev": 764.6,
-     "close": 857.7
-    },
-    {
-     "name": "Global Health",
-     "spk": "Global Health",
-     "pct": 11.38,
-     "full": "Global Health Ltd",
-     "prev": 1436.9,
-     "close": 1600.4
-    },
-    {
-     "name": "Groww",
-     "spk": "Groww",
-     "pct": 10.94,
-     "full": "Billionbrains Garage Ventures Ltd (Groww)",
-     "prev": 224.44,
-     "close": 249.0
+     "name": "Meesho",
+     "spk": "Meesho",
+     "pct": 8.5,
+     "full": "Meesho Ltd",
+     "prev": 266.5,
+     "close": 289.15
     },
     {
      "name": "Motilal Oswal Financial…",
      "spk": "Motilal Oswal Financial Services",
-     "pct": 10.89,
+     "pct": 7.8,
      "full": "Motilal Oswal Financial Services Ltd",
-     "prev": 1219.2,
-     "close": 1352.0
+     "prev": 1289.4,
+     "close": 1390.0
+    },
+    {
+     "name": "Yes Bank",
+     "spk": "Yes Bank",
+     "pct": 7.16,
+     "full": "Yes Bank Ltd",
+     "prev": 19.69,
+     "close": 21.1
+    },
+    {
+     "name": "Torrent Power",
+     "spk": "Torrent Power",
+     "pct": 6.45,
+     "full": "Torrent Power Ltd",
+     "prev": 1152.0,
+     "close": 1226.3
+    },
+    {
+     "name": "Paytm (One 97)",
+     "spk": "Paytm (One 97)",
+     "pct": 6.02,
+     "full": "One 97 Communications Ltd",
+     "prev": 1611.0,
+     "close": 1708.0
+    },
+    {
+     "name": "Uno Minda",
+     "spk": "Uno Minda",
+     "pct": 5.87,
+     "full": "Uno Minda Ltd",
+     "prev": 1335.0,
+     "close": 1413.4
+    },
+    {
+     "name": "Mahindra & Mahindra Fin…",
+     "spk": "Mahindra & Mahindra Financial Services",
+     "pct": 5.25,
+     "full": "Mahindra & Mahindra Financial Services Ltd",
+     "prev": 255.3,
+     "close": 268.7
+    },
+    {
+     "name": "KEI Industries",
+     "spk": "KEI Industries",
+     "pct": 4.93,
+     "full": "KEI Industries Ltd",
+     "prev": 3522.4,
+     "close": 3696.0
+    },
+    {
+     "name": "Lodha Developers",
+     "spk": "Lodha Developers",
+     "pct": 4.89,
+     "full": "Lodha Developers Ltd",
+     "prev": 1187.0,
+     "close": 1245.0
     }
    ]
   },
@@ -187,126 +187,126 @@
    "sub": "Nifty Smallcap 250",
    "rows": [
     {
-     "name": "Aegis Logistics",
-     "spk": "Aegis Logistics",
-     "pct": 29.08,
-     "full": "Aegis Logistics Ltd",
-     "prev": 1286.5,
-     "close": 1660.6
+     "name": "Emami",
+     "spk": "Emami",
+     "pct": 13.3,
+     "full": "Emami Ltd",
+     "prev": 397.05,
+     "close": 449.85
     },
     {
-     "name": "Force Motors",
-     "spk": "Force Motors",
-     "pct": 28.68,
-     "full": "Force Motors Ltd",
-     "prev": 21137.0,
-     "close": 27200.0
+     "name": "Tenneco Clean Air India",
+     "spk": "Tenneco Clean Air India",
+     "pct": 13.12,
+     "full": "Tenneco Clean Air India Ltd",
+     "prev": 456.45,
+     "close": 516.35
     },
     {
-     "name": "BLS International",
-     "spk": "BLS International",
-     "pct": 25.76,
-     "full": "BLS International Services Limited",
-     "prev": 221.21,
-     "close": 278.2
+     "name": "TBO Tek",
+     "spk": "TBO Tek",
+     "pct": 11.6,
+     "full": "TBO Tek Limited",
+     "prev": 1476.4,
+     "close": 1647.6
     },
     {
-     "name": "MTAR Technologies",
-     "spk": "MTAR Technologies",
-     "pct": 22.39,
-     "full": "MTAR Technologies Limited",
-     "prev": 5873.0,
-     "close": 7188.0
+     "name": "Vedanta Power",
+     "spk": "Vedanta Power",
+     "pct": 11.56,
+     "full": "Vedanta Power Limited",
+     "prev": 31.22,
+     "close": 34.83
     },
     {
-     "name": "Poly Medicure",
-     "spk": "Poly Medicure",
-     "pct": 21.76,
-     "full": "Poly Medicure Limited",
-     "prev": 1589.6,
-     "close": 1935.5
+     "name": "Affle 3i",
+     "spk": "Affle 3i",
+     "pct": 10.65,
+     "full": "Affle 3i Ltd",
+     "prev": 1519.3,
+     "close": 1681.1
     },
     {
-     "name": "Cohance Lifesciences",
-     "spk": "Cohance Lifesciences",
-     "pct": 21.36,
-     "full": "Cohance Lifesciences Ltd",
-     "prev": 492.55,
-     "close": 597.75
+     "name": "Gabriel India",
+     "spk": "Gabriel India",
+     "pct": 9.38,
+     "full": "Gabriel India Ltd",
+     "prev": 1413.1,
+     "close": 1545.6
     },
     {
-     "name": "INOX India",
-     "spk": "INOX India",
-     "pct": 19.9,
-     "full": "INOX India Ltd",
-     "prev": 2217.6,
-     "close": 2658.8
+     "name": "Vedanta Oil and Gas",
+     "spk": "Vedanta Oil and Gas",
+     "pct": 8.63,
+     "full": "Vedanta Oil and Gas Ltd",
+     "prev": 23.52,
+     "close": 25.55
     },
     {
-     "name": "Sai Life Sciences",
-     "spk": "Sai Life Sciences",
-     "pct": 19.63,
-     "full": "Sai Life Sciences Limited",
-     "prev": 1827.6,
-     "close": 2186.3
+     "name": "Capri Global Capital",
+     "spk": "Capri Global Capital",
+     "pct": 8.47,
+     "full": "Capri Global Capital Ltd",
+     "prev": 216.1,
+     "close": 234.4
     },
     {
-     "name": "Cyient",
-     "spk": "Cyient",
-     "pct": 18.62,
-     "full": "Cyient Limited",
-     "prev": 1208.8,
-     "close": 1433.9
+     "name": "Ramkrishna Forgings",
+     "spk": "Ramkrishna Forgings",
+     "pct": 6.91,
+     "full": "Ramkrishna Forgings Ltd",
+     "prev": 878.45,
+     "close": 939.15
     },
     {
-     "name": "Data Patterns",
-     "spk": "Data Patterns",
-     "pct": 18.16,
-     "full": "Data Patterns (India) Ltd",
-     "prev": 4295.2,
-     "close": 5075.0
+     "name": "JM Financial",
+     "spk": "JM Financial",
+     "pct": 6.17,
+     "full": "JM Financial Ltd",
+     "prev": 106.97,
+     "close": 113.57
     }
    ]
   }
  ],
  "spoken": [
-  "Top gainers in December: Aegis Logistics jumped 29.1% in just one month.",
-  "Large caps, Nifty 100: Zydus Lifesciences, Eternal and Sun Pharma led the gains.",
-  "Midcaps, Nifty Midcap 150: Glenmark Pharmaceuticals, Endurance Technologies and Biocon led the gains.",
-  "Smallcaps, Nifty Smallcap 250: Aegis Logistics, Force Motors and BLS International led the gains.",
-  "And they did it while the Nifty 50 fell 3.2% in December.",
-  "Which one do you hold? Comment GAIN, and follow for next month's list."
+  "Top gainers this week: Emami jumped 13.3% in just five trading days.",
+  "Large caps, Nifty 100: Trent, Eicher Motors and Solar Industries India led the gains.",
+  "Midcaps, Nifty Midcap 150: Endurance Technologies, Meesho and Motilal Oswal Financial Services led the gains.",
+  "Smallcaps, Nifty Smallcap 250: Emami, Tenneco Clean Air India and TBO Tek led the gains.",
+  "And they did it while the Nifty 50 ended the week flat.",
+  "Which one do you hold? Comment GAIN, and follow for next week's list."
  ],
  "context": {
   "rows": [
    [
     "Nifty 50",
-    -3.21
+    -0.02
    ],
    [
     "Nifty 100",
-    -3.22
+    -0.07
    ],
    [
     "Nifty Midcap 150",
-    -3.21
+    -0.15
    ]
   ],
-  "line": "Nifty 50: <b style='color:#D93A2B'>−3.2%</b>.<br>These stocks still rose."
+  "line": "Nifty 50: <b>flat</b>.<br>These stocks did far more."
  },
  "cta_ttl": "Which one do you hold?",
  "cta_kw": "GAIN",
- "disc": "Month change: 30 Nov close → 31 Dec close · Data: INDmoney · Not a buy/sell call · Education only",
- "follow_pill": "FOLLOW FOR NEXT MONTH",
+ "disc": "Week change: 24 Dec close → 1 Jan close · Data: INDmoney · Not a buy/sell call · Education only",
+ "follow_pill": "FOLLOW FOR NEXT WEEK",
  "period": {
-  "kind": "month",
-  "end": "2026-12-31",
-  "start": "2026-12-01",
-  "prev_close": "2026-11-30",
-  "sessions": 22,
-  "prev_label": "30 Nov",
-  "end_label": "31 Dec",
-  "month_name": "December 2026",
-  "range_label": "DECEMBER 2026"
+  "kind": "week",
+  "end": "2027-01-01",
+  "start": "2026-12-28",
+  "prev_close": "2026-12-24",
+  "sessions": 5,
+  "prev_label": "24 Dec",
+  "end_label": "1 Jan",
+  "month_name": "January 2027",
+  "range_label": "28 DEC – 1 JAN 2027"
  }
 }

@@ -30,7 +30,9 @@ for k, (st, en, txt) in enumerate(groups):
     caps.append((st, round(min(max(en, nxt - 0.02), en + 0.6), 2), txt))
 
 def esc(s): return s.replace('&', '&amp;').replace('<', '&lt;')
-def fmt(p): return f"{'+' if p > 0 else '−' if p < 0 else ''}{abs(p):.1f}%"
+def fmt(p):
+    if round(p, 1) == 0: return '0.0%'   # never show a signed zero
+    return f"{'+' if p > 0 else '−'}{abs(p):.1f}%"
 
 def board(gi, g):
     mx = max(abs(r['pct']) for r in g['rows'])
@@ -130,7 +132,7 @@ path {{ fill:none; stroke:var(--ink); stroke-width:7; stroke-linecap:round; stro
   <section class="scene clip" id="sc4" data-start="{SC[4][0]:.2f}" data-duration="{SC[4][1] - SC[4][0] + 0.3:.2f}" data-track-index="5"><div class="inner" id="in4">
     <div class="ttl hand" style="top:200px">meanwhile, the index…</div>
     <div id="ctx">
-      {''.join(f'<div class="ix" id="ix{k}"><span class="l hand">{esc(a)}</span><span class="v" style="color:{"#1E8E4E" if b > 0 else "#D93A2B"}">{fmt(b)}</span></div>' for k, (a, b) in enumerate(ctx['rows']))}
+      {''.join(f'<div class="ix" id="ix{k}"><span class="l hand">{esc(a)}</span><span class="v" style="color:{"#1E8E4E" if round(b, 1) > 0 else "#D93A2B" if round(b, 1) < 0 else "#555"}">{fmt(b)}</span></div>' for k, (a, b) in enumerate(ctx['rows']))}
     </div>
     <div id="ctxline" class="hand">{ctx['line']}</div>
   </div></section>

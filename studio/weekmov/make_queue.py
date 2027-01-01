@@ -39,6 +39,8 @@ for mode, at in (('gain', gain_at), ('loss', loss_at)):
     a50 = f"{abs(n50):.1f}%"
     ctx = ((f"Meanwhile the Nifty 50 moved just {f1(n50)}." if n50 >= 0 else f"All this while the Nifty 50 fell {a50}.") if g else
            f"The Nifty 50 {'rose' if n50 >= 0 else 'fell'} {a50} over the same period." + (" Index up, these stocks down: that's single-stock risk." if n50 >= 0 else ''))
+    if round(n50, 1) == 0:   # never write "fell 0.0%" / "−0.0%"
+        ctx = "All this while the Nifty 50 ended flat." if g else "The Nifty 50 ended flat over the same period."
     chg = f"{'Week' if WK else 'Month'} change = {P['prev_label']} close → {P['end_label']} close. Data: INDmoney."
     disc = f"A big {'weekly' if WK else 'monthly'} {'jump' if g else 'fall'} is not a reason to {'buy' if g else 'buy or sell'}. Not a buy/sell call. Education only. I may hold some of the stocks named."
     period_txt = f"({P['range_label'].title() if WK else P['month_name']})"
@@ -54,7 +56,7 @@ for mode, at in (('gain', gain_at), ('loss', loss_at)):
     desc = [f"Top 10 {'weekly' if WK else 'monthly'} {W} in the Nifty 100, Nifty Midcap 150 and Nifty Smallcap 250 {period_txt}.",
             f"Biggest {'jump' if g else 'fall'}: {top['name']} {f1(top['pct'])} ({top['sub'].split(' · ')[-1]})."]
     desc += [f'{s}: {r}.' for _, _, s, r in lines]
-    desc += [f"Nifty 50 {'this week' if WK else 'this month'}: {f1(n50)}.", chg, 'Not a buy/sell call. Education only. I may hold some of the stocks named.']
+    desc += [f"Nifty 50 {'this week' if WK else 'this month'}: {'flat (0.0%)' if round(n50, 1) == 0 else f1(n50)}.", chg, 'Not a buy/sell call. Education only. I may hold some of the stocks named.']
     tags = [f"top {W} {'this week' if WK else MON.lower() + ' ' + P['end'][:4]}", 'stock market india', 'nifty 100', 'nifty midcap 150',
             'nifty smallcap 250', f"{'weekly' if WK else 'monthly'} {W}"] + [gr['rows'][0]['spk'].lower() + ' share' for gr in D['groups']] + ['moneyincloud']
     fc = ('Large, mid or small cap: which list surprised you most? 👇' if g else 'Do you average down after a fall like this, or wait? 👇')

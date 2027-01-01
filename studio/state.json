@@ -2701,6 +2701,19 @@
    "youtube": "https://youtube.com/shorts/pqSVNjuS0Lg",
    "files": "autopost/media/bank-unknown-facts-1-deposit-insurance-5-lakh-per-bank*",
    "status": "queued"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "weekmov-2027-01-01",
+   "tag": "movers-weekly",
+   "topic": "Top 10 weekly gainers/losers 28 Dec – 1 Jan 2027 (Nifty 100/Midcap 150/Smallcap 250): top gainer Emami +13.3%, top loser Cupid −48.14%; Nifty 50 flat (−0.02%)",
+   "voices": "gain=male(am_michael), loss=female(af_heart)",
+   "length_s": {
+    "gain": 40.5,
+    "loss": 36.0
+   },
+   "data": "INDmoney 1week candles (lookback 14d), 500/500 constituents, 5 sessions (24 Dec close → 1 Jan close). 6 extremes (Emami, Tenneco Clean Air, TBO Tek, Cupid, Kaynes, Inox Wind) spot-checked vs 1day candles, all match. Cupid −48.1% >40%: genuine crash after F&O debut, lower circuit 31 Dec, no corporate action. prep.py/gen.py/make_queue.py: flat-index wording (no 'fell 0.0%' / signed zero).",
+   "status": "queued Sat 2 Jan 07:00 gain / 09:00 loss (standing order)"
   }
  ],
  "next_ideas": [

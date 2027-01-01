@@ -72,7 +72,14 @@ for mode in ('gain', 'loss'):
         spoken.append(f"{word}, {sub}: {n3[0]}, {n3[1]} and {n3[2]} {lead}.")
         tts.append(f"{word}, {sub.replace('Nifty', 'Nifty')}: {say(n3[0])}, {say(n3[1])} and {say(n3[2])} {lead}.")
     up = n50 >= 0
-    if gain and not up:
+    per = 'week' if WK else 'month'
+    if abs(n50) < 0.05:   # rounds to 0.0%: say "flat", never "fell 0.0%"
+        line = (f"And they did it while the Nifty 50 ended the {per} flat." if gain else
+                f"And this was a {per} when the Nifty 50 ended flat.")
+        tline = line.replace('Nifty 50', 'Nifty fifty')
+        ctxl = ("Nifty 50: <b>flat</b>.<br>These stocks did far more." if gain else
+                "Nifty 50 <b>flat</b>.<br>These fell anyway.")
+    elif gain and not up:
         line = f"And they did it while the Nifty 50 fell {abs(n50):.1f}% {THIS}."
         tline = f"And they did it while the Nifty fifty fell {pct_words(n50)} {THIS}."
         ctxl = f"Nifty 50: <b style='color:#D93A2B'>−{abs(n50):.1f}%</b>.<br>These stocks still rose."

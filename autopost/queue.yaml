@@ -2601,3 +2601,83 @@
     Education only. Rules can change, check with your bank or RBI.
     Bank unknown facts #1 · a new one every Friday.
   yt_tags: ["deposit insurance india", "dicgc", "5 lakh deposit insurance", "bank deposit insurance per bank", "is my fd safe", "bank facts india", "banking tips", "rbi rules", "bank unknown facts", "moneyincloud"]
+
+- id: top-gainers-this-week-nifty-large-mid-smallcap-2027-01-01
+  approved: true   # standing order: owner chat 16 Nov 2026 09:46 IST
+  publish_at: 2027-01-02 07:00
+  story: top-gainers-this-week-nifty-large-mid-smallcap-2027-01-01-story.jpg
+  story_delay_min: 60
+  platforms: [youtube, instagram, instagram_story, instagram_trial]
+  video: top-gainers-this-week-nifty-large-mid-smallcap-2027-01-01.mp4
+  yt_video: top-gainers-this-week-nifty-large-mid-smallcap-2027-01-01-yt.mp4
+  cover: top-gainers-this-week-nifty-large-mid-smallcap-2027-01-01-cover.jpg
+  ig_caption: |
+    Top gainers this week in the Indian stock market (28 Dec – 1 Jan 2027) 📈
+    Emami jumped 13.3% in just 5 trading days.
+
+    Top 3 in each index:
+    🏦 Large cap (Nifty 100): Trent +6.6%, Eicher Motors +6.1%, Solar Industries India +4.9%
+    🚀 Mid cap (Nifty Midcap 150): Endurance Technologies +10.3%, Meesho +8.5%, Motilal Oswal Financial Services +7.8%
+    🔥 Small cap (Nifty Smallcap 250): Emami +13.3%, Tenneco Clean Air India +13.1%, TBO Tek +11.6%
+
+    All this while the Nifty 50 ended flat. Full top 10 lists in the reel.
+
+    Which one do you hold? Comment GAIN 👇
+    💾 Save this and follow for next week's list.
+
+    Week change = 24 Dec close → 1 Jan close. Data: INDmoney.
+    A big weekly jump is not a reason to buy. Not a buy/sell call. Education only. I may hold some of the stocks named.
+
+    #StockMarketIndia #TopGainers #Nifty #SmallCap #moneyincloud
+  first_comment: "Large, mid or small cap: which list surprised you most? 👇"
+  yt_title: "Top Gainers This Week: Emami +13.3% | Nifty 100, Midcap, Smallcap Top 10 #shorts"
+  yt_description: |
+    Top 10 weekly gainers in the Nifty 100, Nifty Midcap 150 and Nifty Smallcap 250 (28 Dec – 1 Jan 2027).
+    Biggest jump: Emami +13.3% (₹397.05 → ₹449.85).
+    Large cap: Trent +6.6%, Eicher Motors +6.1%, Solar Industries India +4.9%.
+    Mid cap: Endurance Technologies +10.3%, Meesho +8.5%, Motilal Oswal Financial Services +7.8%.
+    Small cap: Emami +13.3%, Tenneco Clean Air India +13.1%, TBO Tek +11.6%.
+    Nifty 50 this week: flat (0.0%).
+    Week change = 24 Dec close → 1 Jan close. Data: INDmoney.
+    Not a buy/sell call. Education only. I may hold some of the stocks named.
+  yt_tags: ["top gainers this week", "stock market india", "nifty 100", "nifty midcap 150", "nifty smallcap 250", "weekly gainers", "trent share", "endurance technologies share", "emami share", "moneyincloud"]
+
+- id: top-losers-this-week-nifty-large-mid-smallcap-2027-01-01
+  approved: true   # standing order: owner chat 16 Nov 2026 09:46 IST
+  publish_at: 2027-01-02 09:00
+  story: top-losers-this-week-nifty-large-mid-smallcap-2027-01-01-story.jpg
+  story_delay_min: 60
+  platforms: [youtube, instagram, instagram_story, instagram_trial]
+  video: top-losers-this-week-nifty-large-mid-smallcap-2027-01-01.mp4
+  yt_video: top-losers-this-week-nifty-large-mid-smallcap-2027-01-01-yt.mp4
+  cover: top-losers-this-week-nifty-large-mid-smallcap-2027-01-01-cover.jpg
+  ig_caption: |
+    Top losers this week in the Indian stock market (28 Dec – 1 Jan 2027) 📉
+    Cupid fell 48.1% in just 5 trading days.
+
+    Bottom 3 in each index:
+    🏦 Large cap (Nifty 100): Vodafone Idea −7.4%, Hindustan Aeronautics −5.2%, Tata Consumer Products −4.5%
+    ⚠️ Mid cap (Nifty Midcap 150): Patanjali Foods −8.9%, Swiggy −8.6%, Adani Total Gas −7.9%
+    🔻 Small cap (Nifty Smallcap 250): Cupid −48.1%, Kaynes Technology −12.8%, Inox Wind −10.9%
+
+    The Nifty 50 ended flat over the same period. Full top 10 lists in the reel.
+
+    Did you hold any of these? Comment LOSS 👇
+    💾 Save this and follow for next week's list.
+
+    Week change = 24 Dec close → 1 Jan close. Data: INDmoney.
+    A big weekly fall is not a reason to buy or sell. Not a buy/sell call. Education only. I may hold some of the stocks named.
+
+    #StockMarketIndia #TopLosers #Nifty #MidCap #moneyincloud
+  first_comment: "Do you average down after a fall like this, or wait? 👇"
+  yt_title: "Top Losers This Week: Cupid −48.1% | Nifty 100, Midcap, Smallcap Top 10 #shorts"
+  yt_description: |
+    Top 10 weekly losers in the Nifty 100, Nifty Midcap 150 and Nifty Smallcap 250 (28 Dec – 1 Jan 2027).
+    Biggest fall: Cupid −48.1% (₹405.35 → ₹210.21).
+    Large cap: Vodafone Idea −7.4%, Hindustan Aeronautics −5.2%, Tata Consumer Products −4.5%.
+    Mid cap: Patanjali Foods −8.9%, Swiggy −8.6%, Adani Total Gas −7.9%.
+    Small cap: Cupid −48.1%, Kaynes Technology −12.8%, Inox Wind −10.9%.
+    Nifty 50 this week: flat (0.0%).
+    Week change = 24 Dec close → 1 Jan close. Data: INDmoney.
+    Not a buy/sell call. Education only. I may hold some of the stocks named.
+  yt_tags: ["top losers this week", "stock market india", "nifty 100", "nifty midcap 150", "nifty smallcap 250", "weekly losers", "vodafone idea share", "patanjali foods share", "cupid share", "moneyincloud"]
