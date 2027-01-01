@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2644,6 +2644,19 @@
    ],
    "queue_id": "year2026-2026-12-31",
    "status": "held (approved: false) - 31 Dec already has 5 IG posts and 19:30 taken (licvssip)"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "weekly_2027-01-01",
+   "tag": "weekly-recap",
+   "topic": "YouTube weekly recap 26 Dec 2026 – 1 Jan 2027: ipo1230 (Carlsberg +19.8%), niftynew, sc250, ipo1228, trap44, yearhigh, rockets, penny15_1226 (9:44, 8 parts)",
+   "voice": "af_heart",
+   "parts": 8,
+   "length_s": 584.2,
+   "size_mb": 93.2,
+   "queue_id": "weekly-recap-2027-01-01",
+   "youtube": "https://www.youtube.com/watch?v=mWyoQawqUj8",
+   "publish_at": "2027-01-01 16:00 IST"
   }
  ],
  "next_ideas": [
