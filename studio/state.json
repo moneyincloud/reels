@@ -1,5 +1,5 @@
 {
- "last_voice": "am_michael",
+ "last_voice": "af_heart",
  "history": [
   {
    "date": "2026-10-23",
@@ -2714,6 +2714,25 @@
    },
    "data": "INDmoney 1week candles (lookback 14d), 500/500 constituents, 5 sessions (24 Dec close → 1 Jan close). 6 extremes (Emami, Tenneco Clean Air, TBO Tek, Cupid, Kaynes, Inox Wind) spot-checked vs 1day candles, all match. Cupid −48.1% >40%: genuine crash after F&O debut, lower circuit 31 Dec, no corporate action. prep.py/gen.py/make_queue.py: flat-index wording (no 'fell 0.0%' / signed zero).",
    "status": "queued Sat 2 Jan 07:00 gain / 09:00 loss (standing order)"
+  },
+  {
+   "date": "2027-01-02",
+   "slug": "penny15_0102",
+   "tag": "penny-weekly",
+   "topic": "15 Penny Stocks of the Week 28 Dec 2026 – 1 Jan 2027 (Nifty 500 under ₹50, 5 sessions): 5 of 15 rose; top Vedanta Oil & Gas +8.63% (last week's worst; flat Mon–Thu, +8.49% on Fri 1 Jan alone), Yes Bank +7.16% (3rd green week); worst Vodafone Idea −7.39% (−5.41% Wed 30 Dec); Central Bank back in, Vedanta Power rose +11.56% off the list; all 15 below 1-yr high (Reliance Power −59.2%)",
+   "series": "15 Penny Stocks of the Week",
+   "angle": "result-first (worst-to-first reversal)",
+   "style": "doodle HyperFrames (motion/penny15) + camera moves, no subtitles",
+   "voice": "af_heart",
+   "length_s": 82.2,
+   "hook": "Last week's worst penny stock is now number one. You won't guess when.",
+   "hook_score": 84.2,
+   "thumb_theme": "blue",
+   "data": "studio/weekmov CSVs (movers run 1 Jan, INDmoney 1week candles, 5 sessions 24 Dec close → 1 Jan close); 52w high + mcap from get_indian_stocks_details (1 Jan close, all 15 closes match); VOGL/IDEA spot-checked vs 1day candles",
+   "status": "queued",
+   "scheduled": "2027-01-02 13:00 IST IG reel + trial + story 14:00 + YT Short (own auto-poster); moved from 12:00 because monthly losers reel posts at 12:00",
+   "queue_id": "penny15-weekly-2027-01-02",
+   "files": "autopost/media/15-penny-stocks-this-week-india-28-dec-2026-1-jan-2027*"
   }
  ],
  "next_ideas": [
